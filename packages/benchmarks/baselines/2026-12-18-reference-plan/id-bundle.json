@@ -1,0 +1,12 @@
+[
+  {
+    "variant": ".benchmark-ids-original",
+    "raw": 6081,
+    "gzip": 2428
+  },
+  {
+    "variant": "ids",
+    "raw": 7596,
+    "gzip": 2791
+  }
+]

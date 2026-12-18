@@ -58,9 +58,14 @@ export const rewriteSvgValue = (name: string, value: string, ids: ReadonlyMap<st
       .split(";")
       .map((timing) => {
         const trimmed = timing.trimStart();
-        const id = [...ids.keys()]
-          .sort((a, b) => b.length - a.length)
-          .find((id) => trimmed.startsWith(`${id}.`));
+        let id: string | undefined;
+        for (let dot = trimmed.lastIndexOf("."); dot > 0; dot = trimmed.lastIndexOf(".", dot - 1)) {
+          const candidate = trimmed.slice(0, dot);
+          if (ids.has(candidate)) {
+            id = candidate;
+            break;
+          }
+        }
         return id ? timing.replace(id, ids.get(id) ?? id) : timing;
       })
       .join(";");
@@ -90,6 +95,70 @@ const rewriteStylesheet = (css: string, ids: ReadonlyMap<string, string>) => {
       },
     );
   });
+};
+
+type ReferencePlan = { attributes: number[]; children: number[]; style: boolean };
+const referencePlans = new WeakMap<SvgNode, ReferencePlan>();
+
+const referencePlan = (node: SvgNode): ReferencePlan => {
+  const cached = referencePlans.get(node);
+  if (cached) return cached;
+  const attributes: number[] = [];
+  for (let index = 0; index < node.attrs.length; index++) {
+    const { name, value } = node.attrs[index]!;
+    const lower = name.toLowerCase();
+    if (
+      lower === "id" ||
+      idReferenceAttributes.has(lower) ||
+      lower === "begin" ||
+      lower === "end" ||
+      value.includes("#")
+    )
+      attributes.push(index);
+  }
+  const style = node.tag.toLowerCase() === "style";
+  const children: number[] = [];
+  for (let index = 0; index < node.children.length; index++) {
+    const child = node.children[index]!;
+    const plan = referencePlan(child);
+    if ((style && child.tag === "#text") || plan.attributes.length || plan.children.length)
+      children.push(index);
+  }
+  const plan = { attributes, children, style };
+  referencePlans.set(node, plan);
+  return plan;
+};
+
+const rewritePlannedNodeIds = (node: SvgNode, ids: ReadonlyMap<string, string>): SvgNode => {
+  const plan = referencePlan(node);
+  if (plan && !plan.attributes.length && !plan.children.length) return node;
+  let attrs = node.attrs;
+  for (const index of plan?.attributes ?? node.attrs.keys()) {
+    const attr = node.attrs[index]!;
+    const { name, value } = attr;
+    const next =
+      name.toLowerCase() === "id" ? (ids.get(value) ?? value) : rewriteSvgValue(name, value, ids);
+    if (next === value) continue;
+    if (attrs === node.attrs) attrs = attrs.slice();
+    attrs[index] = { name, value: next };
+  }
+
+  let children = node.children;
+  const style = node.tag.toLowerCase() === "style";
+  for (const index of plan?.children ?? node.children.keys()) {
+    const child = node.children[index]!;
+    let next = child;
+    if (style && child.tag === "#text") {
+      const text = rewriteStylesheet(child.text ?? "", ids);
+      if (text !== child.text) next = { ...child, text };
+    } else {
+      next = rewritePlannedNodeIds(child, ids);
+    }
+    if (next === child) continue;
+    if (children === node.children) children = children.slice();
+    children[index] = next;
+  }
+  return attrs === node.attrs && children === node.children ? node : { ...node, attrs, children };
 };
 
 const rewriteNodeIds = (node: SvgNode, ids: ReadonlyMap<string, string>): SvgNode => {
@@ -167,6 +236,7 @@ export const withSvgRootId = (
 
 export const scopeParsedSvgIds = (content: ParsedInlineSvg, prefix: string): ParsedInlineSvg => {
   let names = contentIds.get(content);
+  const warm = names !== undefined;
   if (!names) {
     names = collectIds(content.node);
     contentIds.set(content, names);
@@ -174,7 +244,10 @@ export const scopeParsedSvgIds = (content: ParsedInlineSvg, prefix: string): Par
   if (!names.length) return content;
 
   const ids = scopedIds(names, prefix);
-  const node = rewriteNodeIds(content.node, ids);
+  const node =
+    warm && names.length <= 16
+      ? rewritePlannedNodeIds(content.node, ids)
+      : rewriteNodeIds(content.node, ids);
   const parsed = inlineSvgFromNode(node, () =>
     node.children
       .map((child, index) => {

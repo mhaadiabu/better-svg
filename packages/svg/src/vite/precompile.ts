@@ -1,3 +1,4 @@
+import { inlineSvgFromNode } from "../core/sanitize.js";
 import { parseXmlNode } from "../core/xml.js";
 import type { PrecompiledLocalSvg } from "../core/local.js";
 import { packSvgNode } from "../core/packed-svg.js";
@@ -29,3 +30,13 @@ export const buildPackedRegistrySvg = (markup: string, name: string) =>
     parsePrecompiledSvg(markup, name, false),
     (token) => registryTokenIds.get(token) ?? token,
   );
+
+export const buildStaticSvgArtifact = (markup: string, name: string) => {
+  const node = parsePrecompiledSvg(markup, name, true);
+  const packed = packSvgNode(node);
+  const hasIds = (child: typeof node): boolean =>
+    child.attrs.some((attr) => attr.name.toLowerCase() === "id") || child.children.some(hasIds);
+  if (hasIds(node)) return { node: packed };
+  const { attrs, className, style, styleText, innerHTML } = inlineSvgFromNode(node);
+  return { node: packed, content: { attrs, className, style, styleText, innerHTML } };
+};

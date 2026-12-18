@@ -129,6 +129,7 @@ export type SvgPluginOptions = {
   pruneLocal?: boolean;
   svgo?: SvgoOption;
   precompiled?: boolean | "tree";
+  staticContent?: boolean;
   /**
    * Catalog source scan. On by default; `false` disables it and an
    * object adjusts scope (`include`, `exclude`, `strict`,
@@ -145,7 +146,7 @@ type SvgCompiler = {
   compile: (
     name: string,
     markup: string,
-    mode: "tree" | "registry" | "legacy" | "static",
+    mode: "tree" | "registry" | "legacy" | "static" | "static-content",
   ) => string;
   registryTokens: string;
 };
@@ -282,6 +283,7 @@ export const svgPlugin = (options: SvgPluginOptions = {}): Plugin => {
           buildPackedRegistrySvg,
           buildPackedSvg,
           buildPrecompiledSvg,
+          buildStaticSvgArtifact,
           registrySvgTokens,
         }): SvgCompiler => ({
           registryTokens: `,${JSON.stringify(registrySvgTokens)}`,
@@ -289,6 +291,14 @@ export const svgPlugin = (options: SvgPluginOptions = {}): Plugin => {
             const key = `${mode}:${name}`;
             const cached = artifacts.get(key, markup);
             if (cached !== undefined) return cached;
+            if (mode === "static-content") {
+              const { node, content } = buildStaticSvgArtifact(markup, name);
+              return artifacts.set(
+                key,
+                markup,
+                `${JSON.stringify(node)}${content ? `,${JSON.stringify(content)}` : ""}`,
+              );
+            }
             const artifact =
               mode === "legacy"
                 ? buildPrecompiledSvg(markup, name)
@@ -622,7 +632,7 @@ export const svgPlugin = (options: SvgPluginOptions = {}): Plugin => {
       const name = relative(root, path).split(sep).join("/").slice(0, -4);
       const source = await optimizeSvg(await readFile(path, "utf8"), name);
       const { compile } = await loadCompiler();
-      const node = compile(name, source, "static");
+      const node = compile(name, source, options.staticContent ? "static-content" : "static");
       const runtime = fileURLToPath(new URL("../react-static.js", import.meta.url)).replace(
         /\\/g,
         "/",

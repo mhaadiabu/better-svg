@@ -1,6 +1,6 @@
 import {
   defineComponent,
-  ref,
+  shallowRef,
   computed,
   watch,
   onBeforeUnmount,
@@ -114,7 +114,7 @@ export const SVG: DefineComponent<
   setup(props, { slots, emit, attrs }) {
     const prefix = createSvgId();
     const present = createSvgPresentation();
-    const state = ref<State>({ status: "loading" });
+    const state = shallowRef<State>({ status: "loading" });
     let controller: AbortController | null = null;
 
     const run = (source: string | undefined, name: SvgNameInput | undefined, doCache: boolean) => {

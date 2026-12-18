@@ -4,20 +4,27 @@
 
 ### Added
 
-- Discover local SVGs and register literal catalog names with `withSvg` in Next.js. The integration supports webpack and Turbopack, refreshes the registry during development, defers unused local icons in production, and generates catalog name types.
-- Use `?better-svg` in a Next.js Client Component to render an SVG inline in the initial HTML. Configure SVGO and precompilation through the Next.js integration.
-
-## 0.5.3 (Unreleased)
+- Use `withSvg()` with Next.js and either Turbopack or webpack to discover local SVGs, register catalog icons, and generate TypeScript suggestions. Local edits refresh during development, and production builds load runtime-selected icons on demand.
+- Import an SVG with `?better-svg` in a Next.js Client Component to include inline artwork in the initial HTML. Configure SVGO and precompilation through `withSvg()`.
+- Enable `staticContent` in Vite to pre-render React SVG imports without IDs. The component can still render from the SVG tree when presentation overrides require it.
+- Enable `staticSprite` in Vite to share compatible React artwork through same-origin external sprites. Incompatible artwork stays inline.
 
 ### Changed
 
-- Reduce the JavaScript needed for pages that import many static React SVGs with `?better-svg`.
-- Use less memory when scanning large Vite projects and reuse catalog names when refreshing TypeScript suggestions.
-- Reuse the catalog scan results for unchanged files during Vite development.
-- Reuse optimized and precompiled SVG data across Vite rebuilds and load the XML compiler when an import needs it.
-- Reduce work when serializing SVGs, scoping IDs, and looking up repeated or mixed sets of cached icons.
-- Emit fewer JavaScript bytes for large precompiled SVG registries and reuse unchanged artwork when scoping per-instance IDs.
-- Refresh workspace dependencies and keep Vite registration side-effect-only.
+- Ship less JavaScript for static React imports and large precompiled icon registries.
+- Reduce memory use during Vite scans and reuse catalog results, optimized artwork, and precompiled SVGs across rebuilds.
+- Speed up serialization and repeated ID scoping by reusing unchanged artwork and cached reference locations. Changing paint alone no longer requires rescoping IDs.
+- Reduce cache lookup work and reuse decoded SVG data URLs across React, Astro, and shared runtime loaders when caching is enabled.
+- Avoid deep reactivity overhead for SVG artwork in Vue and Svelte.
+
+### Fixed
+
+- Keep artwork with namespaced attributes inline and use inline rendering with relative Vite base paths so server and client URLs agree.
+- Preserve visible artwork outside the viewBox when rendering shared sprites.
+
+### Security
+
+- Sanitize pre-rendered static content and its fallback tree together so discarded elements, event attributes, and unsafe root styles stay out of generated modules.
 
 ## 0.5.1
 

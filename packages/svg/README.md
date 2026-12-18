@@ -103,6 +103,38 @@ Astro uses a default import. The other adapters export `{ SVG }`. Angular uses `
 
 See the [docs](https://svg.mhaadi.dev/docs) for loading and fallback states, accessibility, color overrides, caching, and security options.
 
+### Shared static sprites (React, opt-in)
+
+Set `svgPlugin({ staticSprite: true })` to emit same-origin external symbol assets
+for compatible `?better-svg` imports in production builds. Repeated instances
+reference the same asset with `<use>`. Source is sanitised before emission.
+Root props, refs and per-instance title/description remain on each outer SVG.
+Explicit fill/stroke overrides use the original inline renderer. Development,
+absolute or relative asset bases, source IDs, namespaced attributes, embedded styles, classes, references and
+non-geometric artwork also retain inline rendering. No document-global host is
+created, so instances need no registration or cleanup and roots share no mutable
+registry. SSR emits the asset reference; the browser fetches it before displaying
+its contents, which can delay first paint compared with inline markup.
+
+Document CSS selectors cannot target paths inside an external symbol. Styling
+must target the wrapper and use inherited properties such as currentColor.
+Descendant mutation and descendant event targets are unavailable in sprite mode.
+Do not opt in when those behaviours are required. The default remains inline.
+
+### Pre-render static content
+
+For ID-free `?better-svg` React imports, `svgPlugin({ staticContent: true })`
+pre-renders the invariant child markup at build time. First renders can skip
+unpacking the artwork tree and serializing children. Colour overrides, titles,
+descriptions, root IDs, refs and callbacks retain their normal behaviour through
+the existing runtime fallback. Artwork containing IDs uses the normal path.
+
+This option defaults to false: it includes both rendered markup and the fallback
+tree, increasing delivered bytes. Use it when first-render CPU matters more than
+payload size, and measure your own artwork. It does not enable shared symbols.
+
+When both options are enabled, eligible sprites take precedence. Other ID-free imports can use pre-rendered content. Explicit paint overrides on sprites use the packed inline fallback.
+
 ## License
 
 [MIT](./LICENSE)

@@ -71,7 +71,6 @@ export const withSvg = (
 
     const turboRoot = nextConfig.turbopack?.root ?? root;
     const localCorePath = relative(turboRoot, corePath).split(sep).join("/");
-    // Turbopack can infer an ancestor workspace root when no root is configured.
     const coreDirectory = localCorePath.startsWith("../")
       ? /(?:^|\/)(?:@mhaadi\/svg|packages\/svg)\/dist\/core\//.source
       : `(?:^|/)${regexEscape(localCorePath)}/`;

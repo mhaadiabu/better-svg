@@ -50,6 +50,7 @@ export const buildSpriteSvg = (markup: string, name: string) => {
       : tags.has(child.tag) &&
         child.attrs.every(
           (attr) =>
+            !attr.name.includes(":") &&
             !["id", "class", "style"].includes(attr.name.toLowerCase()) &&
             !attr.name.startsWith("aria-") &&
             !attr.value.toLowerCase().includes("url(") &&

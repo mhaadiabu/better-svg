@@ -4,6 +4,7 @@
 
 ### Fixed
 
+- Keep artwork with namespaced attributes inline and avoid rescoping IDs when only paint changes.
 - Keep static sprites inline for relative asset bases so server and client URLs agree.
 
 ### Added

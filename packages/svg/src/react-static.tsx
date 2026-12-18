@@ -26,11 +26,12 @@ export const createStaticSvg = (node: PackedSvgNode, sprite?: string) => {
   const StaticSvg = React.forwardRef<SVGSVGElement, StaticSvgProps>(
     ({ uniqueIds = true, onSvgLoad, ...props }, ref) => {
       const prefix = `svg-${React.useId()}`;
+      const useSprite = !!sprite && props.fill === undefined && props.stroke === undefined;
       const parsed = React.useMemo(() => {
-        if (sprite && props.fill === undefined && props.stroke === undefined) return getShared();
+        if (useSprite) return getShared();
         const parsed = getContent();
         return uniqueIds ? scopeParsedSvgIds(parsed, prefix) : parsed;
-      }, [prefix, uniqueIds, props.fill, props.stroke]);
+      }, [prefix, uniqueIds, useSprite]);
       const onLoadRef = React.useRef(onSvgLoad);
       React.useEffect(() => {
         onLoadRef.current = onSvgLoad;

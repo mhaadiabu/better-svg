@@ -151,3 +151,15 @@ remain warm. These are document-cold measurements, not network-cold measurements
 Raw samples retain document time origins so isolation can be checked. The existing
 report consumes `runs`; inspect `coldRuns` directly until cold reporting is added.
 Do not attribute differences between profiles to individual pipeline stages.
+
+## Isolated Node stages
+
+Run `NODE_ENV=production node stages.mjs` from this directory. Set
+`SVG_STAGE_OUTPUT=/absolute/output.json` to retain raw samples (default:
+`/tmp/svg-stages.json`). The deterministic gradient/mask workload scales invariant
+paths through 1, 24, 100 and 1,000. Each stage has 30 warmups and 100 samples.
+Stages cover XML parsing plus sanitisation, warm ID scoping, scoping plus
+serialization, and a static-component SSR render with an accessible title.
+They are separate operations, not timings subtracted from unrelated profiles.
+These Vite-loaded source measurements include development transforms and are not
+production bundle or browser measurements, even with NODE_ENV=production.

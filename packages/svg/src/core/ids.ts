@@ -129,12 +129,8 @@ const referencePlan = (node: SvgNode): ReferencePlan => {
   return plan;
 };
 
-const rewriteNodeIds = (
-  node: SvgNode,
-  ids: ReadonlyMap<string, string>,
-  planned = false,
-): SvgNode => {
-  const plan = planned ? referencePlan(node) : undefined;
+const rewritePlannedNodeIds = (node: SvgNode, ids: ReadonlyMap<string, string>): SvgNode => {
+  const plan = referencePlan(node);
   if (plan && !plan.attributes.length && !plan.children.length) return node;
   let attrs = node.attrs;
   for (const index of plan?.attributes ?? node.attrs.keys()) {
@@ -156,7 +152,7 @@ const rewriteNodeIds = (
       const text = rewriteStylesheet(child.text ?? "", ids);
       if (text !== child.text) next = { ...child, text };
     } else {
-      next = rewriteNodeIds(child, ids, planned);
+      next = rewritePlannedNodeIds(child, ids);
     }
     if (next === child) continue;
     if (children === node.children) children = children.slice();
@@ -165,20 +161,43 @@ const rewriteNodeIds = (
   return attrs === node.attrs && children === node.children ? node : { ...node, attrs, children };
 };
 
-const nodeCounts = new WeakMap<SvgNode, number>();
+const rewriteNodeIds = (node: SvgNode, ids: ReadonlyMap<string, string>): SvgNode => {
+  let attrs = node.attrs;
+  for (const [index, attr] of node.attrs.entries()) {
+    const { name, value } = attr;
+    const next =
+      name.toLowerCase() === "id" ? (ids.get(value) ?? value) : rewriteSvgValue(name, value, ids);
+    if (next === value) continue;
+    if (attrs === node.attrs) attrs = attrs.slice();
+    attrs[index] = { name, value: next };
+  }
+
+  let children = node.children;
+  const style = node.tag.toLowerCase() === "style";
+  for (const [index, child] of node.children.entries()) {
+    let next = child;
+    if (style && child.tag === "#text") {
+      const text = rewriteStylesheet(child.text ?? "", ids);
+      if (text !== child.text) next = { ...child, text };
+    } else {
+      next = rewriteNodeIds(child, ids);
+    }
+    if (next === child) continue;
+    if (children === node.children) children = children.slice();
+    children[index] = next;
+  }
+  return attrs === node.attrs && children === node.children ? node : { ...node, attrs, children };
+};
 
 const collectIds = (root: SvgNode) => {
-  let count = 0;
   const ids = new Set<string>();
   const collect = (node: SvgNode) => {
-    count++;
     for (const attr of node.attrs) {
       if (attr.name.toLowerCase() === "id") ids.add(attr.value);
     }
     node.children.forEach(collect);
   };
   collect(root);
-  nodeCounts.set(root, count);
   return [...ids];
 };
 
@@ -226,8 +245,8 @@ export const scopeParsedSvgIds = (content: ParsedInlineSvg, prefix: string): Par
 
   const ids = scopedIds(names, prefix);
   const node =
-    warm && names.length * 4 < (nodeCounts.get(content.node) ?? 0)
-      ? rewriteNodeIds(content.node, ids, true)
+    warm && names.length <= 16
+      ? rewritePlannedNodeIds(content.node, ids)
       : rewriteNodeIds(content.node, ids);
   const parsed = inlineSvgFromNode(node, () =>
     node.children

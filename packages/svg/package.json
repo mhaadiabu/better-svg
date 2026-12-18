@@ -1,13 +1,14 @@
 {
   "name": "@mhaadi/svg",
   "version": "0.6.0",
-  "description": "Inline SVG rendering for React, React Native, Vue, Svelte, Solid, Astro, and Angular.",
+  "description": "Inline SVG rendering for React, Next.js, React Native, Vue, Svelte, Solid, Astro, and Angular.",
   "keywords": [
     "angular",
     "astro",
     "astro-component",
     "dompurify-alternative",
     "inline-svg",
+    "nextjs",
     "react",
     "react-native",
     "sanitize",
@@ -34,7 +35,9 @@
     "!src/**/*.test.tsx",
     "README.md",
     "CHANGELOG.md",
-    "LICENSE"
+    "LICENSE",
+    "src/**/*.mts",
+    "src/next/config.cjs"
   ],
   "type": "module",
   "sideEffects": [
@@ -105,6 +108,22 @@
     "./catalog-types": {
       "types": "./dist/core/names.d.ts",
       "import": "./dist/core/names.js"
+    },
+    "./next": {
+      "types": "./dist/next/index.d.ts",
+      "import": "./dist/next/index.js",
+      "require": "./src/next/config.cjs"
+    },
+    "./next/client": {
+      "types": "./dist/next/client.d.ts",
+      "import": "./dist/next/client.js"
+    },
+    "./next/static": {
+      "types": "./src/vite/static.d.ts"
+    },
+    "./react-static": {
+      "types": "./dist/react-static.d.ts",
+      "import": "./dist/react-static.js"
     }
   },
   "publishConfig": {
@@ -151,7 +170,8 @@
     "typescript": "~6.0.3",
     "vite": "8.3.8",
     "vitest": "^5.1.1",
-    "vue": "^3.5.46"
+    "vue": "^3.5.46",
+    "next": "16.4.6"
   },
   "peerDependencies": {
     "@angular/common": ">=20",
@@ -164,7 +184,8 @@
     "svelte": ">=5",
     "svgo": ">=4",
     "vite": ">=5",
-    "vue": ">=3"
+    "vue": ">=3",
+    "next": ">=16.4.6"
   },
   "peerDependenciesMeta": {
     "react-dom": {
@@ -204,6 +225,9 @@
       "optional": true
     },
     "svgo": {
+      "optional": true
+    },
+    "next": {
       "optional": true
     }
   },

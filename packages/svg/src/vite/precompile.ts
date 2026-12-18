@@ -58,7 +58,7 @@ const buildSpriteSvg = (node: SvgNode) => {
         ) &&
         child.children.every(eligible);
   if (!eligible(node)) return;
-  return `<svg xmlns="http://www.w3.org/2000/svg"><symbol id="artwork">${node.children.map(renderNode).join("")}</symbol></svg>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg"><symbol id="artwork" overflow="visible">${node.children.map(renderNode).join("")}</symbol></svg>`;
 };
 
 export const buildStaticSvgArtifact = (

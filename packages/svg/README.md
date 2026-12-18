@@ -24,6 +24,69 @@ export function Logo() {
 
 Use `name="brand/logo"` for registered assets. The [Vite plugin and Astro integration](https://svg.mhaadi.dev/docs#local-discovery) discover local SVGs, with optional SVGO optimization and build-time precompilation. The plugin also registers literal catalog names and generates TypeScript suggestions. React projects can import compiled SVG components with `?better-svg`. The [icon catalog](https://svg.mhaadi.dev/docs#icon-catalog) resolves installed icon packages and can bundle icons for offline use.
 
+### Next.js App Router
+
+Use `withSvg` with Next.js 16.4.6 or newer. It configures the native
+Turbopack and webpack builds.
+
+```js
+// next.config.mjs
+import { withSvg } from "@mhaadi/svg/next";
+
+export default withSvg({}, { precompiled: "tree" });
+```
+
+Place `logo.svg` in `src/assets/svg/` or `app/assets/svg/`. To use catalog
+names such as `lucide:house`, install the collection, for example
+`@iconify-json/lucide`.
+
+```tsx
+// app/page.tsx
+import { SVG } from "@mhaadi/svg/next/client";
+
+export default function Page() {
+  return <SVG name="logo" width={24} height={24} />;
+}
+```
+
+The client entry can be rendered from a Server Component. Named icons render
+after hydration. To inline artwork in the initial HTML, import a file with
+`?better-svg` inside a module marked `"use client"` and render that component
+from the server. Add `import "@mhaadi/svg/next/static";` to an included
+`.d.ts` file for TypeScript. Normal `.svg` imports keep Next.js image handling.
+
+The wrapper refreshes the registry when local SVGs or scanned catalog
+references change. Production builds send locally used icons up front and
+load the remaining local icons on demand. Dynamic JSX names the scanner can
+detect cause it to keep the full local registry up front. Set `pruneLocal:
+false` to opt out of pruning. Catalog auto-registration scans literal names,
+and the wrapper generates declarations for installed collections. It writes
+`src/svg-catalog.d.ts` when `src` exists, or `svg-catalog.d.ts` at the project
+root. Use `catalog.types` to choose a different location or turn off generation.
+Use `catalog` to change the scan scope, configure strict mode, or disable scanning.
+
+When running `next build apps/web` from a monorepo root, set
+`root: resolve("apps/web")` in the second argument to `withSvg` (import
+`resolve` from `node:path`). The default root is `process.cwd()`.
+
+Set `dirs` to change the local folders. `precompiled: true` keeps the
+original registered XML for load callbacks, and `"tree"` ships a packed tree
+with reserialized XML. Install `svgo` to use `svgo: true` or declarative
+options. For SVGO callbacks or custom plugins, set `svgoConfig` to a
+project-relative Node module that default-exports the same SVGO option
+accepted by `svgPlugin`.
+
+Existing SVG loaders must exclude `?better-svg` so they do not transform the same
+file twice. For webpack rules (including SVGR), add
+`resourceQuery: { not: [/^\?better-svg$/] }` alongside any existing query
+conditions. For Turbopack `"*.svg"` rules, combine the existing condition with
+`{ not: { query: /^\?better-svg$/ } }` using `{ all: [...] }`.
+The wrapper preserves existing rules and configuration; it does not rewrite
+third-party SVG loaders.
+
+[Next.js setup examples](https://svg.mhaadi.dev/docs?fw=react#nextjs)
+
+
 ## Framework imports
 
 | Framework    | Import path                |

@@ -1,0 +1,11 @@
+{
+  "inputs": 56,
+  "accepted": 50,
+  "rejected": 6,
+  "moduleLoads": 100,
+  "cacheHits": 100,
+  "sourceInvalidations": 2,
+  "requiredArtifactChecks": 6,
+  "productionBuilds": 2,
+  "ssrComparisons": 100
+}

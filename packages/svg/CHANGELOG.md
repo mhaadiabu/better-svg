@@ -2,6 +2,10 @@
 
 ## 0.6.0 (Unreleased)
 
+### Fixed
+
+- Sanitize pre-rendered static content and its fallback tree together, including unsafe children, event attributes and root styles.
+
 ### Added
 
 - Add an opt-in `staticContent` Vite setting that pre-renders ID-free static imports, reducing first-render work while retaining dynamic presentation fallbacks.

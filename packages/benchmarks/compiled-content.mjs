@@ -8,9 +8,7 @@ import { summarize } from "./config.mjs";
 const server = await createServer({ configFile: false, server: { middlewareMode: true } });
 try {
   const { createStaticSvg } = await server.ssrLoadModule("../svg/src/react-static.tsx");
-  const { buildPackedSvg, buildStaticSvgContent } = await server.ssrLoadModule(
-    "../svg/src/vite/precompile.ts",
-  );
+  const { buildStaticSvgArtifact } = await server.ssrLoadModule("../svg/src/vite/precompile.ts");
   const results = [];
   const measure = (run) => {
     for (let i = 0; i < 30; i++) run();
@@ -24,8 +22,7 @@ try {
   };
   for (const paths of [1, 24, 100, 1000]) {
     const markup = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">${Array.from({ length: paths }, (_, i) => `<path d="M${i} 0h10v10z"/>`).join("")}</svg>`;
-    const packed = buildPackedSvg(markup, "fixture");
-    const compiled = buildStaticSvgContent(markup, "fixture");
+    const { node: packed, content: compiled } = buildStaticSvgArtifact(markup, "fixture");
     const Plain = createStaticSvg(packed);
     const Compiled = createStaticSvg(packed, compiled);
     for (const props of [

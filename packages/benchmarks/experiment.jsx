@@ -6,6 +6,7 @@ import { createStaticSvg as createProductionSvg } from "../svg/src/react-static.
 import { createStaticSvg } from "./static-runtime.tsx";
 import { parseXmlSvg } from "../svg/src/core/xml.ts";
 import { parseInlineSvg } from "../svg/src/core/sanitize.ts";
+import { buildStaticSvgArtifact } from "../svg/src/vite/precompile.ts";
 import { buildStaticReactChildren } from "./static-codegen.mjs";
 const summarize = (samples) => ({
   samples,
@@ -25,11 +26,10 @@ window.runExperiment = ({
       children: [],
     }));
     const ast = { tag: "svg", attrs: [], children: nodes };
-    const packed = [
-      "svg",
-      [["viewBox", "0 0 100 100"]],
-      nodes.map((node) => [node.tag, node.attrs.map(({ name, value }) => [name, value])]),
-    ];
+    const { node: packed, content: compiledContent } = buildStaticSvgArtifact(
+      `<svg viewBox="0 0 100 100">${nodes.map((node) => `<path d="${node.attrs[0].value}"/>`).join("")}</svg>`,
+      "experiment",
+    );
     const children = new Function("createElement", `return ${buildStaticReactChildren(ast)}`)(
       React.createElement,
     );
@@ -50,10 +50,7 @@ window.runExperiment = ({
         React.createElement("use", { href: `#${symbolId}` }),
       );
     const variants = {
-      prerendered: createProductionSvg(packed, {
-        attrs: { viewBox: "0 0 100 100" },
-        innerHTML: nodes.map((node) => `<path d="${node.attrs[0].value}"/>`).join(""),
-      }),
+      prerendered: createProductionSvg(packed, compiledContent),
       sprite: Sprite,
       markup: createStaticSvg(packed),
       elements: createStaticSvg(packed, children),
@@ -144,12 +141,10 @@ window.runParserExperiment = () => {
 };
 
 window.runCompiledSemantics = async () => {
-  const { buildPackedSvg, buildStaticSvgContent } = await import("../svg/src/vite/precompile.ts");
   const source =
     '<svg xmlns="http://www.w3.org/2000/svg" class="artwork" style="color: red" viewBox="0 0 24 24"><path fill="#112233" d="M0 0h10v10z"/></svg>';
-  const packed = buildPackedSvg(source, "semantics");
-  const compiled = buildStaticSvgContent(source, "semantics");
-  if (buildStaticSvgContent('<svg><path id="shape"/></svg>', "ids") !== undefined)
+  const { node: packed, content: compiled } = buildStaticSvgArtifact(source, "semantics");
+  if (buildStaticSvgArtifact('<svg><path id="shape"/></svg>', "ids").content !== undefined)
     throw new Error("ID artwork must use fallback");
   const results = [];
   for (const Icon of [createProductionSvg(packed), createProductionSvg(packed, compiled)]) {

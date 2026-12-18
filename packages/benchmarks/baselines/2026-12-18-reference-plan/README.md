@@ -174,3 +174,35 @@ Verification completed: workspace lint; SVG TypeScript and Angular type checks;
 330 existing tests passed, one skipped; JS/Svelte/Angular/Astro package builds;
 packed Node ESM entries, 76 sourcemaps and name types across eight adapters.
 No new unit tests were added. No merge, publish, tag or release occurred.
+
+## Sanitisation correction
+
+The original opt-in compiler incorrectly rendered unsanitised markup while the
+normal static compiler sanitised its packed tree. Historical measurements above
+used safe inputs and did not establish sanitisation correctness. They must not
+be treated as evidence that the original opt-in path was safe.
+
+The corrected `buildStaticSvgArtifact` parses and sanitises once, then derives
+both packed fallback and pre-rendered content from that same tree. The plugin
+caches the complete argument artifact under its own mode/source key. Default
+static imports keep their original packed-only compiler path, without the extra
+import or metadata compilation. Both compiler benchmarks now use this same
+sanitised artifact builder.
+
+An ephemeral local script extracted 56 SVG literals from the existing sanitizer
+corpus and exercised the built Vite plugin's generated modules. Both modes
+accepted 50 and rejected six; 100 plain/override SSR comparisons matched.
+Instrumenting XML parsing verified one parse per uncached module and zero on
+100 cache hits. Two source-edit/revert checks verified cache invalidation.
+Explicit ID-free script-child, event-attribute and root-style cases left no
+removed payload in generated modules or either of two actual Vite SSR builds.
+The ephemeral script was removed; its counts are retained in
+`sanitizer-fix/verification.json`. No unit-test files were added.
+
+`sanitizer-fix/compiled-content.json` reruns the cold/warm probe through the
+corrected builder. At 1,000 paths cold medians were 0.459 versus 0.00903 ms;
+compressed fixture representations remained 2,478 versus 5,331 bytes. This is
+one rerun, not an independent broad performance claim. Earlier build timing
+measurements predate the single-parse compiler correction and are historical.
+Build, existing tests (330 passed, one skipped), types, lint and packed-consumer
+checks passed after the correction.

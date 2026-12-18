@@ -31,11 +31,12 @@ export const buildPackedRegistrySvg = (markup: string, name: string) =>
     (token) => registryTokenIds.get(token) ?? token,
   );
 
-export const buildStaticSvgContent = (markup: string, name: string) => {
-  const node = parsePrecompiledSvg(markup, name, false);
+export const buildStaticSvgArtifact = (markup: string, name: string) => {
+  const node = parsePrecompiledSvg(markup, name, true);
+  const packed = packSvgNode(node);
   const hasIds = (child: typeof node): boolean =>
     child.attrs.some((attr) => attr.name.toLowerCase() === "id") || child.children.some(hasIds);
-  if (hasIds(node)) return;
+  if (hasIds(node)) return { node: packed };
   const { attrs, className, style, styleText, innerHTML } = inlineSvgFromNode(node);
-  return { attrs, className, style, styleText, innerHTML };
+  return { node: packed, content: { attrs, className, style, styleText, innerHTML } };
 };

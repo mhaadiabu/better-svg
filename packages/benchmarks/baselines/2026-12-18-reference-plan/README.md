@@ -206,3 +206,13 @@ one rerun, not an independent broad performance claim. Earlier build timing
 measurements predate the single-parse compiler correction and are historical.
 Build, existing tests (330 passed, one skipped), types, lint and packed-consumer
 checks passed after the correction.
+
+The corrected actual-plugin workflow rerun at d591ec6 is retained in
+`sanitizer-fix/workflow-node.json` (three build/dev repetitions per mode):
+
+- `better-static`: build median 2195.9 ms; full initial JS 166,781 gzip bytes; sparse initial JS 72,278 gzip bytes; SSR HTML 36,184 bytes.
+- `better-static-content`: build median 1397.8 ms; full initial JS 170,640 gzip bytes; sparse initial JS 72,357 gzip bytes; SSR HTML 36,184 bytes.
+
+All six dev workers completed; both modes rendered 100 SVGs in Node SSR.
+Build timing remains machine-dependent; these samples do not establish a stable
+build-speed improvement. The payload tradeoff remains opt-in.

@@ -1,0 +1,1093 @@
+{
+  "manifest": {
+    "sourceCommit": "d591ec6dffae9f167dcb9cb1fa653a88b3a04438",
+    "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+    "entries": [
+      {
+        "name": "lucide-a-arrow-down",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "4a7ffddafbe2f1476c54163bd9ae96c99ab4098ddeb36f04765d06964fc077c6",
+        "bytes": 295
+      },
+      {
+        "name": "lucide-align-horizontal-distribute-end",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "c175529c2f6fe49c1b0ee86e4df80545567a36d1cf7842586580d3ad074c069f",
+        "bytes": 339
+      },
+      {
+        "name": "lucide-ampersands",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "a8f99e7caf49b18ab6a2a49f67e11433cc49d87ac2750bde97762497d9c51e5c",
+        "bytes": 380
+      },
+      {
+        "name": "lucide-arrow-big-left-dash",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "ab155c47ced2063633ef6c9f2d7606c33b8155c24bfcf777767ce0b7e0be1459",
+        "bytes": 396
+      },
+      {
+        "name": "lucide-arrow-right",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "721cc82c036f861a3cd605e71f8f23aad93da3ae4290d08ebe1abd3a40c7c539",
+        "bytes": 241
+      },
+      {
+        "name": "lucide-arrows-to-axis-dashed-vertical",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "d73cc7299efb7ba78d453492e8b412fe9ccbe3ce3952cc1b3c0ea9b112a9f115",
+        "bytes": 290
+      },
+      {
+        "name": "lucide-badge-cent",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "3efe0211a2e4db053de2ef02ad150c93f98214078445c0b07f5ad91c2138a382",
+        "bytes": 426
+      },
+      {
+        "name": "lucide-banana",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "c7e5dad67d7afcdd40f8bece081e0643819c67f7f6c5a7528f7121dfe49f6456",
+        "bytes": 415
+      },
+      {
+        "name": "lucide-battery-medium",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "86c321bf046c91271c776aeb6b11c00b46d527d454eea056cec21ae347d15962",
+        "bytes": 300
+      },
+      {
+        "name": "lucide-between-horizontal-start",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "6870888a35723b33bafd9289e5d1704a1a00a50604c5d5f67ff0a2859b0cb62e",
+        "bytes": 336
+      },
+      {
+        "name": "lucide-bone-fracture",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "3c9d9930b9591421a174b2bd73b1c8892152c22aa097e37cfd42dbbf786c6c7e",
+        "bytes": 646
+      },
+      {
+        "name": "lucide-book-text",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "7ba9150cefe743927a7d2a080a013f0bd17fed20f3d99cda36827690fe8ea3c7",
+        "bytes": 318
+      },
+      {
+        "name": "lucide-box",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "76baae0f46e61110a4068d74c2fdcd463231fdfb56199a26864a9de2f06ee686",
+        "bytes": 383
+      },
+      {
+        "name": "lucide-broom",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "8f7d6ce9c29b6d52758113573a5513cb95cade0d38321e7a0af9d384ed930cc3",
+        "bytes": 396
+      },
+      {
+        "name": "lucide-calendar-arrow-right",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "1a724903bb0782c9543b060c31f832e28ae144ea13709ea6772395578a9ce059",
+        "bytes": 344
+      },
+      {
+        "name": "lucide-camera",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "a49f8adba4aa7c999100f5ee008a54d385a5a8d466cfed3f32a4054d38adf29e",
+        "bytes": 435
+      },
+      {
+        "name": "lucide-carets-from-axis-vertical",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "159a40c38f947bf815300eb4043b19c17608bae0ac41afd4d00d4d07ba6a6a2f",
+        "bytes": 401
+      },
+      {
+        "name": "lucide-chart-bar-increasing",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "4f4f1e0f917acaf99a4bc9642a935c2bd28a7f59402b080f6524f27bb87cd66e",
+        "bytes": 264
+      },
+      {
+        "name": "lucide-check",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "5673e7fb29e7a47d9a87e84224d6f85710998cb8a6e4486ada9207bad35c70c0",
+        "bytes": 234
+      },
+      {
+        "name": "lucide-chevrons-from-axis-dashed-vertical",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "3918301f96e40df1ec4cd6010e98d329d8fca486b0a06b22eb81749508e9a7fb",
+        "bytes": 272
+      },
+      {
+        "name": "lucide-circle-arrow-down",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "9825cee9c6975768109126329465908d49ed1e670c13883f2fb864a5eedcf55c",
+        "bytes": 278
+      },
+      {
+        "name": "lucide-circle-dollar-sign",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "a1b56b5091a5275e2f7fe79ca2f0b979f13f4cfcfd1ade9040c702792e798ab3",
+        "bytes": 304
+      },
+      {
+        "name": "lucide-circle-letter-k",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "067a928c1a13b5f1a38d7c2d254f3e565799bb28e758179fcf5d6e43ec838d9e",
+        "bytes": 282
+      },
+      {
+        "name": "lucide-circle-person-arms-spread",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "d2b9be660ec3beacb50bd7337b15e3d63ecd3f6d016ccfea38dc7e1bc957ade7",
+        "bytes": 353
+      },
+      {
+        "name": "lucide-clipboard-check",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "449b86002a40e9765405ea441777b73d7f729d6e20338dfefa0f7674c011edeb",
+        "bytes": 377
+      },
+      {
+        "name": "lucide-clock-8",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "b7f3ab1f24bd3b08ef5acafc2d7f71e848d8186582e906be25ba18fd09013514",
+        "bytes": 270
+      },
+      {
+        "name": "lucide-cloud-moon",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "15ea509d904a611e110947ef7cbe165b4617e3d764bf90f77bf00947ca6b3c27",
+        "bytes": 395
+      },
+      {
+        "name": "lucide-columns-3-cog",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "b0700b1ab07afa5f816244666b6e0b294cc0f27c4a1b561a2dcf3009e41e16ad",
+        "bytes": 509
+      },
+      {
+        "name": "lucide-copyleft",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "7f4aff9572f6e920ce788750f11221b0677b4261dd0a519c52f5dbf4d5051f6f",
+        "bytes": 286
+      },
+      {
+        "name": "lucide-crosshair",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "617d4363ef4deb9d8f5515a66d93f93ee220bfb5ea5c4d95366878322c908a32",
+        "bytes": 289
+      },
+      {
+        "name": "lucide-dessert",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "80634d295334f39ed75f3d2e83b8b1bfb7cee1e9b3fe367fe489183c01692b23",
+        "bytes": 438
+      },
+      {
+        "name": "lucide-dna",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "7f8d152a7e9a6dfd3aa92d4dd5a4e7643bcffb9656f3a391b75fea804896c082",
+        "bytes": 450
+      },
+      {
+        "name": "lucide-droplet",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "a3003fd66629ca8c0d77ae16c6c210bed46e7b914f3d3625fd9e10e2393964b6",
+        "bytes": 312
+      },
+      {
+        "name": "lucide-emirati-dirham",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "f57a2910d3f789db285c1cb3bae8fd85e32652163bf5a86d77fa527b1089527e",
+        "bytes": 307
+      },
+      {
+        "name": "lucide-face-slightly-smiling",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "f95d979a8c85e448176f00e9569c194754a176b675e8244177e8b63534052277",
+        "bytes": 299
+      },
+      {
+        "name": "lucide-file-chart-column-increasing",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "98ac16712c7ded1582acdc388ac5c5f361dcdba5ee0d197776e679f778e6754d",
+        "bytes": 393
+      },
+      {
+        "name": "lucide-file-key",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "f6d962bc5c8a7fe4f6664a3c45fa21032061c1e368b149bc30e7d637ae66c286",
+        "bytes": 406
+      },
+      {
+        "name": "lucide-file-sliders",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "5acf65549734d536260db5d376556b82d78b02c21881d1eac275a4ac077391e2",
+        "bytes": 399
+      },
+      {
+        "name": "lucide-filter-x",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "2e9546716f125db146679dc19f62bee37ee479c76fb1121ae93e83a0971ee6de",
+        "bytes": 277
+      },
+      {
+        "name": "lucide-flower-2",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "967d80e771ae9bd5e3575d362e11fcfbba3beb9b16002f2a6745e659a9e05154",
+        "bytes": 460
+      },
+      {
+        "name": "lucide-folder-network",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "17a65d5c998342598f3ba4a4c9dda34aeaf953f5b404c7879ef1bcc5c2727f04",
+        "bytes": 397
+      },
+      {
+        "name": "lucide-frame",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "a13a96e8436143de711f5a238738e7863678ce063f4f5d18bdf0f1ff240c6974",
+        "bytes": 249
+      },
+      {
+        "name": "lucide-georgian-lari",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "d4ecb1f97d9b24d6a19f06ce76ec51b156036a94dd497a2eb5f54eacd4a7b573",
+        "bytes": 260
+      },
+      {
+        "name": "lucide-github",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "42f0acbb3c9c971f14e29999c3ad09d6965b33ded3e539068b6ee2ac5605aa40",
+        "bytes": 499
+      },
+      {
+        "name": "lucide-grid-2x2-plus",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "52e031048bdcf435fc9a0313eac0474543e1d167918930908abcb088ecede8a1",
+        "bytes": 323
+      },
+      {
+        "name": "lucide-hand-metal",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "866e44bc1e35bb6edf7990445d74a39321f97e66f6dba41a6f43e6234029f2e9",
+        "bytes": 428
+      },
+      {
+        "name": "lucide-headphone-off",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "aa508a9e7e878ac70dc965c12a570c8420c587e3ab3d9de55245bd5a308e7755",
+        "bytes": 402
+      },
+      {
+        "name": "lucide-hourglass",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "45ac56a4da959da9f66c3ac501678239e00169b30e28f38eb6cf5205f57fe229",
+        "bytes": 379
+      },
+      {
+        "name": "lucide-image-upscale",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "fe5d16bd8440cd97a56e73386d6791fbfb3336fe4c879c06791e0a775a7cf46a",
+        "bytes": 396
+      },
+      {
+        "name": "lucide-key-round",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "8d5dd4ab532cafe234d4a99e4c3bbfaf68678178b99700744d2666757aadc87c",
+        "bytes": 451
+      },
+      {
+        "name": "lucide-layer-arrow-down",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "9e0d6b8ced9cef5149628efaf3d962570c56138b752dbde88d7b1533c2acbec1",
+        "bytes": 401
+      },
+      {
+        "name": "lucide-leafy-green",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "bc02e580d024eeeabf4fc8bc18982ab43493190d697d383cc013da8072c3f7e0",
+        "bytes": 515
+      },
+      {
+        "name": "lucide-letter-r",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "fa14f21fae23becb2472d0cacda06a87b44d9bfc53ff88a45bf0cb1d4f131306",
+        "bytes": 269
+      },
+      {
+        "name": "lucide-line-dot-right-horizontal",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "ec9f6335c64b96c7b4f60e943faf8aa838cbfca3e93cdd5ede44f5d39b8155d3",
+        "bytes": 265
+      },
+      {
+        "name": "lucide-list-music",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "7abc0a60e8dd297cff677ee1cc38eeb7762e189532500e330361058f26927cde",
+        "bytes": 283
+      },
+      {
+        "name": "lucide-log-out",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "5ee84babf041749277636d960355ab311d2a053a84ae98645c541645b9ae9208",
+        "bytes": 278
+      },
+      {
+        "name": "lucide-map-minus",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "205d383d965d468ebb019dce0cbb7ee885392a08dac918eb23c440e5da9d307b",
+        "bytes": 435
+      },
+      {
+        "name": "lucide-margin-top",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "564ec5bf609bc062002a22ed76b8ee2c440d867851d9d86b9bd1dcba1d0864af",
+        "bytes": 280
+      },
+      {
+        "name": "lucide-message-circle-off",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "810810bb99e44f7eac0679d5f6e8f5f5ab29f581dc49dc2bf5da530e2d1e26de",
+        "bytes": 409
+      },
+      {
+        "name": "lucide-message-square-x",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "36ffd475e9938c97bc60c3ee65637d4728743f2bb6de787fb079ae9d665a4dc1",
+        "bytes": 356
+      },
+      {
+        "name": "lucide-monitor-activity",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "b34100b32fce12caf1102a51d3f93dd614d13b33cbbd980c59c269bf8b4a7c9a",
+        "bytes": 414
+      },
+      {
+        "name": "lucide-mound-shovel",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "422182661ccd5076db39c3fd6173940daefee54b0905b343194e6aa9ad8a6bbd",
+        "bytes": 490
+      },
+      {
+        "name": "lucide-move-left",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "9cc2cc0a8ee71c6400e7738e99780c275823871295e2d661d2484b1d60e6a53d",
+        "bytes": 240
+      },
+      {
+        "name": "lucide-notebook-pen",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "18974695199592f45b6d990813d34094913816b9b712b016e57c903d6e4ffc0b",
+        "bytes": 453
+      },
+      {
+        "name": "lucide-package-open",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "65b7fd642bb8177400e50cfc60fea2a6e7e44adeba53e6b474122b36e98fde7d",
+        "bytes": 622
+      },
+      {
+        "name": "lucide-panel-right",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "68fc4b1d8383f96b9f00a33bd7a4c669e42484d9a08205f9f4c60bcebba584cf",
+        "bytes": 283
+      },
+      {
+        "name": "lucide-pen",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "cd13a6a83f1519648cba57108665b1e1ca9d7258e2cb3d4d3986afd18baea789",
+        "bytes": 347
+      },
+      {
+        "name": "lucide-phone-outgoing",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "ae95d66bf43353a1b4d4a414243ea2b9cc3569652ef1098b73e89a7d13964334",
+        "bytes": 450
+      },
+      {
+        "name": "lucide-play-off",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "3a97e8fffe5699914ac53b5ac5a89122f98f489bce8a00425d01ce1e3a4631a6",
+        "bytes": 324
+      },
+      {
+        "name": "lucide-printer-3d",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "4a498fd925aff3ca399668b12d0a5a067d34255ccd3dd7a35a8905345be330e4",
+        "bytes": 468
+      },
+      {
+        "name": "lucide-ratio",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "68078ad5bbe81de4262c6681963ee1f2a78b962c62c2fac5c7cc7f8934896e25",
+        "bytes": 312
+      },
+      {
+        "name": "lucide-refresh-ccw-dot",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "2e92c05ee63ac5972713cd5f0d5057a53b8fcf63bafbbb4141badd8b17da5fde",
+        "bytes": 400
+      },
+      {
+        "name": "lucide-rose",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "02d00632af9bed320112338f984cfd61da2aa59c1d732cc04ecfc41ad730cb54",
+        "bytes": 483
+      },
+      {
+        "name": "lucide-sailboat",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "162c4e807d89d25b65cefaf08e753561a8955606861d508d5a91747a143e3884",
+        "bytes": 375
+      },
+      {
+        "name": "lucide-scan-qr-code",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "628b42c7a2d6d232a00285eb2d1dab2ad6062fb55198efbab2c87545fc6453d1",
+        "bytes": 407
+      },
+      {
+        "name": "lucide-section",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "1db31e1f37c806652da0f5e0f8fbd4f57dd659a26e312de04dd8347d5c7ad58b",
+        "bytes": 328
+      },
+      {
+        "name": "lucide-shield-ban",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "5dffdea0eaa3f940dad937c4d44be37545168a8f83ebcc4eb864ccb58653d442",
+        "bytes": 405
+      },
+      {
+        "name": "lucide-shopping-cart",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "73539ef901cfbe356273ea573d5d7eb4ad328fac8381b1aee54af418fe57ad82",
+        "bytes": 447
+      },
+      {
+        "name": "lucide-sixteenth-notes",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "d7fe55fc9a1bd542a74584f30611a0fd6c97701d5a89bef42c413009e630b7ae",
+        "bytes": 355
+      },
+      {
+        "name": "lucide-spade",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "4520c66004140f979edbef44ee5a397a34b318a102a27cbe6682b36234176006",
+        "bytes": 381
+      },
+      {
+        "name": "lucide-square-arrow-down-left-exit",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "ceaa7c29721c614a726d36a0e7a70cf6fda701a8cfedde737e3d7abb3cc5a3dd",
+        "bytes": 294
+      },
+      {
+        "name": "lucide-square-axis-horizontal",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "193937eb0099b201725ea51e11f089b2057c2a746327512394ba5651a3e55c0f",
+        "bytes": 306
+      },
+      {
+        "name": "lucide-square-dashed-kanban",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "4db42161a27d7875f431d21ba6848c0318d9646c2ca94adbef77b9ef822db527",
+        "bytes": 360
+      },
+      {
+        "name": "lucide-square-letter-g",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "b2cc5b3484e42afc42cd44625898453bfedf0ad96c1378bdce3258c0259bae5f",
+        "bytes": 332
+      },
+      {
+        "name": "lucide-square-m",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "a93a7ed417ae60a0f6a589748fb71ce1cfd623f42f1aa8e3abc08af4de3a7c65",
+        "bytes": 354
+      },
+      {
+        "name": "lucide-square-round-corner",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "9dd28d4607b5bb4a73f6c7abccf8f6c312e333d1f369182b39876eea262441a5",
+        "bytes": 294
+      },
+      {
+        "name": "lucide-squirrel",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "c7e69db5c69f55dc798adc4b3e449fd33dfe67886e269879ad719747784472d1",
+        "bytes": 457
+      },
+      {
+        "name": "lucide-stretch-horizontal",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "a27a8f3af415272e6047c185cd9f166dbb59d661ae51bddaac529a69481d50f1",
+        "bytes": 311
+      },
+      {
+        "name": "lucide-swiss-franc",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "efb75d4adf3c1fe4eeb20a97c4a3535e6717f0af5f2780b4ae3093af7b5d726a",
+        "bytes": 258
+      },
+      {
+        "name": "lucide-tally-3",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "1d509b76156c31c160b0b22e91f6dc65382eacf36b87f04541745be4271f671c",
+        "bytes": 241
+      },
+      {
+        "name": "lucide-text-initial",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "56ddf777cce17ff029a571b17a46f99c6fa65c5e9dad30c89ba75219a2f92098",
+        "bytes": 295
+      },
+      {
+        "name": "lucide-timer",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "a5d3354815c1e8505fd13376c4fd7cffa3ef4cc01876a915473771dff1548549",
+        "bytes": 274
+      },
+      {
+        "name": "lucide-train-front-tunnel",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "d4fffe7e5dfc86ca07ac402ebfb61ce01f9cffe2f080969dcf85a10cf16cad51",
+        "bytes": 402
+      },
+      {
+        "name": "lucide-turkish-lira",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "b0f13dbc1e806a1d8808c087e9d9a3ef1d47a8b280ed1efa6d078e5d84ffc6ab",
+        "bytes": 296
+      },
+      {
+        "name": "lucide-unlink-2",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "0f053530aca07bd4b7b012844f50fa00b886aa0b1a6ade80d2e2bdf14dd707d2",
+        "bytes": 267
+      },
+      {
+        "name": "lucide-user-round-key",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "c63c3639a1bc7bb9a1d60fbae47d4b1e0fea329cd4340e3e50ed740398d627c6",
+        "bytes": 329
+      },
+      {
+        "name": "lucide-vector-polygon",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "d162136cda84eaa3a1e7012f6bb6a7e4a64bf5e5059c695118404f55a782dfbd",
+        "bytes": 447
+      },
+      {
+        "name": "lucide-wallet",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "7b7598b700fe6cbd292a10f83e0db793a5e351837ced7e6472fdc0f01b8a1f6f",
+        "bytes": 385
+      },
+      {
+        "name": "lucide-weight-tilde",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "faf7646939919648b5778b2044f93cea9856597246b38466bbcb3b4010dda765",
+        "bytes": 416
+      },
+      {
+        "name": "lucide-wrench",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "145cacb87decea2f95bc8e6527ab277bd1dd5eb43734598f69e898d064fd9a09",
+        "bytes": 412
+      },
+      {
+        "name": "repository-favicon",
+        "group": "repository",
+        "source": "apps/web/public/favicon.svg",
+        "sha256": "42bda13d390e065c7ec421e4b8dbe06651de8b4eb6a12ce59854a8b84c243d57",
+        "bytes": 272
+      },
+      {
+        "name": "repository-logo",
+        "group": "repository",
+        "source": "apps/web/public/assets/svg/logo.svg",
+        "sha256": "ec4dc889a23e9b9412522bbbab595ea191c9a46ddeb463d1b41d7ae368d25f78",
+        "bytes": 288
+      },
+      {
+        "name": "workload-zero-24",
+        "group": "generated",
+        "source": "deterministic workload",
+        "sha256": "0be3da9ffe78cdd13fa9290eb67c185ca96895699c165f6a8580b8eb25c2d224",
+        "bytes": 634
+      },
+      {
+        "name": "workload-sparse-24",
+        "group": "generated",
+        "source": "deterministic workload",
+        "sha256": "54bf6ef286fe03d79f85edcea17b28246d67f6f04bfaed5d916e253de082bb01",
+        "bytes": 863
+      },
+      {
+        "name": "workload-dense-24",
+        "group": "generated",
+        "source": "deterministic workload",
+        "sha256": "01d321204a043ce7c3e3053b51a55f4713bbb2af1380908bddc458348afb079d",
+        "bytes": 3378
+      },
+      {
+        "name": "workload-zero-1000",
+        "group": "generated",
+        "source": "deterministic workload",
+        "sha256": "9f2aa52d89d9098947a9a75bb67c6a1c9d0b7b31cfa2cc95826c271b3cb3f84a",
+        "bytes": 24958
+      },
+      {
+        "name": "workload-sparse-1000",
+        "group": "generated",
+        "source": "deterministic workload",
+        "sha256": "8ad5da84c00a653881d69ec9b2083145a7d9961f891fb37ed27f910b15277621",
+        "bytes": 25187
+      },
+      {
+        "name": "workload-dense-1000",
+        "group": "generated",
+        "source": "deterministic workload",
+        "sha256": "482cddd8fc23b372afccd328433c71af96762ba9bcb647f33dc1a9853ddab6dd",
+        "bytes": 144518
+      },
+      {
+        "name": "accessible",
+        "group": "capability",
+        "source": "fixtures/accessible.svg",
+        "sha256": "aa4c1da5908f757e8b5618d40a36a52fa2f88c8796a812d4df3a1c5a9a827591",
+        "bytes": 219
+      },
+      {
+        "name": "caller-gradient",
+        "group": "capability",
+        "source": "fixtures/caller-gradient.svg",
+        "sha256": "8e6442318ea4ad3e9e5b42e594e22f5bb4eab0d4dba33dd966ca2be831e17a6f",
+        "bytes": 238
+      },
+      {
+        "name": "css-hierarchy",
+        "group": "capability",
+        "source": "fixtures/css-hierarchy.svg",
+        "sha256": "2f5acdc8f6bd02eb588729f766a109f1ab5a996ca9c3b72a4eeec0568d8a286e",
+        "bytes": 162
+      },
+      {
+        "name": "css-shape",
+        "group": "capability",
+        "source": "fixtures/css-shape.svg",
+        "sha256": "afca1248e088ce57e93d5dfd66897500c3075818d226519eb08192e373ad9e73",
+        "bytes": 147
+      },
+      {
+        "name": "foreign-content",
+        "group": "capability",
+        "source": "fixtures/foreign-content.svg",
+        "sha256": "4b706227452a02a34229f86c8ca3b44f60b3f35666277580b5adeb5d86a5d8f5",
+        "bytes": 241
+      },
+      {
+        "name": "mask-paint",
+        "group": "capability",
+        "source": "fixtures/mask-paint.svg",
+        "sha256": "18d9d5d889c8c82ae8547115af2a88ea863ef12b8bb6ce94db76e523812c183f",
+        "bytes": 276
+      },
+      {
+        "name": "paint-none",
+        "group": "capability",
+        "source": "fixtures/paint-none.svg",
+        "sha256": "9695468ce28c9be66cda01bf75c472ebe8133a13d35132b0f2e71c4064f9ad73",
+        "bytes": 140
+      },
+      {
+        "name": "references",
+        "group": "capability",
+        "source": "fixtures/references.svg",
+        "sha256": "937242feb53af3cf495a4b2d32f10417219086a198f3eedb0ed4522aa47b439f",
+        "bytes": 251
+      }
+    ],
+    "versions": {
+      "react": "19.3.1",
+      "react-dom": "19.3.1",
+      "react-svg": "19.2.8",
+      "react-inlinesvg": "4.6.0",
+      "vite-plugin-svgr": "5.2.0",
+      "unplugin-icons": "24.0.0",
+      "@svgr/core": "8.1.0",
+      "@iconify-json/lucide": "1.2.158",
+      "svgo": "4.1.0",
+      "vite": "8.3.8"
+    },
+    "betterSvg": {
+      "published": "0.5.1",
+      "workspace": "0.6.0"
+    },
+    "svgrSvgo": "3.3.5",
+    "experimentHash": "26c40a119c7399ac0185c05f4b915bb9faa1d8e63f3f1684cf602af92aa0cd9b"
+  },
+  "environment": {
+    "node": "v26.15.1",
+    "platform": "linux",
+    "release": "7.3.8-arch1-1",
+    "cpu": "Intel(R) Core(TM) i7-4600U CPU @ 2.10GHz",
+    "logicalCpus": 4,
+    "sourceCommit": "d591ec6dffae9f167dcb9cb1fa653a88b3a04438"
+  },
+  "repetitions": 3,
+  "profiles": [
+    {
+      "profile": "better-static",
+      "buildMs": {
+        "samples": [
+          6009.965157,
+          2195.9187489999968,
+          497.09993500000564
+        ],
+        "median": 2195.9187489999968,
+        "p95": 6009.965157
+      },
+      "dev": [
+        {
+          "status": "ready",
+          "startupEntryMs": 5027.272851,
+          "editTransformMs": 198.4122299999999
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 440.64082199999996,
+          "editTransformMs": 90.81048799999962
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 220.37814000000003,
+          "editTransformMs": 64.68950500000005
+        }
+      ],
+      "javascript": {
+        "initialGzip": 166781,
+        "totalGzip": 166781,
+        "chunks": 1
+      },
+      "sparseJavascript": {
+        "initialGzip": 72278,
+        "totalGzip": 72278,
+        "chunks": 1
+      },
+      "assets": [
+        {
+          "name": "index-BqPGgMCO.js",
+          "raw": 741579,
+          "gzip": 166781,
+          "brotli": 121491
+        },
+        {
+          "name": "index.html",
+          "raw": 412,
+          "gzip": 283,
+          "brotli": 210
+        }
+      ],
+      "totalBytes": {
+        "raw": 741991,
+        "gzip": 167064,
+        "brotli": 121701
+      },
+      "startupEntryMs": {
+        "samples": [
+          5027.272851,
+          440.64082199999996,
+          220.37814000000003
+        ],
+        "median": 440.64082199999996,
+        "p95": 5027.272851
+      },
+      "editTransformMs": {
+        "samples": [
+          198.4122299999999,
+          90.81048799999962,
+          64.68950500000005
+        ],
+        "median": 90.81048799999962,
+        "p95": 198.4122299999999
+      },
+      "ssr": {
+        "expected": 100,
+        "rendered": 100,
+        "eligible": true,
+        "htmlBytes": {
+          "raw": 36184,
+          "gzip": 5633,
+          "brotli": 5632
+        },
+        "milliseconds": {
+          "samples": [
+            2.0641770000001998,
+            0.8688719999991008,
+            0.9630690000049071,
+            1.0385979999991832,
+            0.8205329999982496,
+            0.7968180000025313,
+            1.0031310000049416,
+            0.8031819999960135,
+            0.8556229999958305,
+            1.085681000004115,
+            0.7513950000065961,
+            0.7000239999979385,
+            0.7490010000037728,
+            0.6632959999988088,
+            0.6708390000057989,
+            0.6433499999984633,
+            0.6556210000053397,
+            0.6599829999977374,
+            0.6533799999961047,
+            0.7027600000001257,
+            0.6530429999984335,
+            0.8778569999994943,
+            1.2590340000024298,
+            1.2317239999974845,
+            1.2495410000046832,
+            1.236300000004121,
+            1.3831539999955567,
+            1.3954949999970268,
+            1.4315399999977672,
+            0.8342510000002221
+          ],
+          "median": 0.8556229999958305,
+          "p95": 1.4315399999977672
+        }
+      }
+    },
+    {
+      "profile": "better-static-content",
+      "buildMs": {
+        "samples": [
+          3690.238293999999,
+          1397.8310560000027,
+          588.6530619999976
+        ],
+        "median": 1397.8310560000027,
+        "p95": 3690.238293999999
+      },
+      "dev": [
+        {
+          "status": "ready",
+          "startupEntryMs": 1146.468799,
+          "editTransformMs": 205.798949
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 1542.3919380000002,
+          "editTransformMs": 306.4881750000004
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 224.43304000000006,
+          "editTransformMs": 69.69446700000003
+        }
+      ],
+      "javascript": {
+        "initialGzip": 170640,
+        "totalGzip": 170640,
+        "chunks": 1
+      },
+      "sparseJavascript": {
+        "initialGzip": 72357,
+        "totalGzip": 72357,
+        "chunks": 1
+      },
+      "assets": [
+        {
+          "name": "index-B7U_vYlf.js",
+          "raw": 805166,
+          "gzip": 170640,
+          "brotli": 124179
+        },
+        {
+          "name": "index.html",
+          "raw": 420,
+          "gzip": 288,
+          "brotli": 212
+        }
+      ],
+      "totalBytes": {
+        "raw": 805586,
+        "gzip": 170928,
+        "brotli": 124391
+      },
+      "startupEntryMs": {
+        "samples": [
+          1146.468799,
+          1542.3919380000002,
+          224.43304000000006
+        ],
+        "median": 1146.468799,
+        "p95": 1542.3919380000002
+      },
+      "editTransformMs": {
+        "samples": [
+          205.798949,
+          306.4881750000004,
+          69.69446700000003
+        ],
+        "median": 205.798949,
+        "p95": 306.4881750000004
+      },
+      "ssr": {
+        "expected": 100,
+        "rendered": 100,
+        "eligible": true,
+        "htmlBytes": {
+          "raw": 36184,
+          "gzip": 5633,
+          "brotli": 5632
+        },
+        "milliseconds": {
+          "samples": [
+            2.0607159999999567,
+            1.837372999994841,
+            1.5184819999994943,
+            1.420062000004691,
+            1.4469009999957052,
+            1.5194209999972372,
+            0.9212029999980587,
+            1.501620000002731,
+            1.0123349999994389,
+            0.6891340000001946,
+            0.7949119999975665,
+            0.6511110000064946,
+            0.6461960000015097,
+            0.7186840000067605,
+            0.637773999995261,
+            1.2870909999983269,
+            1.4035560000047553,
+            1.2949549999975716,
+            1.9181019999959972,
+            1.395741000000271,
+            1.4460920000055921,
+            1.5305630000002566,
+            0.8673170000038226,
+            1.5607969999982743,
+            0.9873920000027283,
+            0.737583000001905,
+            0.667979000005289,
+            0.7041270000045188,
+            0.6928729999999632,
+            0.6630379999987781
+          ],
+          "median": 1.2870909999983269,
+          "p95": 1.9181019999959972
+        }
+      }
+    }
+  ]
+}

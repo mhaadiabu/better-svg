@@ -72,6 +72,14 @@ options. For SVGO callbacks or custom plugins, set `svgoConfig` to a
 project-relative Node module that default-exports the same SVGO option
 accepted by `svgPlugin`.
 
+Existing SVG loaders must exclude `?better-svg` so they do not transform the same
+file twice. For webpack rules (including SVGR), add
+`resourceQuery: { not: [/^\?better-svg$/] }` alongside any existing query
+conditions. For Turbopack `"*.svg"` rules, combine the existing condition with
+`{ not: { query: /^\?better-svg$/ } }` using `{ all: [...] }`.
+The wrapper preserves existing rules and configuration; it does not rewrite
+third-party SVG loaders.
+
 [Next.js setup examples](https://svg.mhaadi.dev/docs?fw=react#nextjs)
 
 

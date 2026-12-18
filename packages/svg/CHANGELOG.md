@@ -15,6 +15,9 @@
 - Keep first-use and ID-heavy artwork on direct traversal.
 - Reuse compiled ID reference locations to skip invariant artwork when assigning instance IDs.
 - Resolve timing references without repeatedly sorting artwork IDs.
+- Reuse decoded data-URL markup across React, Astro and shared runtime loaders when caching is enabled.
+- Decode Astro data URLs once per load and avoid serializing full data URLs for cache hits.
+- Avoid deeply reactive proxies for immutable Vue and Svelte artwork state.
 
 ## 0.5.3 (Unreleased)
 

@@ -34,7 +34,7 @@
 
   const controller = createSvgController();
   const present = createSvgPresentation<string>();
-  let state: SvgState = $state({ status: "loading" });
+  let state: SvgState = $state.raw({ status: "loading" });
 
   $effect(() => {
     const props: SvelteSvgProps = {

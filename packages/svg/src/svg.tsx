@@ -2,7 +2,8 @@ import * as React from "react";
 import { ensureParsedSvg, resolveMarkup, resolveSource, type SvgNameInput } from "./core/index.js";
 import { createSvgId, scopeParsedSvgIds } from "./core/ids.js";
 import { getCachedMarkup } from "./core/cache.js";
-import { decodeDataUrl, isInlineSvg } from "./core/url.js";
+import { resolveDataSvg } from "./core/data.js";
+import { isInlineSvg } from "./core/url.js";
 
 import type { ParsedInlineSvg } from "./core/sanitize.js";
 import { useSvgArtwork, type SvgArtworkProps } from "./svg-artwork.js";
@@ -84,7 +85,7 @@ export const SVG: SvgComponent = React.forwardRef<SVGSVGElement, SvgProps>(
       const trimmed = request.source.trim();
       const markup = isInlineSvg(trimmed)
         ? trimmed
-        : (decodeDataUrl(trimmed) ??
+        : (resolveDataSvg(trimmed, request.cache) ??
           (request.cache && request.fetchOptions === undefined
             ? getCachedMarkup(request.source)
             : undefined));

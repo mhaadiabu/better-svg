@@ -1,9 +1,14 @@
 # Changelog
 
-## 0.5.4 (Unreleased)
+## 0.6.0 (Unreleased)
+
+### Added
+
+- Add an opt-in `staticContent` Vite setting that pre-renders ID-free static imports, reducing first-render work while retaining dynamic presentation fallbacks.
 
 ### Changed
 
+- Avoid compiling reference plans on first use and use direct traversal for dense-ID artwork.
 - Reuse compiled ID reference locations to skip invariant artwork when assigning instance IDs.
 - Resolve timing references without repeatedly sorting artwork IDs.
 

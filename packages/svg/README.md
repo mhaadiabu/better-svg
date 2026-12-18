@@ -43,3 +43,16 @@ See the [docs](https://svg.mhaadi.dev/docs) for loading and fallback states, acc
 ## License
 
 [MIT](./LICENSE)
+
+
+### Pre-render static content
+
+For ID-free `?better-svg` React imports, `svgPlugin({ staticContent: true })`
+pre-renders the invariant child markup at build time. First renders can skip
+unpacking the artwork tree and serializing children. Colour overrides, titles,
+descriptions, root IDs, refs and callbacks retain their normal behaviour through
+the existing runtime fallback. Artwork containing IDs uses the normal path.
+
+This option defaults to false: it includes both rendered markup and the fallback
+tree, increasing delivered bytes. Use it when first-render CPU matters more than
+payload size, and measure your own artwork. It does not enable shared symbols.

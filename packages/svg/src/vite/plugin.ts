@@ -129,6 +129,7 @@ export type SvgPluginOptions = {
   pruneLocal?: boolean;
   svgo?: SvgoOption;
   precompiled?: boolean | "tree";
+  staticContent?: boolean;
   /**
    * Catalog source scan. On by default; `false` disables it and an
    * object adjusts scope (`include`, `exclude`, `strict`,
@@ -627,8 +628,10 @@ export const svgPlugin = (options: SvgPluginOptions = {}): Plugin => {
         /\\/g,
         "/",
       );
+      const { buildStaticSvgContent } = await import("./precompile.js");
+      const compiled = options.staticContent ? buildStaticSvgContent(source, name) : undefined;
       return `import { createStaticSvg } from ${JSON.stringify(runtime)};
-export default /* @__PURE__ */ createStaticSvg(${node});`;
+export default /* @__PURE__ */ createStaticSvg(${node}${compiled ? `,${JSON.stringify(compiled)}` : ""});`;
     },
     async transform(code, id, transformOptions) {
       const [path = ""] = id.replace(/\\/g, "/").split("?");

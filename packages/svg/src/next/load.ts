@@ -18,8 +18,8 @@ import {
   readLocalSvgs,
 } from "../build-tools/local.js";
 import { resolveCatalogOptions } from "../build-tools/options.js";
-import { scanCatalogNames, scanLocalSvgNames } from "../build-tools/scan.js";
-import type { SvgoOption } from "../build-tools/svgo.js";
+import { scanCatalogNames, scanLocalSvgNames } from "../vite/scan.js";
+import type { SvgoOption } from "../vite/svgo.js";
 import { clearCatalogCache } from "../core/catalog.js";
 import type { NextSvgOptions } from "./index.js";
 

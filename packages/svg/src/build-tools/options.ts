@@ -1,4 +1,4 @@
-import type { SvgoOption } from "./svgo.js";
+import type { SvgoOption } from "../vite/svgo.js";
 
 export type CatalogScanOptions = {
   include?: string[];
@@ -112,4 +112,4 @@ export type SvgPluginOptions = {
 
 export type LocalSvgOptions = SvgPluginOptions;
 
-export type { SvgoOptions, SvgoOption } from "./svgo.js";
+export type { SvgoOptions, SvgoOption } from "../vite/svgo.js";

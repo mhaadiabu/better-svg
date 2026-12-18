@@ -1,7 +1,7 @@
 import { readdir, readFile, realpath, stat } from "node:fs/promises";
 import { relative, resolve, sep } from "node:path";
-import { buildPackedSvg, buildPrecompiledSvg } from "./precompile.js";
-import { runSvgoPass } from "./svgo.js";
+import { buildPackedSvg, buildPrecompiledSvg } from "../vite/precompile.js";
+import { runSvgoPass } from "../vite/svgo.js";
 import type { SvgPluginOptions } from "./options.js";
 
 export const defaultSvgDirs = ["src/assets/svg", "app/assets/svg"];
@@ -41,7 +41,7 @@ export const compileStaticSvg = async (
   svgo: SvgPluginOptions["svgo"],
   runtime: string,
 ) => {
-  const { node } = buildPrecompiledSvg(await optimizeSvg(markup, name, svgo), name);
+  const node = buildPackedSvg(await optimizeSvg(markup, name, svgo), name, true);
   return `import { createStaticSvg } from ${JSON.stringify(runtime)};
 export default /* @__PURE__ */ createStaticSvg(${JSON.stringify(node)});`;
 };

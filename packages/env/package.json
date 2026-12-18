@@ -7,13 +7,13 @@
     "./web": "./src/web.ts"
   },
   "dependencies": {
-    "@t3-oss/env-core": "^0.13.1",
+    "@t3-oss/env-core": "^0.13.11",
     "dotenv": "catalog:",
     "zod": "catalog:"
   },
   "devDependencies": {
     "@better-svg/config": "workspace:*",
     "@better-svg/infra": "workspace:*",
-    "typescript": "catalog:"
+    "tsrs": "catalog:"
   }
 }

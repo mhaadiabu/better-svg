@@ -9,7 +9,7 @@ import {
   validatePathList,
   type SvgPluginOptions,
 } from "../build-tools/options.js";
-import type { SvgoOptions } from "../build-tools/svgo.js";
+import type { SvgoOptions } from "../vite/svgo.js";
 import { clearCatalogCache } from "../core/catalog.js";
 import type { LoaderOptions } from "./load.js";
 

@@ -12,10 +12,11 @@ const pluginFor = (profile, root) => {
       dirs: ["icons"],
       svgo: profile.svgo,
       precompiled: profile.precompiled,
+      pruneLocal: profile.sparse === true,
     };
     return profile.released
       ? localSvgs(options)
-      : svgPlugin({ ...options, catalog: false, pruneLocal: profile.sparse === true });
+      : svgPlugin({ ...options, catalog: false });
   }
   if (profile.kind === "unplugin") {
     return icons({
@@ -44,6 +45,7 @@ export const viteConfig = (profile) => {
     base: `/${profile.id}/`,
     logLevel: "silent",
     clearScreen: false,
+    resolve: { dedupe: ["react", "react-dom"] },
     plugins: [pluginFor(profile, root)],
     ssr: profile.released ? { noExternal: ["@mhaadi/svg-released"] } : undefined,
     optimizeDeps: profile.released ? { exclude: ["@mhaadi/svg-released"] } : undefined,

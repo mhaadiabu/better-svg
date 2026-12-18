@@ -8,7 +8,7 @@ import {
   resolveIconSource,
 } from "../core/catalog.js";
 import { writeCatalogNameTypes, type CatalogNameEntry } from "../core/names-codegen.js";
-import type { ScanResult, ScanHint } from "./scan.js";
+import type { ScanResult, ScanHint } from "../vite/scan.js";
 import type { CatalogScanOptions } from "./options.js";
 
 const pluginPrefix = "[@mhaadi/svg]";

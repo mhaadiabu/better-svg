@@ -7,6 +7,18 @@
 - Discover local SVGs and register literal catalog names with `withSvg` in Next.js. The integration supports webpack and Turbopack, refreshes the registry during development, defers unused local icons in production, and generates catalog name types.
 - Use `?better-svg` in a Next.js Client Component to render an SVG inline in the initial HTML. Configure SVGO and precompilation through the Next.js integration.
 
+## 0.5.3 (Unreleased)
+
+### Changed
+
+- Reduce the JavaScript needed for pages that import many static React SVGs with `?better-svg`.
+- Use less memory when scanning large Vite projects and reuse catalog names when refreshing TypeScript suggestions.
+- Reuse the catalog scan results for unchanged files during Vite development.
+- Reuse optimized and precompiled SVG data across Vite rebuilds and load the XML compiler when an import needs it.
+- Reduce work when serializing SVGs, scoping IDs, and looking up repeated or mixed sets of cached icons.
+- Emit fewer JavaScript bytes for large precompiled SVG registries and reuse unchanged artwork when scoping per-instance IDs.
+- Refresh workspace dependencies and keep Vite registration side-effect-only.
+
 ## 0.5.1
 
 ### Fixed
@@ -107,7 +119,7 @@ See the [React benchmark results](https://svg.mhaadi.dev/benchmarks) for bundle 
 - Use `@xmldom/xmldom` for Astro and React Native parsing without a browser DOM. Browser adapters continue to use the browser parser.
 - Share a bounded markup cache across JavaScript adapters and reuse parsed trees without mutating them for instance IDs or labels.
 - Serialize transformed markup only when rendering needs it and reuse unchanged child markup when labels change.
-- Add website version history, framework-specific docs and search, wrapping example tabs, and debounced copy buttons. Remove Flutter from the documentation site.
+- Add website version history, framework-specific docs and search, wrapping example tabs, and debounced copy buttons.
 
 ### Fixed
 

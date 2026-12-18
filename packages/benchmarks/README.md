@@ -8,6 +8,8 @@ The [November 13 pilot](baselines/2026-11-13/README.md) contains findings, raw
 measurements, and the generated report. It is a decision aid, not a leaderboard.
 The [published versus current comparison](baselines/2026-11-18-release-comparison/README.md)
 adds the npm release and groups competitors by workflow.
+The [November 21 performance stack comparison](baselines/2026-11-21-performance-stack/README.md)
+reports the full Node and Ardia rerun on BetterSVG 0.5.2.
 
 ## Run it
 
@@ -73,7 +75,7 @@ collection reject tracked changes to benchmark inputs or a different source comm
 - Node SSR: count rendered SVGs before comparing timings. An empty or wrapper-only
   response is unsupported for static SSR, not a performance win.
 
-Astro, automatic catalog discovery, React Native, Flutter, real mobile hardware,
+Astro, automatic catalog discovery, React Native, real mobile hardware,
 and browser engines other than the recorded engine require separate runs. Desktop
 viewport emulation is not a mobile-device measurement.
 

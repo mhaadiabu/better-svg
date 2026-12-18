@@ -51,7 +51,7 @@ for compatible `?better-svg` imports in production builds. Repeated instances
 reference the same asset with `<use>`. Source is sanitised before emission.
 Root props, refs and per-instance title/description remain on each outer SVG.
 Explicit fill/stroke overrides use the original inline renderer. Development,
-absolute asset bases, source IDs, embedded styles, classes, references and
+absolute or relative asset bases, source IDs, embedded styles, classes, references and
 non-geometric artwork also retain inline rendering. No document-global host is
 created, so instances need no registration or cleanup and roots share no mutable
 registry. SSR emits the asset reference; the browser fetches it before displaying

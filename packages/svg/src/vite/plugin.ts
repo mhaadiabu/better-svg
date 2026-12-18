@@ -489,13 +489,19 @@ export const svgPlugin = (options: SvgPluginOptions = {}): Plugin => {
   return {
     name: "@mhaadi/svg",
     enforce: "pre",
-    config: () => ({
-      ssr: { noExternal: ["@mhaadi/svg"] },
-      optimizeDeps: { exclude: ["@mhaadi/svg"] },
-    }),
+    config: (config) => {
+      if (options.staticSprite && config?.base !== undefined)
+        spriteAssetsAllowed = config.base.startsWith("/") && !config.base.startsWith("//");
+      return {
+        ssr: { noExternal: ["@mhaadi/svg"] },
+        optimizeDeps: { exclude: ["@mhaadi/svg"] },
+      };
+    },
     configResolved(config) {
       root = config.root;
-      spriteAssetsAllowed = !/^[a-z][\w+.-]*:|^\/\//i.test(config.base);
+      if (options.staticSprite)
+        spriteAssetsAllowed &&=
+          (config.base ?? "/").startsWith("/") && !(config.base ?? "/").startsWith("//");
       pruneLocal = config.command === "build" && options.pruneLocal !== false;
       clearCatalogCache();
       syncCatalogTypes();

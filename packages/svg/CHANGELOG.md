@@ -2,6 +2,10 @@
 
 ## 0.6.0 (Unreleased)
 
+### Fixed
+
+- Keep static sprites inline for relative asset bases so server and client URLs agree.
+
 ### Added
 
 - Opt into shared same-origin external sprites for compatible static React imports with `staticSprite`.

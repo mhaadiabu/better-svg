@@ -29,3 +29,37 @@ Further coverage needed before broadening eligibility: visible paint, multiple
 browser engines, independent rotating runs, dynamic colour and callback probes,
 and the remaining runtime/cache/adapter performance initiative. The current
 implementation intentionally does not support gradients or masks in sprites.
+
+## Follow-up: server parity and delivery
+
+`node packages/benchmarks/sprite-ssr.mjs` now builds real Vite server and client
+bundles for `/`, `/nested/` and `./`. It imports the server bundle in Node and
+renders actual server HTML. Root/nested URLs match client asset references.
+Relative bases exposed a mismatch because Vite normalises the server base; both
+sides now fall back inline. The main probe writes ssr.html using real server HTML.
+`hydrateReal()` checks its hydration and callback/ref path. The follow-up reported
+zero recoverable errors and one load callback; `fallbackProbe()` verified
+sprite → explicit fill inline → sprite, preserving the single callback with
+original markup. These checks use actual compiled imports, not a browser SSR
+approximation. Absolute external bases remain conservatively inline.
+
+`delivery.json` records four production rounds rotating inline/cold/warm delivery.
+Cold queries use unique URLs; warm queries reuse the same URL after prewarming.
+All twelve probes reached 100×10 geometry. Cold geometry readiness was 7.4–12.5 ms,
+warm 1.1–3.2 ms, inline 0.5–7.4 ms. rAF was available in eleven probes; one timed
+out after 250 ms, so no stable paint timing can be claimed. `rendered.png` captures
+the actual external symbol painted as a black 100×10 strip. Geometry readiness
+and the next frame opportunity are not precise first-pixel timestamps. Runs share
+one browser document/process; cold query busting does not reset DNS or OS caches.
+No network throttling was applied. The cold asset fetch can outweigh DOM savings.
+
+Use `runDelivery(mode, key, assetURL)` in the served page to reproduce: `inline`
+ignores assetURL; `sprite` fetches it with the supplied query key. The current
+fixture's asset URL is reported by the real build and run(). The helper polls
+geometry with a five-second bound and records frame availability separately.
+
+Local lint, types, all 330 existing tests (one skipped) and package builds passed
+after the relative-base correction. No new unit tests. #89 separately implements
+bounded data-URL decode reuse and shallow immutable Vue state; no code from it
+or #87 is included here. Their pending 0.6.0 changelogs and #87's createStaticSvg
+signature still require explicit integration reconciliation.

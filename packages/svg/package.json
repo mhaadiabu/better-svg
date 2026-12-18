@@ -120,6 +120,10 @@
     },
     "./next/static": {
       "types": "./src/vite/static.d.ts"
+    },
+    "./react-static": {
+      "types": "./dist/react-static.d.ts",
+      "import": "./dist/react-static.js"
     }
   },
   "publishConfig": {

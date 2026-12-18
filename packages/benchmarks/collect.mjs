@@ -37,7 +37,15 @@ const run = async ({ repetitions = 15, warmups = 3, coldRepetitions = 15 } = {})
       coldRuns: [],
       coldRepetitions,
     };
-    const scenarios = ["one", "grid-24", "repeated-1000", "unique-100"];
+    const scenarios = [
+      "one",
+      "grid-24",
+      "repeated-1000",
+      "unique-100",
+      "zero-complex-24",
+      "sparse-complex-24",
+      "dense-complex-24",
+    ];
     for (const [index, scenario] of scenarios.entries()) {
       const order = configuration.profiles
         .slice(index)

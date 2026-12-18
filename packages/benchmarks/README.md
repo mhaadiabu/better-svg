@@ -163,3 +163,20 @@ serialization, and a static-component SSR render with an accessible title.
 They are separate operations, not timings subtracted from unrelated profiles.
 These Vite-loaded source measurements include development transforms and are not
 production bundle or browser measurements, even with NODE_ENV=production.
+
+The browser matrix now records hydration commits and recoverable errors separately.
+It generates the initial HTML with browser-side `renderToString`, so this probes
+React hydration mechanics with available browser modules, not actual Node SSR
+eligibility. Use the Node SSR results to determine whether a profile can provide
+that HTML from a server. Server rendering and assigning initial HTML are outside
+the hydration timer. Paint remains a separate opportunity measurement.
+
+`rotate-stages.mjs` runs four fresh-process pairs, alternating original/candidate
+order. It temporarily creates an original ID module from a4c3fb4 next to the
+source, compares scoped nodes and markup on every fixture, and removes the module
+on completion. Do not run other workloads while collecting performance results.
+Only the isolated ID stages use the selected module; SSR always uses the current
+runtime and must not be interpreted as an original/candidate SSR comparison.
+`bundle-stages.mjs` measures the isolated ID entry as a minified ES module, including
+its dependencies; run while the original module exists. This is not a consumer
+application bundle measurement.

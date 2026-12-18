@@ -2,16 +2,23 @@ import * as React from "react";
 import { createRoot, hydrateRoot } from "react-dom/client";
 import { renderToString } from "react-dom/server";
 import { flushSync } from "react-dom";
+import { createStaticSvg as createProductionSvg } from "../svg/src/react-static.tsx";
 import { createStaticSvg } from "./static-runtime.tsx";
+import { parseXmlSvg } from "../svg/src/core/xml.ts";
+import { parseInlineSvg } from "../svg/src/core/sanitize.ts";
 import { buildStaticReactChildren } from "./static-codegen.mjs";
 const summarize = (samples) => ({
   samples,
   median: [...samples].sort((a, b) => a - b)[Math.floor(samples.length / 2)],
 });
 const stage = document.getElementById("stage");
-window.runExperiment = () => {
+window.runExperiment = ({
+  pathCounts = [1, 24, 100],
+  instanceCounts = [1, 24, 100],
+  selectedVariants = ["markup", "elements", "sprite"],
+} = {}) => {
   const results = [];
-  for (const paths of [1, 24, 100]) {
+  for (const paths of pathCounts) {
     const nodes = Array.from({ length: paths }, (_, i) => ({
       tag: "path",
       attrs: [{ name: "d", value: `M${i} 0h10v10z` }],
@@ -26,12 +33,33 @@ window.runExperiment = () => {
     const children = new Function("createElement", `return ${buildStaticReactChildren(ast)}`)(
       React.createElement,
     );
+    const symbolId = `benchmark-symbol-${paths}`;
+    let sprite = document.getElementById(symbolId);
+    if (!sprite) {
+      const host = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+      host.setAttribute("width", "0");
+      host.setAttribute("height", "0");
+      host.setAttribute("aria-hidden", "true");
+      host.innerHTML = `<defs><symbol id="${symbolId}" viewBox="0 0 100 100">${nodes.map((node) => `<path d="${node.attrs[0].value}"/>`).join("")}</symbol></defs>`;
+      document.body.append(host);
+    }
+    const Sprite = (props) =>
+      React.createElement(
+        "svg",
+        { ...props, viewBox: "0 0 100 100" },
+        React.createElement("use", { href: `#${symbolId}` }),
+      );
     const variants = {
+      prerendered: createProductionSvg(packed, {
+        attrs: { viewBox: "0 0 100 100" },
+        innerHTML: nodes.map((node) => `<path d="${node.attrs[0].value}"/>`).join(""),
+      }),
+      sprite: Sprite,
       markup: createStaticSvg(packed),
       elements: createStaticSvg(packed, children),
     };
-    for (const instances of [1, 24, 100]) {
-      for (const variant of ["markup", "elements"]) {
+    for (const instances of instanceCounts) {
+      for (const variant of selectedVariants) {
         const Icon = variants[variant];
         const treeFor = (opacity) =>
           React.createElement(
@@ -62,7 +90,11 @@ window.runExperiment = () => {
             });
           });
           const hydration = performance.now() - start;
-          if (stage.querySelectorAll("path").length !== paths * instances)
+          if (
+            variant === "sprite"
+              ? stage.querySelectorAll("use").length !== instances
+              : stage.querySelectorAll("path").length !== paths * instances
+          )
             throw new Error("Missing paths");
           flushSync(() => hydrated.unmount());
           if (repetition >= 5) {
@@ -81,6 +113,31 @@ window.runExperiment = () => {
           ),
         });
       }
+    }
+  }
+  return results;
+};
+
+window.runParserExperiment = () => {
+  const results = [];
+  for (const paths of [1, 24, 100, 1000]) {
+    const markup = `<svg xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="paint"><stop stop-color="red"/></linearGradient></defs><g fill="url(#paint)">${Array.from({ length: paths }, (_, i) => `<path d="M${i} 0h10v10z"/>`).join("")}</g></svg>`;
+    const native = parseInlineSvg(markup, true);
+    const independent = parseXmlSvg(markup, true);
+    if (JSON.stringify(native.node) !== JSON.stringify(independent.node))
+      throw new Error("Parser output differs");
+    for (const [variant, parse] of [
+      ["DOMParser", parseInlineSvg],
+      ["xmldom", parseXmlSvg],
+    ]) {
+      const samples = [];
+      for (let repetition = 0; repetition < 130; repetition++) {
+        const start = performance.now();
+        parse(markup, true);
+        const elapsed = performance.now() - start;
+        if (repetition >= 30) samples.push(elapsed);
+      }
+      results.push({ paths, variant, ...summarize(samples) });
     }
   }
   return results;

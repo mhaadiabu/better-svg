@@ -113,6 +113,7 @@ const sample = async (indices, phase) => {
     mountCommitMs,
     readyMs,
     paintOpportunityMs,
+    hydrationSource: "browser-renderToString",
     hydrationCommitMs,
     hydrationErrors,
     serverRendered,
@@ -142,6 +143,10 @@ const runSuite = async ({ repetitions = 15, warmups = 3, scenario: selectedScena
       ),
     ],
   ];
+  for (const kind of ["zero", "sparse", "dense"]) {
+    const index = names.indexOf(`workload-${kind}-1000`);
+    if (index >= 0) workloads.push([`${kind}-complex-24`, Array(24).fill(index)]);
+  }
   if (selectedScenario && !workloads.some(([name]) => name === selectedScenario))
     throw new Error(`Unknown scenario: ${selectedScenario}`);
   if (document.visibilityState !== "visible") throw new Error("The benchmark page must be visible");

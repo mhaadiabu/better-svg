@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.4 (Unreleased)
+
+### Changed
+
+- Reuse compiled ID reference locations to skip invariant artwork when assigning instance IDs.
+- Resolve timing references without repeatedly sorting artwork IDs.
+
 ## 0.5.3 (Unreleased)
 
 ### Changed

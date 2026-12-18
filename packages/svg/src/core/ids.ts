@@ -58,9 +58,14 @@ export const rewriteSvgValue = (name: string, value: string, ids: ReadonlyMap<st
       .split(";")
       .map((timing) => {
         const trimmed = timing.trimStart();
-        const id = [...ids.keys()]
-          .sort((a, b) => b.length - a.length)
-          .find((id) => trimmed.startsWith(`${id}.`));
+        let id: string | undefined;
+        for (let dot = trimmed.lastIndexOf("."); dot > 0; dot = trimmed.lastIndexOf(".", dot - 1)) {
+          const candidate = trimmed.slice(0, dot);
+          if (ids.has(candidate)) {
+            id = candidate;
+            break;
+          }
+        }
         return id ? timing.replace(id, ids.get(id) ?? id) : timing;
       })
       .join(";");
@@ -92,9 +97,40 @@ const rewriteStylesheet = (css: string, ids: ReadonlyMap<string, string>) => {
   });
 };
 
+type ReferencePlan = { attributes: number[]; children: number[]; style: boolean };
+const referencePlans = new WeakMap<SvgNode, ReferencePlan>();
+
+const referencePlan = (node: SvgNode): ReferencePlan => {
+  const cached = referencePlans.get(node);
+  if (cached) return cached;
+  const attributes = node.attrs.flatMap(({ name, value }, index) => {
+    const lower = name.toLowerCase();
+    return lower === "id" ||
+      idReferenceAttributes.has(lower) ||
+      lower === "begin" ||
+      lower === "end" ||
+      value.includes("#")
+      ? [index]
+      : [];
+  });
+  const style = node.tag.toLowerCase() === "style";
+  const children = node.children.flatMap((child, index) => {
+    const plan = referencePlan(child);
+    return (style && child.tag === "#text") || plan.attributes.length || plan.children.length
+      ? [index]
+      : [];
+  });
+  const plan = { attributes, children, style };
+  referencePlans.set(node, plan);
+  return plan;
+};
+
 const rewriteNodeIds = (node: SvgNode, ids: ReadonlyMap<string, string>): SvgNode => {
+  const plan = referencePlan(node);
+  if (!plan.attributes.length && !plan.children.length) return node;
   let attrs = node.attrs;
-  for (const [index, attr] of node.attrs.entries()) {
+  for (const index of plan.attributes) {
+    const attr = node.attrs[index]!;
     const { name, value } = attr;
     const next =
       name.toLowerCase() === "id" ? (ids.get(value) ?? value) : rewriteSvgValue(name, value, ids);
@@ -104,8 +140,9 @@ const rewriteNodeIds = (node: SvgNode, ids: ReadonlyMap<string, string>): SvgNod
   }
 
   let children = node.children;
-  const style = node.tag.toLowerCase() === "style";
-  for (const [index, child] of node.children.entries()) {
+  const style = plan.style;
+  for (const index of plan.children) {
+    const child = node.children[index]!;
     let next = child;
     if (style && child.tag === "#text") {
       const text = rewriteStylesheet(child.text ?? "", ids);

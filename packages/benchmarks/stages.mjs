@@ -1,3 +1,5 @@
+import { cpus, platform } from "node:os";
+import { execFileSync } from "node:child_process";
 import { createServer } from "vite";
 import { performance } from "node:perf_hooks";
 import { writeFile } from "node:fs/promises";
@@ -73,9 +75,17 @@ try {
           return performance.now() - start;
         }),
       );
+      const secondUse = summarize(
+        coldInputs.map((input, i) => {
+          const start = performance.now();
+          scopeParsedSvgIds(input, `second-${i}`);
+          return performance.now() - start;
+        }),
+      );
       results.push({
         kind,
         firstUse,
+        secondUse,
         generatedBytes: generated?.length ?? null,
         plainSsr: measure(plainSsr),
         compiledSsr: compiled ? measure(compiledSsr) : null,
@@ -88,7 +98,14 @@ try {
       });
     }
   }
-  const output = { node: process.version, results };
+  const output = {
+    node: process.version,
+    cpu: cpus()[0].model,
+    platform: platform(),
+    sourceCommit: execFileSync("git", ["rev-parse", "HEAD"], { encoding: "utf8" }).trim(),
+    variant: process.env.SVG_IDS_MODULE ?? "candidate",
+    results,
+  };
   await writeFile(
     process.env.SVG_STAGE_OUTPUT ?? "/tmp/svg-stages.json",
     JSON.stringify(output, null, 2),

@@ -1,4 +1,5 @@
-import { decodeDataUrl, isInlineSvg } from "./url.js";
+import { resolveDataSvg } from "./data.js";
+import { isInlineSvg } from "./url.js";
 import {
   loadDeferredLocalSvg,
   resolveSvgSource as resolveLocalSvg,
@@ -101,15 +102,8 @@ export const resolveMarkup = async (source: string, options: ResolveOptions): Pr
   const trimmed = source.trim();
   if (!trimmed) throw new Error("SVG src is required.");
   if (isInlineSvg(trimmed)) return trimmed;
-  if (/^data:image\/svg\+xml/i.test(trimmed)) {
-    const cached = options.cache ? getCachedMarkup(trimmed, options.redirect) : undefined;
-    if (cached !== undefined) return cached;
-    const dataSvg = decodeDataUrl(trimmed);
-    if (dataSvg) {
-      if (options.cache) cacheMarkup(trimmed, dataSvg, options.redirect);
-      return dataSvg;
-    }
-  }
+  const dataSvg = resolveDataSvg(trimmed, options.cache);
+  if (dataSvg) return dataSvg;
   if (options.signal.aborted)
     throw options.signal.reason ?? new DOMException("The operation was aborted.", "AbortError");
 

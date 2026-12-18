@@ -67,3 +67,36 @@ on presentation effect cleanup; without a browser profile showing that root-only
 work is material, this PR does not change those mutation semantics. Catalogue
 pruning and deferred-delivery paths remain as measured by #87, with no new
 transport/privacy policy or DOM-independent parser introduced here.
+
+## Shared React/Astro synchronous data resolution
+
+React's immediate path and Astro's validation path now share `resolveDataSvg`
+with resolveMarkup. The helper stores raw decoded markup in the existing bounded
+markup cache using the data URL itself as key. Network entries keep their existing
+JSON tuple keys, redirect distinctions and public/private policies. Valid data
+keys start with data:, whereas network tuple keys start with [, so the key
+namespaces cannot collide. There is still only one shared 500-entry budget.
+
+An ephemeral real-adapter probe mounted React and called loadAstroSvg, checking
+both percent-encoded and base64 data. For each adapter and encoding, three loads
+decoded once with cache enabled and three times with cache:false. React SSR
+performed zero decodes, preserving its loading-only server output. Callback counts
+were three per three loads; Astro's callback remained asynchronous. Unsafe SVG
+children were removed. Empty and malformed SVG data URLs, non-SVG data URLs and
+disallowed Astro origins retained rejection. The temporary scripts were removed;
+no unit-test files were introduced. These are ordinary React mounts, not Strict
+Mode development double-render counts.
+
+`data-lookup.json` isolates actual cache getter calls with four alternating-order
+pairs of 500 hits. At 1,000 paths JSON-key hits took 5.43–12.76 ms per group versus
+0.0140–0.0143 ms with raw data keys. This is a cache-key microbenchmark, not an
+adapter or frame speedup. `shared-data.json` repeats the runtime/data/cache/network
+probe using the shared helper. Host and process noise still apply to comparisons
+with earlier independent runs. Existing hit/bypass/clear/eviction assertions and
+public/private HTTP/cancellation checks continue to pass.
+
+Malformed React data URLs retain their existing asynchronous fetch/error fallback
+and are not negative-cached; the optimisation targets valid SVG data. Large unique
+data URLs still cost one decode and one parse, and the existing cache bound counts
+entries rather than bytes. No HTTP policy, redirect validation or sanitisation
+bypass is introduced. Source and scoped-ID rendering logic remains unchanged.

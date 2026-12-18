@@ -4,7 +4,8 @@
 
 ### Changed
 
-- Reuse decoded data-URL markup when caching is enabled.
+- Reuse decoded data-URL markup across React, Astro and shared runtime loaders when caching is enabled.
+- Decode Astro data URLs once per load and avoid serializing full data URLs for cache hits.
 - Avoid deeply reactive proxies for immutable Vue and Svelte artwork state.
 
 ## 0.5.3 (Unreleased)

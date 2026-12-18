@@ -53,3 +53,40 @@ The prototype is therefore retained only as an experiment, not enabled by defaul
 
 Run `node experiment-serve.mjs` from this directory, open
 `http://127.0.0.1:4175/experiment`, then call `runExperiment()` in the browser.
+
+## Pre-rendered content and browser parser/symbol probes
+
+`compiled-content.json` measures the retained opt-in pre-rendered-markup approach,
+which avoids decoding the packed tree until a presentation override needs it.
+For 1,000 paths cold factory-plus-SSR medians were 0.547 ms normally and 0.00841 ms
+with pre-rendered markup (65x); warm results were 0.00768 and 0.00719 ms. The
+compressed fixture representation grew from 2,478 to 5,331 bytes. These are one
+source-loaded Node process and compressed data, not application bundle sizes.
+Exact SSR output matched normal rendering for plain, labelled, colour-overridden,
+and caller-ID/style/ARIA cases. This is opt-in, because the payload tradeoff is
+substantial. ID-containing artwork retains its existing path.
+
+`parser-sprite-browser.json` contains further development-browser probes:
+
+- Native DOMParser versus xmldom sanitised ASTs matched on the tested workload.
+  At 100 paths medians were 0.6 versus 0.3 ms; at 1,000 they were 4.8 versus
+  6.5 ms. No browser-parser replacement is retained. This small safe fixture is
+  not a security corpus or proof of parser equivalence.
+- For 100 copies of 100 paths, the shared-symbol prototype reduced mount from
+  17.9 to 5.1 ms and hydration from 23.6 to 2.9 ms. Instance ARIA labels remain on
+  outer SVGs; the shared definition is hidden. It deliberately only probes
+  ID-free geometry. CSS targeting descendants, internal IDs, per-instance
+  gradients/masks, SSR definition delivery and cross-browser behaviour have not
+  been established, so it is not a published renderer.
+- Pre-rendered content warm mount was 19.7 versus 17.9 ms for normal markup and
+  hydration 25.5 versus 23.6 ms. It targets cold setup, not faster DOM construction.
+
+The browser runs used fixed order and synchronous commits without paint. They
+are exploratory comparisons; use the production experiment and repeated rotating
+runs for stronger conclusions. Run `node experiment-production.mjs` to build and
+serve the experiment at port 4176 without React development instrumentation.
+
+The adaptive reference strategy now defers plan compilation to reuse and uses
+normal traversal for dense IDs. Second-use cost is recorded separately, rather
+than hidden in warmups. The initial after.json describes the first prototype;
+consult rotated results for the final strategy.

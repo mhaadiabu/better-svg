@@ -12,7 +12,10 @@ await mkdir(output, { recursive: true });
 const { stdout } = await execute("git", ["show", "a4c3fb4:packages/svg/src/core/ids.ts"]);
 await writeFile(original, stdout, { flag: "wx" });
 try {
-  for (let repetition = 0; repetition < 4; repetition++) {
+  const runs = Number(process.env.SVG_STAGE_RUNS ?? 4);
+  if (!Number.isInteger(runs) || runs < 2 || runs > 10)
+    throw new Error("SVG_STAGE_RUNS must be between 2 and 10");
+  for (let repetition = 0; repetition < runs; repetition++) {
     for (const variant of repetition % 2 ? ["candidate", "original"] : ["original", "candidate"]) {
       const result = await execute(process.execPath, ["stages.mjs"], {
         cwd: directory,

@@ -8,6 +8,9 @@ try {
   const { renderNode } = await server.ssrLoadModule("../svg/src/core/ast.ts");
   const { resolveMarkup } = await server.ssrLoadModule("../svg/src/core/resolve.ts");
   const { clearSvgCache } = await server.ssrLoadModule("../svg/src/core/cache.ts");
+  const { proxy } = await import(
+    createRequire(new URL("../svg/package.json", import.meta.url)).resolve("svelte/internal/client")
+  );
   const results = [];
   for (const paths of [1, 1000]) {
     const markup = `<svg>${'<path d="M0 0h10v10z"/>'.repeat(paths)}</svg>`;
@@ -36,7 +39,10 @@ try {
       await resolveMarkup(data, { signal: new AbortController().signal, cache: true });
     const dataMs = performance.now() - start;
     globalThis.decodeURIComponent = original;
+    const svelteDeep = proxy({ status: "ready", content: parsed });
     results.push({
+      svelteDeep: measure(() => renderNode(svelteDeep.content.node)),
+      svelteRaw: measure(() => renderNode(parsed.node)),
       paths,
       deep: measure(() => renderNode(deep.value.content.node)),
       shallow: measure(() => renderNode(shallow.value.content.node)),
@@ -93,7 +99,44 @@ try {
   } finally {
     await new Promise((resolve) => http.close(resolve));
   }
-  console.log(JSON.stringify({ results, network, cancellation: true }));
+  clearSvgCache();
+  const data = "data:image/svg+xml," + encodeURIComponent("<svg><path/></svg>");
+  const originalDecode = globalThis.decodeURIComponent;
+  let decodeCount = 0;
+  globalThis.decodeURIComponent = (value) => {
+    decodeCount++;
+    return originalDecode(value);
+  };
+  const resolveData = (cache = true, source = data) =>
+    resolveMarkup(source, { signal: new AbortController().signal, cache });
+  try {
+    await resolveData();
+    await resolveData();
+    if (decodeCount !== 1) throw new Error("Data cache hit failed");
+    await resolveData(false);
+    await resolveData(false);
+    if (decodeCount !== 3) throw new Error("Cache bypass failed");
+    clearSvgCache();
+    await resolveData();
+    if (decodeCount !== 4) throw new Error("Cache clear failed");
+    for (let index = 0; index < 501; index++)
+      await resolveData(
+        true,
+        "data:image/svg+xml," + encodeURIComponent(`<svg data-index="${index}"/>`),
+      );
+    await resolveData();
+    if (decodeCount !== 506) throw new Error("Bounded eviction failed");
+  } finally {
+    globalThis.decodeURIComponent = originalDecode;
+  }
+  console.log(
+    JSON.stringify({
+      results,
+      network,
+      cancellation: true,
+      dataCache: { hit: true, bypass: true, clear: true, eviction: true, decodeCount },
+    }),
+  );
 } finally {
   await server.close();
 }

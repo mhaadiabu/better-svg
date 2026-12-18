@@ -5,7 +5,7 @@
 ### Changed
 
 - Reuse decoded data-URL markup when caching is enabled.
-- Avoid deeply reactive proxies for immutable Vue artwork state.
+- Avoid deeply reactive proxies for immutable Vue and Svelte artwork state.
 
 ## 0.5.3 (Unreleased)
 

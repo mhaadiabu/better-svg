@@ -34,12 +34,21 @@ Existing package tests, workspace type checks, lint, package and documentation
 builds, packed Node entry checks, source maps, and catalog declaration checks
 passed. A config factory check confirmed existing settings and callbacks survive.
 
-Browser hydration, development refresh, lazy chunk fetching, and the full
-catalog/error/config-format matrix still need independent runtime verification.
-These checks must not be inferred from successful production compilation.
+Browser checks also verified hydration of static, named local, and synthetic
+Iconify catalog artwork; ordinary SVG imports retained Next asset handling.
+Both development bundlers refreshed edited local artwork, discovered added files,
+and rendered fallback after removing the selected file. Production browser checks
+exercised runtime-selected local names and deferred registry loading. ESM and CJS
+configuration builds passed. Installed-collection typos failed strict catalog
+mode; malformed static SVGs and invalid wrapper options were rejected.
+
+The catalog fixture used a minimal installed Iconify-format test collection,
+rather than downloading a third-party collection. Browser checks used ephemeral
+fixtures and the shared preview browser; no unit tests were added.
 
 The Vite plugin, extractor, precompiler, and optimizer remain at the dev baseline.
 Their paths remain available to benchmarks and performance PRs #89, #87, and #88.
-The latter stack adds static artifact compilation beyond this baseline; reconcile
-Next's static helper with that API when integrating the stack. Both changes use
-a 0.6.0 changelog heading, which needs reconciliation before release.
+At combined head 074dd5c, buildPackedSvg still accepts the sanitise argument and
+createStaticSvg still supports one argument; the Next static helper is compatible.
+The reviewed dry merge conflicts only on package description and the overlapping
+0.6.0 changelog heading, which need reconciliation before release.

@@ -65,6 +65,10 @@ and the wrapper generates declarations for installed collections. It writes
 root. Use `catalog.types` to choose a different location or turn off generation.
 Use `catalog` to change the scan scope, configure strict mode, or disable scanning.
 
+When running `next build apps/web` from a monorepo root, set
+`root: resolve("apps/web")` in the second argument to `withSvg` (import
+`resolve` from `node:path`). The default root is `process.cwd()`.
+
 Set `dirs` to change the local folders. `precompiled: true` keeps the
 original registered XML for load callbacks, and `"tree"` ships a packed tree
 with reserialized XML. Install `svgo` to use `svgo: true` or declarative

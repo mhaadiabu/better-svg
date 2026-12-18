@@ -73,6 +73,9 @@ const sample = async (indices, phase) => {
   const sizeMismatch = bounds.filter(
     (box) => Math.abs(box.width - 24) > 0.1 || Math.abs(box.height - 24) > 0.1,
   ).length;
+  const resources = performance
+    .getEntriesByType("resource")
+    .filter((entry) => new URL(entry.name).pathname.startsWith("/icons/"));
   flushSync(() => activeRoot.unmount());
   const hydrationNodes = renderIcons(indices, 0);
   stage.innerHTML = renderToString(hydrationNodes);
@@ -98,9 +101,6 @@ const sample = async (indices, phase) => {
   const updateFrames = await settle();
   const updatePaintOpportunityMs = performance.now() - beforeUpdate;
   const updates = stage.querySelectorAll('[data-bench-state="1"]').length;
-  const resources = performance
-    .getEntriesByType("resource")
-    .filter((entry) => new URL(entry.name).pathname.startsWith("/icons/"));
   return {
     phase,
     ...state,

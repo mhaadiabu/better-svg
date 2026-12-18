@@ -8,7 +8,7 @@
 
 ### Changed
 
-- Avoid compiling reference plans on first use and use direct traversal for dense-ID artwork.
+- Keep first-use and ID-heavy artwork on direct traversal.
 - Reuse compiled ID reference locations to skip invariant artwork when assigning instance IDs.
 - Resolve timing references without repeatedly sorting artwork IDs.
 

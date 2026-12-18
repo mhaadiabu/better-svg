@@ -90,3 +90,31 @@ The adaptive reference strategy now defers plan compilation to reuse and uses
 normal traversal for dense IDs. Second-use cost is recorded separately, rather
 than hidden in warmups. The initial after.json describes the first prototype;
 consult rotated results for the final strategy.
+
+## Final repeated comparisons
+
+`rotated/` retains two independent process pairs, with order original/candidate
+then candidate/original. Source revision and CPU are in each file. Final warm
+1,000-path/two-ID scoping medians were 0.107/0.109 ms originally and
+0.00636/0.00702 ms with reuse plans (15.5–16.9x). First-use medians were
+0.161/0.156 versus 0.157/0.162 ms. The plan cost moves to second use and is recorded
+in those files; it is not free. Artwork with more than 16 IDs uses direct traversal.
+The 3,000-ID workload had mixed results: warm 2.38/2.63 versus 2.62/2.48 ms and
+cold 4.28/4.76 versus 5.21/4.53 ms. The dense regression did not repeat consistently
+across order. Small one-path scoping did not show a repeatable regression; zero-ID
+warm values approach the timer/noise floor. This is two pairs, not a broad hardware
+survey. `id-bundle.json` records a 363-byte gzip increase for the isolated entry
+(2,428 to 2,791 bytes), including dependencies.
+
+`production-browser-0.json` through `production-browser-3.json` repeat the rendering
+probe in four fresh documents with rotating variant order and production React.
+At 100 instances of 100 paths, markup mount medians were 17.9–28.4 ms versus
+24.5–47.4 ms for React elements. Markup hydration was 1.3–2.0 ms versus
+15.1–27.2 ms for React elements. The hoisted-element default remains rejected.
+Pre-rendered-markup warm mount was 14.3–28.2 ms and hydration 0.9–2.1 ms; warm
+benefit is not consistent. The shared-symbol probe mounted in 0.9–2.2 ms and
+hydrated in 0.4–0.8 ms, but still lacks the compatibility proof described above.
+All runs reported zero recoverable hydration errors. These are synchronous commit
+timings, with no paint or layout measurements, in an off-screen browser tab.
+Timer resolution is 0.1 ms; tiny cases should not be ranked. Fresh documents do
+not reset the browser process, network cache or operating-system cache.

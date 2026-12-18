@@ -140,3 +140,14 @@ apps and builds in `.cache/`. Do not run browser benchmarks as timing gates in
 shared CI. Correctness failures disqualify only the affected comparison, not all
 other workflows. No overall winner, mobile extrapolation, or claims about untested
 exports should be drawn from a desktop pilot.
+
+## Repeated cold documents
+
+The collector also records 15 fresh-document first-use runs per profile and scenario
+in `coldRuns`, separately from the warm distributions in `runs`. Configure this with
+`svgCollection.run({ coldRepetitions: 15, repetitions: 15, warmups: 3 })`. Each cold
+run reloads the module graph and React root; HTTP, browser-process and OS caches
+remain warm. These are document-cold measurements, not network-cold measurements.
+Raw samples retain document time origins so isolation can be checked. The existing
+report consumes `runs`; inspect `coldRuns` directly until cold reporting is added.
+Do not attribute differences between profiles to individual pipeline stages.

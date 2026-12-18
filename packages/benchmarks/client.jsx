@@ -104,8 +104,8 @@ const sample = async (indices, phase) => {
 };
 
 const runSuite = async ({ repetitions = 15, warmups = 3, scenario: selectedScenario } = {}) => {
-  if (!Number.isInteger(repetitions) || repetitions < 1 || repetitions > 100)
-    throw new Error("repetitions must be an integer between 1 and 100");
+  if (!Number.isInteger(repetitions) || repetitions < 0 || repetitions > 100)
+    throw new Error("repetitions must be an integer between 0 and 100");
   if (!Number.isInteger(warmups) || warmups < 0 || warmups > 20)
     throw new Error("warmups must be between 0 and 20");
   const workloads = [

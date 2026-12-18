@@ -10,12 +10,18 @@ const load = async (path) => {
   while (performance.now() - started < 30_000) {
     await new Promise((resolve) => setTimeout(resolve, 50));
     const controller = frame.contentWindow?.svgBenchmark;
-    if (frame.contentWindow?.location.pathname === path && controller) return controller;
+    if (
+      frame.contentWindow?.location.pathname + frame.contentWindow?.location.search === path &&
+      controller
+    )
+      return controller;
   }
   throw new Error(`No benchmark controller at ${path}`);
 };
 
-const run = async ({ repetitions = 15, warmups = 3 } = {}) => {
+const run = async ({ repetitions = 15, warmups = 3, coldRepetitions = 15 } = {}) => {
+  if (!Number.isInteger(coldRepetitions) || coldRepetitions < 1 || coldRepetitions > 100)
+    throw new Error("coldRepetitions must be between 1 and 100");
   if (running) throw new Error("Collection is already running");
   running = true;
   button.disabled = true;
@@ -28,6 +34,8 @@ const run = async ({ repetitions = 15, warmups = 3 } = {}) => {
       collectedAt: new Date().toISOString(),
       runs: [],
       contracts: [],
+      coldRuns: [],
+      coldRepetitions,
     };
     const scenarios = ["one", "grid-24", "repeated-1000", "unique-100"];
     for (const [index, scenario] of scenarios.entries()) {
@@ -36,6 +44,10 @@ const run = async ({ repetitions = 15, warmups = 3 } = {}) => {
         .concat(configuration.profiles.slice(0, index));
       for (const profile of order) {
         status.textContent = `${profile}: ${scenario}`;
+        for (let repetition = 0; repetition < coldRepetitions; repetition++) {
+          const cold = await load(`/${profile}/?cold=${index}-${repetition}-${Date.now()}`);
+          data.coldRuns.push(await cold.runSuite({ scenario, repetitions: 0, warmups: 0 }));
+        }
         const controller = await load(`/${profile}/`);
         data.runs.push(await controller.runSuite({ scenario, repetitions, warmups }));
       }

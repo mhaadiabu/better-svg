@@ -54,7 +54,7 @@ export const narrow = {
   ],
 };
 
-export const profiles = [
+const allProfiles = [
   { id: "released-raw", kind: "better", released: true, svgo: false },
   { id: "released-precompiled", kind: "better", released: true, svgo: false, precompiled: true },
   { id: "released-url", kind: "url", released: true },
@@ -66,6 +66,7 @@ export const profiles = [
   { id: "better-precompiled-narrow", kind: "better", svgo: narrow, precompiled: true },
   { id: "better-tree", kind: "better", svgo: false, precompiled: "tree" },
   { id: "better-static", kind: "static", svgo: false },
+  { id: "better-static-content", kind: "static", svgo: false, staticContent: true },
   { id: "svgr-raw", kind: "svgr", svgo: false },
   { id: "svgr-optimized", kind: "svgr", svgo: true },
   { id: "unplugin-icons", kind: "unplugin" },
@@ -74,6 +75,13 @@ export const profiles = [
   { id: "react-svg", kind: "injector" },
   { id: "react-inlinesvg", kind: "inlinesvg" },
 ];
+
+const selectedProfiles = process.env.SVG_BENCH_PROFILES?.split(",").filter(Boolean);
+if (selectedProfiles?.some((id) => !allProfiles.some((profile) => profile.id === id)))
+  throw new Error("SVG_BENCH_PROFILES contains an unknown profile");
+export const profiles = selectedProfiles
+  ? allProfiles.filter((profile) => selectedProfiles.includes(profile.id))
+  : allProfiles;
 
 export const summarize = (values) => {
   const sorted = [...values].sort((left, right) => left - right);

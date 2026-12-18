@@ -140,3 +140,62 @@ apps and builds in `.cache/`. Do not run browser benchmarks as timing gates in
 shared CI. Correctness failures disqualify only the affected comparison, not all
 other workflows. No overall winner, mobile extrapolation, or claims about untested
 exports should be drawn from a desktop pilot.
+
+## Repeated cold documents
+
+The collector also records 15 fresh-document first-use runs per profile and scenario
+in `coldRuns`, separately from the warm distributions in `runs`. Configure this with
+`svgCollection.run({ coldRepetitions: 15, repetitions: 15, warmups: 3 })`. Each cold
+run reloads the module graph and React root; HTTP, browser-process and OS caches
+remain warm. These are document-cold measurements, not network-cold measurements.
+Raw samples retain document time origins so isolation can be checked. The existing
+report consumes `runs`; inspect `coldRuns` directly until cold reporting is added.
+Do not attribute differences between profiles to individual pipeline stages.
+
+## Isolated Node stages
+
+Run `NODE_ENV=production node stages.mjs` from this directory. Set
+`SVG_STAGE_OUTPUT=/absolute/output.json` to retain raw samples (default:
+`/tmp/svg-stages.json`). The deterministic gradient/mask workload scales invariant
+paths through 1, 24, 100 and 1,000. Each stage has 30 warmups and 100 samples.
+Stages cover XML parsing plus sanitisation, warm ID scoping, scoping plus
+serialization, and a static-component SSR render with an accessible title.
+They are separate operations, not timings subtracted from unrelated profiles.
+These Vite-loaded source measurements include development transforms and are not
+production bundle or browser measurements, even with NODE_ENV=production.
+
+The browser matrix now records hydration commits and recoverable errors separately.
+It generates the initial HTML with browser-side `renderToString`, so this probes
+React hydration mechanics with available browser modules, not actual Node SSR
+eligibility. Use the Node SSR results to determine whether a profile can provide
+that HTML from a server. Server rendering and assigning initial HTML are outside
+the hydration timer. Paint remains a separate opportunity measurement.
+
+`rotate-stages.mjs` runs four fresh-process pairs, alternating original/candidate
+order. It temporarily creates an original ID module from a4c3fb4 next to the
+source, compares scoped nodes and markup on every fixture, and removes the module
+on completion. Do not run other workloads while collecting performance results.
+Only the isolated ID stages use the selected module; SSR always uses the current
+runtime and must not be interpreted as an original/candidate SSR comparison.
+`bundle-stages.mjs` measures the isolated ID entry as a minified ES module, including
+its dependencies; run while the original module exists. This is not a consumer
+application bundle measurement.
+
+To run a focused workflow matrix, set `SVG_BENCH_PROFILES` to a comma-separated
+list of profile IDs for both preparation and measurement, for example:
+
+```sh
+SVG_BENCH_PROFILES=better-static,better-static-content,svgr-raw pnpm --filter @better-svg/benchmarks bench:prepare
+SVG_BENCH_PROFILES=better-static,better-static-content,svgr-raw SVG_BENCH_REPETITIONS=3 pnpm --filter @better-svg/benchmarks bench:node
+```
+
+The opt-in `better-static-content` profile retains fallback data and pre-renders
+ID-free children. Generated timing fixtures now include zero-ID paths, shared
+gradient/mask references and dense IDs at 24 and 1,000 paths/groups. The browser
+collector adds 24-instance complex scenarios, while the one-icon sparse build
+continues to reference only the first Lucide icon.
+
+The [December performance experiments](baselines/2026-12-18-reference-plan/README.md)
+include raw stages, repeated production-browser commits, build/delivery comparisons
+and limitations. No symbol renderer or alternate browser parser is enabled in the
+published package as a result of those exploratory probes.

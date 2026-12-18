@@ -52,6 +52,29 @@ for (const file of ["apps/web/public/favicon.svg", "apps/web/public/assets/svg/l
     markup: await readFile(join(root, file), "utf8"),
   });
 }
+for (const count of [24, 1000]) {
+  const paths = Array.from({ length: count }, (_, index) => `<path d="M${index} 0h10v10z"/>`).join(
+    "",
+  );
+  for (const kind of ["zero", "sparse", "dense"]) {
+    const body =
+      kind === "zero"
+        ? paths
+        : kind === "sparse"
+          ? `<defs><linearGradient id="paint"><stop stop-color="red"/><stop offset="1" stop-color="blue"/></linearGradient><mask id="mask"><rect width="100" height="100" fill="white"/></mask></defs><g fill="url(#paint)" mask="url(#mask)">${paths}</g>`
+          : Array.from(
+              { length: count },
+              (_, index) =>
+                `<g id="group-${index}" aria-labelledby="label-${index}"><title id="label-${index}">Shape</title><path id="path-${index}" d="M0 0h10v10z"/><use href="#path-${index}"/></g>`,
+            ).join("");
+    entries.push({
+      name: `workload-${kind}-${count}`,
+      group: "generated",
+      source: "deterministic workload",
+      markup: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">${body}</svg>`,
+    });
+  }
+}
 if (process.argv.includes("--corpus"))
   throw new Error("Use --trusted-corpus only for SVG files you trust to run in the browser.");
 const extraIndex = process.argv.indexOf("--trusted-corpus");

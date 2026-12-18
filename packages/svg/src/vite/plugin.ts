@@ -130,6 +130,7 @@ export type SvgPluginOptions = {
   svgo?: SvgoOption;
   precompiled?: boolean | "tree";
   staticSprite?: boolean;
+  staticContent?: boolean;
   /**
    * Catalog source scan. On by default; `false` disables it and an
    * object adjusts scope (`include`, `exclude`, `strict`,
@@ -146,7 +147,7 @@ type SvgCompiler = {
   compile: (
     name: string,
     markup: string,
-    mode: "tree" | "registry" | "legacy" | "static",
+    mode: "tree" | "registry" | "legacy" | "static" | "static-content",
   ) => string;
   registryTokens: string;
 };
@@ -283,6 +284,7 @@ export const svgPlugin = (options: SvgPluginOptions = {}): Plugin => {
           buildPackedRegistrySvg,
           buildPackedSvg,
           buildPrecompiledSvg,
+          buildStaticSvgArtifact,
           registrySvgTokens,
         }): SvgCompiler => ({
           registryTokens: `,${JSON.stringify(registrySvgTokens)}`,
@@ -290,6 +292,14 @@ export const svgPlugin = (options: SvgPluginOptions = {}): Plugin => {
             const key = `${mode}:${name}`;
             const cached = artifacts.get(key, markup);
             if (cached !== undefined) return cached;
+            if (mode === "static-content") {
+              const { node, content } = buildStaticSvgArtifact(markup, name);
+              return artifacts.set(
+                key,
+                markup,
+                `${JSON.stringify(node)}${content ? `,{compiled:${JSON.stringify(content)}}` : ""}`,
+              );
+            }
             const artifact =
               mode === "legacy"
                 ? buildPrecompiledSvg(markup, name)
@@ -631,19 +641,29 @@ export const svgPlugin = (options: SvgPluginOptions = {}): Plugin => {
       const name = relative(root, path).split(sep).join("/").slice(0, -4);
       const source = await optimizeSvg(await readFile(path, "utf8"), name);
       const { compile } = await loadCompiler();
-      const node = compile(name, source, "static");
+      let args: string;
+      if (options.staticSprite && spriteAssetsAllowed && !devServer) {
+        const { buildStaticSvgArtifact } = await import("./precompile.js");
+        const { node, sheet, content } = buildStaticSvgArtifact(
+          source,
+          name,
+          true,
+          !!options.staticContent,
+        );
+        args = JSON.stringify(node);
+        if (sheet) {
+          const sprite = this.emitFile({ type: "asset", name: "sprite.svg", source: sheet });
+          args += `,{sprite:import.meta.ROLLUP_FILE_URL_${sprite}+"#artwork"}`;
+        } else if (content) args += `,{compiled:${JSON.stringify(content)}}`;
+      } else {
+        args = compile(name, source, options.staticContent ? "static-content" : "static");
+      }
       const runtime = fileURLToPath(new URL("../react-static.js", import.meta.url)).replace(
         /\\/g,
         "/",
       );
-      let sprite: string | undefined;
-      if (options.staticSprite && spriteAssetsAllowed && !devServer) {
-        const { buildSpriteSvg } = await import("./precompile.js");
-        const sheet = buildSpriteSvg(source, name);
-        if (sheet) sprite = this.emitFile({ type: "asset", name: "sprite.svg", source: sheet });
-      }
       return `import { createStaticSvg } from ${JSON.stringify(runtime)};
-export default /* @__PURE__ */ createStaticSvg(${node}${sprite ? `,import.meta.ROLLUP_FILE_URL_${sprite}+"#artwork"` : ""});`;
+export default /* @__PURE__ */ createStaticSvg(${args});`;
     },
     async transform(code, id, transformOptions) {
       const [path = ""] = id.replace(/\\/g, "/").split("?");

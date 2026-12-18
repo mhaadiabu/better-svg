@@ -1,9 +1,8 @@
 # React external-sprite probe
 
-Independent branch from dev; does not include PR #87. Both PRs reserve the
-unreleased 0.6.0 version; their changelogs and createStaticSvg implementation
-must be reconciled before either stack is integrated. This branch does not depend
-on the pre-rendered-content implementation in #87.
+The original measurements below isolated sprite mode. The integrated compiler
+uses one sanitised tree and gives eligible sprites priority over pre-rendered
+content. Namespaced attributes keep the import inline to preserve XML bindings.
 
 Run `node packages/benchmarks/sprite.mjs` after building the SVG package. It builds
 actual Vite static imports with sprite mode enabled and a normal packed baseline,
@@ -59,7 +58,4 @@ fixture's asset URL is reported by the real build and run(). The helper polls
 geometry with a five-second bound and records frame availability separately.
 
 Local lint, types, all 330 existing tests (one skipped) and package builds passed
-after the relative-base correction. No new unit tests. #89 separately implements
-bounded data-URL decode reuse and shallow immutable Vue state; no code from it
-or #87 is included here. Their pending 0.6.0 changelogs and #87's createStaticSvg
-signature still require explicit integration reconciliation.
+after the relative-base correction. No new unit tests.

@@ -1,3 +1,4 @@
+import { renderNode, type SvgNode } from "../core/ast.js";
 import { inlineSvgFromNode } from "../core/sanitize.js";
 import { parseXmlNode } from "../core/xml.js";
 import type { PrecompiledLocalSvg } from "../core/local.js";
@@ -31,9 +32,45 @@ export const buildPackedRegistrySvg = (markup: string, name: string) =>
     (token) => registryTokenIds.get(token) ?? token,
   );
 
-export const buildStaticSvgArtifact = (markup: string, name: string) => {
+const buildSpriteSvg = (node: SvgNode) => {
+  const tags = new Set([
+    "svg",
+    "g",
+    "path",
+    "rect",
+    "circle",
+    "ellipse",
+    "line",
+    "polygon",
+    "polyline",
+  ]);
+  const eligible = (child: typeof node): boolean =>
+    child.tag === "#text"
+      ? !(child.text ?? "").trim()
+      : tags.has(child.tag) &&
+        child.attrs.every(
+          (attr) =>
+            !attr.name.includes(":") &&
+            !["id", "class", "style"].includes(attr.name.toLowerCase()) &&
+            !attr.name.startsWith("aria-") &&
+            !attr.value.toLowerCase().includes("url(") &&
+            !attr.name.toLowerCase().includes("href"),
+        ) &&
+        child.children.every(eligible);
+  if (!eligible(node)) return;
+  return `<svg xmlns="http://www.w3.org/2000/svg"><symbol id="artwork">${node.children.map(renderNode).join("")}</symbol></svg>`;
+};
+
+export const buildStaticSvgArtifact = (
+  markup: string,
+  name: string,
+  sprite = false,
+  preRender = true,
+) => {
   const node = parsePrecompiledSvg(markup, name, true);
   const packed = packSvgNode(node);
+  const sheet = sprite ? buildSpriteSvg(node) : undefined;
+  if (sheet || !preRender) return { node: packed, sheet };
   const hasIds = (child: typeof node): boolean =>
     child.attrs.some((attr) => attr.name.toLowerCase() === "id") || child.children.some(hasIds);
   if (hasIds(node)) return { node: packed };

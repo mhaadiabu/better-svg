@@ -50,7 +50,7 @@ window.runExperiment = ({
         React.createElement("use", { href: `#${symbolId}` }),
       );
     const variants = {
-      prerendered: createProductionSvg(packed, compiledContent),
+      prerendered: createProductionSvg(packed, { compiled: compiledContent }),
       sprite: Sprite,
       markup: createStaticSvg(packed),
       elements: createStaticSvg(packed, children),
@@ -147,7 +147,7 @@ window.runCompiledSemantics = async () => {
   if (buildStaticSvgArtifact('<svg><path id="shape"/></svg>', "ids").content !== undefined)
     throw new Error("ID artwork must use fallback");
   const results = [];
-  for (const Icon of [createProductionSvg(packed), createProductionSvg(packed, compiled)]) {
+  for (const Icon of [createProductionSvg(packed), createProductionSvg(packed, { compiled })]) {
     const root = createRoot(stage);
     const ref = React.createRef();
     const loads = [];

@@ -24,7 +24,7 @@ try {
     const markup = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">${Array.from({ length: paths }, (_, i) => `<path d="M${i} 0h10v10z"/>`).join("")}</svg>`;
     const { node: packed, content: compiled } = buildStaticSvgArtifact(markup, "fixture");
     const Plain = createStaticSvg(packed);
-    const Compiled = createStaticSvg(packed, compiled);
+    const Compiled = createStaticSvg(packed, { compiled });
     for (const props of [
       {},
       { title: "Artwork", desc: "Description" },
@@ -39,7 +39,8 @@ try {
     }
     const operations = {
       coldPlain: () => renderToString(React.createElement(createStaticSvg(packed))),
-      coldCompiled: () => renderToString(React.createElement(createStaticSvg(packed, compiled))),
+      coldCompiled: () =>
+        renderToString(React.createElement(createStaticSvg(packed, { compiled }))),
       warmPlain: () => renderToString(React.createElement(Plain)),
       warmCompiled: () => renderToString(React.createElement(Compiled)),
     };

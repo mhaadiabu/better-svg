@@ -5,9 +5,12 @@
 ### Fixed
 
 - Sanitize pre-rendered static content and its fallback tree together, including unsafe children, event attributes and root styles.
+- Keep artwork with namespaced attributes inline and avoid rescoping IDs when only paint changes.
+- Keep static sprites inline for relative asset bases so server and client URLs agree.
 
 ### Added
 
+- Opt into shared same-origin external sprites for compatible static React imports with `staticSprite`.
 - Add an opt-in `staticContent` Vite setting that pre-renders ID-free static imports, reducing first-render work while retaining dynamic presentation fallbacks.
 
 ### Changed

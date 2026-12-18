@@ -129,6 +129,7 @@ export type SvgPluginOptions = {
   pruneLocal?: boolean;
   svgo?: SvgoOption;
   precompiled?: boolean | "tree";
+  staticSprite?: boolean;
   staticContent?: boolean;
   /**
    * Catalog source scan. On by default; `false` disables it and an
@@ -296,7 +297,7 @@ export const svgPlugin = (options: SvgPluginOptions = {}): Plugin => {
               return artifacts.set(
                 key,
                 markup,
-                `${JSON.stringify(node)}${content ? `,${JSON.stringify(content)}` : ""}`,
+                `${JSON.stringify(node)}${content ? `,{compiled:${JSON.stringify(content)}}` : ""}`,
               );
             }
             const artifact =
@@ -345,6 +346,7 @@ export const svgPlugin = (options: SvgPluginOptions = {}): Plugin => {
   const catalogOptions = resolveCatalogOptions(options.catalog);
   const catalogStrict = catalogOptions?.strict === true;
   let root = "";
+  let spriteAssetsAllowed = true;
   let pruneLocal = false;
   let devServer: ViteDevServer | undefined;
   const deferredRegistries = new Map<string, string>();
@@ -497,12 +499,19 @@ export const svgPlugin = (options: SvgPluginOptions = {}): Plugin => {
   return {
     name: "@mhaadi/svg",
     enforce: "pre",
-    config: () => ({
-      ssr: { noExternal: ["@mhaadi/svg"] },
-      optimizeDeps: { exclude: ["@mhaadi/svg"] },
-    }),
+    config: (config) => {
+      if (options.staticSprite && config?.base !== undefined)
+        spriteAssetsAllowed = config.base.startsWith("/") && !config.base.startsWith("//");
+      return {
+        ssr: { noExternal: ["@mhaadi/svg"] },
+        optimizeDeps: { exclude: ["@mhaadi/svg"] },
+      };
+    },
     configResolved(config) {
       root = config.root;
+      if (options.staticSprite)
+        spriteAssetsAllowed &&=
+          (config.base ?? "/").startsWith("/") && !(config.base ?? "/").startsWith("//");
       pruneLocal = config.command === "build" && options.pruneLocal !== false;
       clearCatalogCache();
       syncCatalogTypes();
@@ -632,13 +641,29 @@ export const svgPlugin = (options: SvgPluginOptions = {}): Plugin => {
       const name = relative(root, path).split(sep).join("/").slice(0, -4);
       const source = await optimizeSvg(await readFile(path, "utf8"), name);
       const { compile } = await loadCompiler();
-      const node = compile(name, source, options.staticContent ? "static-content" : "static");
+      let args: string;
+      if (options.staticSprite && spriteAssetsAllowed && !devServer) {
+        const { buildStaticSvgArtifact } = await import("./precompile.js");
+        const { node, sheet, content } = buildStaticSvgArtifact(
+          source,
+          name,
+          true,
+          !!options.staticContent,
+        );
+        args = JSON.stringify(node);
+        if (sheet) {
+          const sprite = this.emitFile({ type: "asset", name: "sprite.svg", source: sheet });
+          args += `,{sprite:import.meta.ROLLUP_FILE_URL_${sprite}+"#artwork"}`;
+        } else if (content) args += `,{compiled:${JSON.stringify(content)}}`;
+      } else {
+        args = compile(name, source, options.staticContent ? "static-content" : "static");
+      }
       const runtime = fileURLToPath(new URL("../react-static.js", import.meta.url)).replace(
         /\\/g,
         "/",
       );
       return `import { createStaticSvg } from ${JSON.stringify(runtime)};
-export default /* @__PURE__ */ createStaticSvg(${node});`;
+export default /* @__PURE__ */ createStaticSvg(${args});`;
     },
     async transform(code, id, transformOptions) {
       const [path = ""] = id.replace(/\\/g, "/").split("?");

@@ -180,3 +180,22 @@ runtime and must not be interpreted as an original/candidate SSR comparison.
 `bundle-stages.mjs` measures the isolated ID entry as a minified ES module, including
 its dependencies; run while the original module exists. This is not a consumer
 application bundle measurement.
+
+To run a focused workflow matrix, set `SVG_BENCH_PROFILES` to a comma-separated
+list of profile IDs for both preparation and measurement, for example:
+
+```sh
+SVG_BENCH_PROFILES=better-static,better-static-content,svgr-raw pnpm --filter @better-svg/benchmarks bench:prepare
+SVG_BENCH_PROFILES=better-static,better-static-content,svgr-raw SVG_BENCH_REPETITIONS=3 pnpm --filter @better-svg/benchmarks bench:node
+```
+
+The opt-in `better-static-content` profile retains fallback data and pre-renders
+ID-free children. Generated timing fixtures now include zero-ID paths, shared
+gradient/mask references and dense IDs at 24 and 1,000 paths/groups. The browser
+collector adds 24-instance complex scenarios, while the one-icon sparse build
+continues to reference only the first Lucide icon.
+
+The [December performance experiments](baselines/2026-12-18-reference-plan/README.md)
+include raw stages, repeated production-browser commits, build/delivery comparisons
+and limitations. No symbol renderer or alternate browser parser is enabled in the
+published package as a result of those exploratory probes.

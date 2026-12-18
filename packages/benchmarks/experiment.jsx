@@ -142,3 +142,68 @@ window.runParserExperiment = () => {
   }
   return results;
 };
+
+window.runCompiledSemantics = async () => {
+  const { buildPackedSvg, buildStaticSvgContent } = await import("../svg/src/vite/precompile.ts");
+  const source =
+    '<svg xmlns="http://www.w3.org/2000/svg" class="artwork" style="color: red" viewBox="0 0 24 24"><path fill="#112233" d="M0 0h10v10z"/></svg>';
+  const packed = buildPackedSvg(source, "semantics");
+  const compiled = buildStaticSvgContent(source, "semantics");
+  if (buildStaticSvgContent('<svg><path id="shape"/></svg>', "ids") !== undefined)
+    throw new Error("ID artwork must use fallback");
+  const results = [];
+  for (const Icon of [createProductionSvg(packed), createProductionSvg(packed, compiled)]) {
+    const root = createRoot(stage);
+    const ref = React.createRef();
+    const loads = [];
+    let clicks = 0;
+    const props = {
+      ref,
+      width: 24,
+      height: 24,
+      onSvgLoad: (value) => loads.push(value),
+      onClick: () => clicks++,
+    };
+    flushSync(() => root.render(React.createElement(Icon, props)));
+    if (ref.current !== stage.firstChild) throw new Error("Ref mismatch");
+    ref.current.dispatchEvent(new MouseEvent("click", { bubbles: true }));
+    const plain = ref.current.outerHTML;
+    flushSync(() =>
+      root.render(
+        React.createElement(Icon, {
+          ...props,
+          uniqueIds: false,
+          title: "Artwork title",
+          desc: "Artwork description",
+          fill: "blue",
+          stroke: "green",
+          id: "caller",
+          className: "caller",
+          style: { opacity: 0.5 },
+        }),
+      ),
+    );
+    const svg = ref.current;
+    for (const attribute of ["aria-labelledby", "aria-describedby"]) {
+      const target = svg.getAttribute(attribute);
+      if (!target || ![...svg.querySelectorAll("[id]")].some((node) => node.id === target))
+        throw new Error("Broken accessible label");
+    }
+    let presented = svg.outerHTML;
+    for (const [index, node] of [...svg.querySelectorAll("[id]")].entries())
+      presented = presented.replaceAll(node.id, `label-${index}`);
+    if (clicks !== 1 || loads.length !== 2 || loads.some((value) => value !== loads[0]))
+      throw new Error("Callback mismatch");
+    results.push({ plain, presented, loads, clicks, ref: true });
+    flushSync(() => root.unmount());
+  }
+  if (JSON.stringify(results[0]) !== JSON.stringify(results[1]))
+    throw new Error("Dynamic fallback semantics differ");
+  return {
+    matched: true,
+    callbackCount: results[0].loads.length,
+    ref: true,
+    labels: true,
+    colourStyleAndRootId: true,
+  };
+};

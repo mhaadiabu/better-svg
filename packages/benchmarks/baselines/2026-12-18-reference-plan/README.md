@@ -118,3 +118,59 @@ All runs reported zero recoverable hydration errors. These are synchronous commi
 timings, with no paint or layout measurements, in an off-screen browser tab.
 Timer resolution is 0.1 ms; tiny cases should not be ranked. Fresh documents do
 not reset the browser process, network cache or operating-system cache.
+
+## Workflow, delivery and final verification
+
+`workflow-node.json` records three rotated build/dev repetitions for six profiles
+at f25cf63, using 108 timing assets: 100 Lucide icons, two repository assets and
+six deterministic zero/sparse/dense workloads. The SSR workload is the first 100
+Lucide icons, not the complex stress artwork; complex SSR is covered separately
+by the stage runs. All 18 dev workers completed without errors.
+
+| Raw workflow | Build median (ms) | Full JS gzip (bytes) | One-icon initial / total gzip | Node SSR SVGs |
+| --- | ---: | ---: | ---: | ---: |
+| Named raw | 384 | 170,577 | 81,014 / 106,638 | 0 |
+| Named tree | 350 | 170,643 | 80,671 / 106,894 | 0 |
+| Static import | 402 | 166,779 | 72,278 / 72,278 | 100 |
+| Static pre-rendered content | 355 | 170,641 | 72,357 / 72,357 | 100 |
+| Vite SVGR | 785 | 163,065 | 68,153 / 68,153 | 100 |
+| URL runtime | 289 | 142,655 | 78,800 / 78,800 | 0 |
+
+These bundles include the benchmark harness, including its browser-side SSR HTML
+generator. They are not package install sizes or a minimal consumer app. Compare
+profile deltas, not the absolute totals. Pre-rendered content added 3,862 gzip
+bytes for the full corpus and 79 bytes for one icon. Both static profiles produced
+identical 36,184-byte SSR HTML; warm 100-icon SSR medians were 0.693 and 0.562 ms
+respectively, versus 1.239 ms for SVGR. This is a single SSR process with 30 samples,
+not repeated independent SSR experiments. Build samples overlap; no build-speed
+win is claimed. URL output includes separately delivered assets, bringing its
+total compressed files to 187,224 bytes; no network-latency claim follows.
+
+Existing pruning substantially reduces initial and total JavaScript for named
+imports. Existing parsing/loading caches remain bounded; no new cache policy or
+loading API is introduced without evidence of a compatible improvement. Browser
+update costs are recorded in the production runs. Actual compressed HTTP delivery,
+network waterfalls, catalogue eviction under mixed navigation, and long-lived
+memory behaviour need a broader application workload before changing those paths.
+
+`compiled-content-0.json` through `compiled-content-3.json` repeat the retained
+factory/SSR probe in four fresh Node processes with alternating operation order.
+The 1,000-path cold case improved 22.8–67.7x. Warm values varied in both directions,
+and the one-path cold case regressed slightly in one run. Payload duplication is
+unchanged, which is why this remains opt-in. Reproduce with
+`NODE_ENV=production SVG_COMPILED_REVERSE=0 node compiled-content.mjs`, then reverse
+operation order with `SVG_COMPILED_REVERSE=1`. Set `SVG_COMPILED_OUTPUT` to retain
+independent runs.
+
+`compiled-semantics.json` records a production-browser comparison that mounted
+normal and compiled-content factories, checked refs and click callbacks, then
+updated title, description, fill, stroke, caller ID, classes, styles and unique-ID
+mode. Normalised DOM and callback output matched, both accessible references
+resolved, and ID-containing source was rejected by the compile-time eligibility
+check. This is a reproducible benchmark assertion (`runCompiledSemantics()`), not
+a newly introduced unit-test suite.
+
+Verification completed: workspace lint; SVG TypeScript and Angular type checks;
+330 existing tests passed, one skipped; JS/Svelte/Angular/Astro package builds;
+packed Node ESM entries, 76 sourcemaps and name types across eight adapters.
+No new unit tests were added. No merge, publish, tag or release occurred.

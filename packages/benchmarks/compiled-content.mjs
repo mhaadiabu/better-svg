@@ -40,19 +40,25 @@ try {
       )
         throw new Error("Compiled content semantics differ");
     }
+    const operations = {
+      coldPlain: () => renderToString(React.createElement(createStaticSvg(packed))),
+      coldCompiled: () => renderToString(React.createElement(createStaticSvg(packed, compiled))),
+      warmPlain: () => renderToString(React.createElement(Plain)),
+      warmCompiled: () => renderToString(React.createElement(Compiled)),
+    };
+    const order = Object.entries(operations);
+    if (process.env.SVG_COMPILED_REVERSE === "1") order.reverse();
     results.push({
       paths,
-      coldPlain: measure(() => renderToString(React.createElement(createStaticSvg(packed)))),
-      coldCompiled: measure(() =>
-        renderToString(React.createElement(createStaticSvg(packed, compiled))),
-      ),
-      warmPlain: measure(() => renderToString(React.createElement(Plain))),
-      warmCompiled: measure(() => renderToString(React.createElement(Compiled))),
+      ...Object.fromEntries(order.map(([name, operation]) => [name, measure(operation)])),
       plainGzip: gzipSync(JSON.stringify(packed)).length,
       compiledGzip: gzipSync(JSON.stringify([packed, compiled])).length,
     });
   }
-  await writeFile("/tmp/svg-compiled-content.json", JSON.stringify(results, null, 2));
+  await writeFile(
+    process.env.SVG_COMPILED_OUTPUT ?? "/tmp/svg-compiled-content.json",
+    JSON.stringify(results, null, 2),
+  );
   console.log(
     results.map(
       ({ paths, coldPlain, coldCompiled, warmPlain, warmCompiled, plainGzip, compiledGzip }) => ({

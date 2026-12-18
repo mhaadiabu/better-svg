@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.6.0 (Unreleased)
+
+### Changed
+
+- Reuse decoded data-URL markup when caching is enabled.
+- Avoid deeply reactive proxies for immutable Vue artwork state.
+
 ## 0.5.3 (Unreleased)
 
 ### Changed

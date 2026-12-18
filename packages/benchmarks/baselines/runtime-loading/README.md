@@ -1,0 +1,38 @@
+# Runtime loading and adapter probe
+
+Run `node runtime.mjs` from packages/benchmarks. Source-loaded Node/Vue microbench,
+20 warmups and 100 synchronous traversal samples, plus 500 sequential data-URL
+resolutions. This is not a browser frame benchmark or a cross-hardware claim.
+
+Before: 1,000-path Vue deep-ref traversal median 3.35 ms versus 0.394 ms shallow.
+The Vue adapter owns immutable state snapshots and only replaces state.value;
+shallowRef avoids proxying every nested AST node without exposing mutable state.
+The corresponding one-path probe was 0.0147 versus 0.00271 ms.
+
+The resolver decoded a repeated data URL 500 times with cache enabled. Reusing
+markup in the existing bounded cache reduces that to one. Large fixture total
+resolution time was 70.9 ms before and 38.3 ms after in independent single runs;
+tiny fixture total was effectively unchanged at 3.09 versus 3.08 ms. Cache-key
+construction and promise/controller overhead remain, so no claim of eliminating
+all resolution cost follows. clearSvgCache and the existing 500-entry cache bound
+apply; cache:false bypasses reuse. Sanitised parsed caches remain separate.
+
+Real loopback HTTP, 10 concurrent callers, 10 ms synthetic server delay: public
+responses used one request (73.3 ms cold group) and zero warm requests (0.067 ms).
+Private responses used ten requests and another warm request (50.5/13.1 ms).
+Cancelling one shared consumer left another consumer successful. Network cache,
+request joining, custom-fetch options and cancellation code are unchanged.
+Existing resolver and cache tests passed, including relevant isolation cases.
+
+Catalogue pruning was already measured in the independent #87 work. No catalogue
+or transport rewrite is included here: current profiles do not justify changing
+privacy-aware sharing or delivery semantics. Solid already uses shallow signals;
+Svelte and Angular need dedicated compiler/browser adapter probes before changes.
+No alternate parser or generic element renderer is introduced. The private
+controller request effects in Vue/Solid/Svelte already exclude presentation-only
+props; changing callback or root styling should not cause a network reload.
+
+This branch starts from dev and contains neither #87 nor #88. All reserve the
+same pending 0.6.0 release; changelog sections need integration before merging.
+Checks: workspace lint; SVG types, existing tests (330 passed, one skipped), and
+JS/Svelte/Angular/Astro builds passed. No unit tests were added.

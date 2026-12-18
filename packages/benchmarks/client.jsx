@@ -1,5 +1,6 @@
 import * as React from "react";
-import { createRoot } from "react-dom/client";
+import { renderToString } from "react-dom/server";
+import { createRoot, hydrateRoot } from "react-dom/client";
 import { flushSync } from "react-dom";
 import { RenderIcon, names, profile, fixtureHash, experimentHash } from "./adapter.jsx";
 
@@ -72,6 +73,25 @@ const sample = async (indices, phase) => {
   const sizeMismatch = bounds.filter(
     (box) => Math.abs(box.width - 24) > 0.1 || Math.abs(box.height - 24) > 0.1,
   ).length;
+  flushSync(() => activeRoot.unmount());
+  const hydrationNodes = renderIcons(indices, 0);
+  stage.innerHTML = renderToString(hydrationNodes);
+  const serverRendered = stage.querySelectorAll("svg").length;
+  const hydrationErrors = [];
+  let hydrationCommitMs = null;
+  if (serverRendered === indices.length) {
+    const hydrationStart = performance.now();
+    flushSync(() => {
+      activeRoot = hydrateRoot(stage, hydrationNodes, {
+        onRecoverableError: (error) => hydrationErrors.push(String(error)),
+      });
+    });
+    hydrationCommitMs = performance.now() - hydrationStart;
+    await settle();
+  } else {
+    activeRoot = createRoot(stage);
+    await ready(indices.length, () => flushSync(() => activeRoot.render(hydrationNodes)));
+  }
   const beforeUpdate = performance.now();
   flushSync(() => activeRoot.render(renderIcons(indices, 1)));
   const updateCommitMs = performance.now() - beforeUpdate;
@@ -93,6 +113,9 @@ const sample = async (indices, phase) => {
     mountCommitMs,
     readyMs,
     paintOpportunityMs,
+    hydrationCommitMs,
+    hydrationErrors,
+    serverRendered,
     updateCommitMs,
     updatePaintOpportunityMs,
     requests: resources.length,

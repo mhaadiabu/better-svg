@@ -26,3 +26,30 @@ attribute rewriting continue through the existing implementation.
 This phase does not establish browser mount or hydration gains, bundle impact,
 ID-heavy artwork gains, or a safe DOM-independent browser parser replacement.
 No release or tag has been created.
+
+## Specialised React children experiment
+
+`static-codegen.mjs` emits hoisted React element expressions for a conservative
+subset of zero-ID geometric artwork. `static-runtime.tsx` and
+`artwork-runtime.tsx` are benchmark-only runtime prototypes, retaining the normal
+presentation fallback when colour, labels or root IDs change the AST. The Vite
+plugin default and published runtime are unchanged by this experiment.
+
+`static-node.json` adds zero, sparse (two IDs) and dense (three IDs per group)
+workloads, plus first-use plans. Parsed SSR trees matched between compiled and
+markup variants for eligible cases; self-closing syntax differs. SSR was slower
+with React elements across all eligible sizes in this run.
+
+`static-browser.json` records 15 samples after five warmups in a Chromium preview
+using the Vite development server. No recoverable hydration errors were reported.
+At 100 instances of 100 paths, markup versus compiled-elements medians were:
+mount 18.8 versus 49.7 ms, updates 5.8 versus 20.8 ms, hydration 25.7 versus
+69.3 ms. A one-path/one-instance case favoured elements (mount 0.4 versus 0.3 ms).
+These are synchronous commit timings, without paint. The tab was not shown on
+screen; document.visibilityState reported visible. Variants ran in fixed order,
+React development instrumentation was enabled, and timer resolution was 0.1 ms.
+Production builds and rotating independent runs are needed before generalising.
+The prototype is therefore retained only as an experiment, not enabled by default.
+
+Run `node experiment-serve.mjs` from this directory, open
+`http://127.0.0.1:4175/experiment`, then call `runExperiment()` in the browser.

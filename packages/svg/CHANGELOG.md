@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.6.0 (Unreleased)
+
+### Added
+
+- Opt into shared same-origin external sprites for compatible static React imports with `staticSprite`.
+
 ## 0.5.3 (Unreleased)
 
 ### Changed

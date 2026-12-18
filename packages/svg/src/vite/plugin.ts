@@ -129,6 +129,7 @@ export type SvgPluginOptions = {
   pruneLocal?: boolean;
   svgo?: SvgoOption;
   precompiled?: boolean | "tree";
+  staticSprite?: boolean;
   /**
    * Catalog source scan. On by default; `false` disables it and an
    * object adjusts scope (`include`, `exclude`, `strict`,
@@ -335,6 +336,7 @@ export const svgPlugin = (options: SvgPluginOptions = {}): Plugin => {
   const catalogOptions = resolveCatalogOptions(options.catalog);
   const catalogStrict = catalogOptions?.strict === true;
   let root = "";
+  let spriteAssetsAllowed = true;
   let pruneLocal = false;
   let devServer: ViteDevServer | undefined;
   const deferredRegistries = new Map<string, string>();
@@ -493,6 +495,7 @@ export const svgPlugin = (options: SvgPluginOptions = {}): Plugin => {
     }),
     configResolved(config) {
       root = config.root;
+      spriteAssetsAllowed = !/^[a-z][\w+.-]*:|^\/\//i.test(config.base);
       pruneLocal = config.command === "build" && options.pruneLocal !== false;
       clearCatalogCache();
       syncCatalogTypes();
@@ -627,8 +630,14 @@ export const svgPlugin = (options: SvgPluginOptions = {}): Plugin => {
         /\\/g,
         "/",
       );
+      let sprite: string | undefined;
+      if (options.staticSprite && spriteAssetsAllowed && !devServer) {
+        const { buildSpriteSvg } = await import("./precompile.js");
+        const sheet = buildSpriteSvg(source, name);
+        if (sheet) sprite = this.emitFile({ type: "asset", name: "sprite.svg", source: sheet });
+      }
       return `import { createStaticSvg } from ${JSON.stringify(runtime)};
-export default /* @__PURE__ */ createStaticSvg(${node});`;
+export default /* @__PURE__ */ createStaticSvg(${node}${sprite ? `,import.meta.ROLLUP_FILE_URL_${sprite}+"#artwork"` : ""});`;
     },
     async transform(code, id, transformOptions) {
       const [path = ""] = id.replace(/\\/g, "/").split("?");

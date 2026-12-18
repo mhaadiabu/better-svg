@@ -43,3 +43,21 @@ See the [docs](https://svg.mhaadi.dev/docs) for loading and fallback states, acc
 ## License
 
 [MIT](./LICENSE)
+
+### Shared static sprites (React, opt-in)
+
+Set `svgPlugin({ staticSprite: true })` to emit same-origin external symbol assets
+for compatible `?better-svg` imports in production builds. Repeated instances
+reference the same asset with `<use>`. Source is sanitised before emission.
+Root props, refs and per-instance title/description remain on each outer SVG.
+Explicit fill/stroke overrides use the original inline renderer. Development,
+absolute asset bases, source IDs, embedded styles, classes, references and
+non-geometric artwork also retain inline rendering. No document-global host is
+created, so instances need no registration or cleanup and roots share no mutable
+registry. SSR emits the asset reference; the browser fetches it before displaying
+its contents, which can delay first paint compared with inline markup.
+
+Document CSS selectors cannot target paths inside an external symbol. Styling
+must target the wrapper and use inherited properties such as currentColor.
+Descendant mutation and descendant event targets are unavailable in sprite mode.
+Do not opt in when those behaviours are required. The default remains inline.

@@ -10,20 +10,27 @@ export type StaticSvgProps = SvgArtworkProps & {
   onSvgLoad?: (markup: string) => void;
 };
 
-export const createStaticSvg = (node: PackedSvgNode) => {
+export const createStaticSvg = (node: PackedSvgNode, sprite?: string) => {
   let content: ReturnType<typeof inlineSvgFromNode> | { packed: PackedSvgNode } = { packed: node };
   const getContent = () => {
     if ("packed" in content) content = inlineSvgFromNode(unpackSvgNode(content.packed));
     return content;
   };
+  let shared: ReturnType<typeof inlineSvgFromNode> | undefined;
+  const getShared = () =>
+    (shared ??= inlineSvgFromNode({
+      ...getContent().node,
+      children: [{ tag: "use", attrs: [{ name: "href", value: sprite! }], children: [] }],
+    }));
   let markup: string | undefined;
   const StaticSvg = React.forwardRef<SVGSVGElement, StaticSvgProps>(
     ({ uniqueIds = true, onSvgLoad, ...props }, ref) => {
       const prefix = `svg-${React.useId()}`;
       const parsed = React.useMemo(() => {
+        if (sprite && props.fill === undefined && props.stroke === undefined) return getShared();
         const parsed = getContent();
         return uniqueIds ? scopeParsedSvgIds(parsed, prefix) : parsed;
-      }, [prefix, uniqueIds]);
+      }, [prefix, uniqueIds, props.fill, props.stroke]);
       const onLoadRef = React.useRef(onSvgLoad);
       React.useEffect(() => {
         onLoadRef.current = onSvgLoad;

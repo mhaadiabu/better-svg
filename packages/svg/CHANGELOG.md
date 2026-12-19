@@ -11,6 +11,8 @@
 
 ### Changed
 
+- Reuse serialized unchanged SVG subtrees when scoping references in complex artwork.
+
 - Ship less JavaScript for static React imports and large precompiled icon registries.
 - Reduce memory use during Vite scans and reuse catalog results, optimized artwork, and precompiled SVGs across rebuilds.
 - Speed up serialization and repeated ID scoping by reusing unchanged artwork and cached reference locations. Changing paint alone no longer requires rescoping IDs.

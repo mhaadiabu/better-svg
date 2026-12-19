@@ -1,11 +1,11 @@
-import { renderNode, type SvgNode } from "./ast.js";
+import { createSvgRenderer, type SvgNode } from "./ast.js";
 import { inlineSvgFromNode, type ParsedInlineSvg } from "./sanitize.js";
 
 let nextId = 0;
 const instanceKey = Math.random().toString(36).slice(2);
 const rootOverrides = new WeakMap<ParsedInlineSvg, { id: string; content: ParsedInlineSvg }>();
 const contentIds = new WeakMap<ParsedInlineSvg, readonly string[]>();
-const renderedChildren = new WeakMap<SvgNode, string>();
+const renderNode = createSvgRenderer();
 
 const decodeCssId = (value: string) =>
   value.replace(
@@ -252,12 +252,7 @@ export const scopeParsedSvgIds = (content: ParsedInlineSvg, prefix: string): Par
     node.children
       .map((child, index) => {
         if (child !== content.node.children[index]) return renderNode(child);
-        let markup = renderedChildren.get(child);
-        if (markup === undefined) {
-          markup = renderNode(child);
-          renderedChildren.set(child, markup);
-        }
-        return markup;
+        return renderNode(child);
       })
       .join(""),
   );

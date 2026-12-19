@@ -181,7 +181,18 @@ export const sanitizeNode = (node: SvgNode): SvgNode | null => {
   };
 };
 
-const serializeNode = (node: SvgNode, html: boolean): string => {
+type RenderCache = { svg: WeakMap<SvgNode, string>; html: WeakMap<SvgNode, string> };
+
+const serializeNode = (node: SvgNode, html: boolean, cache?: RenderCache): string => {
+  const entries = html ? cache?.html : cache?.svg;
+  const cached = entries?.get(node);
+  if (cached !== undefined) return cached;
+  const markup = serializeUncachedNode(node, html, cache);
+  entries?.set(node, markup);
+  return markup;
+};
+
+const serializeUncachedNode = (node: SvgNode, html: boolean, cache?: RenderCache): string => {
   if (node.tag === "#comment") return `<!--${node.text ?? ""}-->`;
   if (node.tag === "#text") {
     return encodeText(node.text ?? "");
@@ -195,11 +206,16 @@ const serializeNode = (node: SvgNode, html: boolean): string => {
 
   const htmlChildren = tag === "foreignobject" || (html && tag !== "svg");
   markup += ">";
-  for (const child of node.children) markup += serializeNode(child, htmlChildren);
+  for (const child of node.children) markup += serializeNode(child, htmlChildren, cache);
   return `${markup}</${node.tag}>`;
 };
 
 export const renderNode = (node: SvgNode): string => serializeNode(node, false);
+
+export const createSvgRenderer = () => {
+  const cache: RenderCache = { svg: new WeakMap(), html: new WeakMap() };
+  return (node: SvgNode): string => serializeNode(node, false, cache);
+};
 
 export const toCamelCase = (value: string) =>
   value.replace(/^-/, "").replace(/-([a-z])/g, (_, char) => char.toUpperCase());

@@ -251,7 +251,11 @@ export const scopeParsedSvgIds = (content: ParsedInlineSvg, prefix: string): Par
       : rewriteNodeIds(content.node, ids);
   const parsed =
     names.length <= 16
-      ? inlineSvgFromNode(node, () => node.children.map(renderSparseNode).join(""))
+      ? inlineSvgFromNode(node, () =>
+          node.children
+            .map((child, index) => renderSparseNode(child, content.node.children[index]!))
+            .join(""),
+        )
       : inlineSvgFromNode(node, () =>
           node.children
             .map((child, index) => {

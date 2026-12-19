@@ -1,19 +1,30 @@
 import { execFile } from "node:child_process";
 import { promisify } from "node:util";
 import { writeFile, unlink, mkdir } from "node:fs/promises";
+import { resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 const execute = promisify(execFile);
 const directory = fileURLToPath(new URL(".", import.meta.url));
 const original = fileURLToPath(
   new URL("../svg/src/core/.benchmark-ids-original.ts", import.meta.url),
 );
-const output = fileURLToPath(new URL(".cache/rotated-stages/", import.meta.url));
+const output = resolve(directory, process.env.SVG_STAGE_DIRECTORY ?? ".cache/rotated-stages");
+const originalAst = fileURLToPath(
+  new URL("../svg/src/core/.benchmark-ast-original.ts", import.meta.url),
+);
 await mkdir(output, { recursive: true });
 const { stdout } = await execute("git", [
   "show",
   `${process.env.SVG_STAGE_REFERENCE ?? "a4c3fb4"}:packages/svg/src/core/ids.ts`,
 ]);
-await writeFile(original, stdout, { flag: "wx" });
+const { stdout: ast } = await execute("git", [
+  "show",
+  `${process.env.SVG_STAGE_REFERENCE ?? "a4c3fb4"}:packages/svg/src/core/ast.ts`,
+]);
+await writeFile(originalAst, ast, { flag: "wx" });
+await writeFile(original, stdout.replace('"./ast.js"', '"./.benchmark-ast-original.js"'), {
+  flag: "wx",
+});
 try {
   const runs = Number(process.env.SVG_STAGE_RUNS ?? 4);
   if (!Number.isInteger(runs) || runs < 2 || runs > 10)
@@ -38,4 +49,5 @@ try {
   }
 } finally {
   await unlink(original);
+  await unlink(originalAst);
 }

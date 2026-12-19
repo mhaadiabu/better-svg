@@ -15,6 +15,7 @@ const allowed = new Set(profiles.flatMap((profile) => [profile.id, `contracts-${
 const port = Number(process.env.PORT ?? 4174);
 const token = randomUUID();
 const prepared = await readPreparedManifest();
+let upload;
 const server = createServer(async (request, response) => {
   try {
     const host = request.headers.host;
@@ -50,7 +51,35 @@ const server = createServer(async (request, response) => {
         response.writeHead(400).end();
         return;
       }
-      await writeFile(join(cache, "browser.json"), JSON.stringify(data, null, 2));
+      if (data.uploadId !== undefined) {
+        if (data.index === 0) {
+          upload = {
+            id: data.uploadId,
+            index: 0,
+            data: { ...data, runs: [], coldRuns: [], contracts: [] },
+          };
+        }
+        if (
+          !upload ||
+          upload.id !== data.uploadId ||
+          upload.index !== data.index ||
+          !Array.isArray(data.coldRuns)
+        ) {
+          response.writeHead(409).end();
+          return;
+        }
+        for (const key of ["runs", "coldRuns", "contracts"]) upload.data[key].push(...data[key]);
+        upload.index++;
+        if (!data.final) {
+          response.writeHead(204).end();
+          return;
+        }
+        const { uploadId: _uploadId, index: _index, final: _final, ...complete } = upload.data;
+        await writeFile(join(cache, "browser.json"), JSON.stringify(complete, null, 2));
+        upload = undefined;
+      } else {
+        await writeFile(join(cache, "browser.json"), JSON.stringify(data, null, 2));
+      }
       response.writeHead(204).end();
       return;
     }

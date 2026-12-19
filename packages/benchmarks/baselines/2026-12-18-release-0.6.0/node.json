@@ -1,0 +1,5624 @@
+{
+  "manifest": {
+    "sourceCommit": "05aa4d39f943c3d51d5a32136fa1ee25a677ad2e",
+    "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+    "entries": [
+      {
+        "name": "lucide-a-arrow-down",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "4a7ffddafbe2f1476c54163bd9ae96c99ab4098ddeb36f04765d06964fc077c6",
+        "bytes": 295
+      },
+      {
+        "name": "lucide-align-horizontal-distribute-end",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "c175529c2f6fe49c1b0ee86e4df80545567a36d1cf7842586580d3ad074c069f",
+        "bytes": 339
+      },
+      {
+        "name": "lucide-ampersands",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "a8f99e7caf49b18ab6a2a49f67e11433cc49d87ac2750bde97762497d9c51e5c",
+        "bytes": 380
+      },
+      {
+        "name": "lucide-arrow-big-left-dash",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "ab155c47ced2063633ef6c9f2d7606c33b8155c24bfcf777767ce0b7e0be1459",
+        "bytes": 396
+      },
+      {
+        "name": "lucide-arrow-right",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "721cc82c036f861a3cd605e71f8f23aad93da3ae4290d08ebe1abd3a40c7c539",
+        "bytes": 241
+      },
+      {
+        "name": "lucide-arrows-to-axis-dashed-vertical",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "d73cc7299efb7ba78d453492e8b412fe9ccbe3ce3952cc1b3c0ea9b112a9f115",
+        "bytes": 290
+      },
+      {
+        "name": "lucide-badge-cent",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "3efe0211a2e4db053de2ef02ad150c93f98214078445c0b07f5ad91c2138a382",
+        "bytes": 426
+      },
+      {
+        "name": "lucide-banana",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "c7e5dad67d7afcdd40f8bece081e0643819c67f7f6c5a7528f7121dfe49f6456",
+        "bytes": 415
+      },
+      {
+        "name": "lucide-battery-medium",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "86c321bf046c91271c776aeb6b11c00b46d527d454eea056cec21ae347d15962",
+        "bytes": 300
+      },
+      {
+        "name": "lucide-between-horizontal-start",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "6870888a35723b33bafd9289e5d1704a1a00a50604c5d5f67ff0a2859b0cb62e",
+        "bytes": 336
+      },
+      {
+        "name": "lucide-bone-fracture",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "3c9d9930b9591421a174b2bd73b1c8892152c22aa097e37cfd42dbbf786c6c7e",
+        "bytes": 646
+      },
+      {
+        "name": "lucide-book-text",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "7ba9150cefe743927a7d2a080a013f0bd17fed20f3d99cda36827690fe8ea3c7",
+        "bytes": 318
+      },
+      {
+        "name": "lucide-box",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "76baae0f46e61110a4068d74c2fdcd463231fdfb56199a26864a9de2f06ee686",
+        "bytes": 383
+      },
+      {
+        "name": "lucide-broom",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "8f7d6ce9c29b6d52758113573a5513cb95cade0d38321e7a0af9d384ed930cc3",
+        "bytes": 396
+      },
+      {
+        "name": "lucide-calendar-arrow-right",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "1a724903bb0782c9543b060c31f832e28ae144ea13709ea6772395578a9ce059",
+        "bytes": 344
+      },
+      {
+        "name": "lucide-camera",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "a49f8adba4aa7c999100f5ee008a54d385a5a8d466cfed3f32a4054d38adf29e",
+        "bytes": 435
+      },
+      {
+        "name": "lucide-carets-from-axis-vertical",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "159a40c38f947bf815300eb4043b19c17608bae0ac41afd4d00d4d07ba6a6a2f",
+        "bytes": 401
+      },
+      {
+        "name": "lucide-chart-bar-increasing",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "4f4f1e0f917acaf99a4bc9642a935c2bd28a7f59402b080f6524f27bb87cd66e",
+        "bytes": 264
+      },
+      {
+        "name": "lucide-check",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "5673e7fb29e7a47d9a87e84224d6f85710998cb8a6e4486ada9207bad35c70c0",
+        "bytes": 234
+      },
+      {
+        "name": "lucide-chevrons-from-axis-dashed-vertical",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "3918301f96e40df1ec4cd6010e98d329d8fca486b0a06b22eb81749508e9a7fb",
+        "bytes": 272
+      },
+      {
+        "name": "lucide-circle-arrow-down",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "9825cee9c6975768109126329465908d49ed1e670c13883f2fb864a5eedcf55c",
+        "bytes": 278
+      },
+      {
+        "name": "lucide-circle-dollar-sign",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "a1b56b5091a5275e2f7fe79ca2f0b979f13f4cfcfd1ade9040c702792e798ab3",
+        "bytes": 304
+      },
+      {
+        "name": "lucide-circle-letter-k",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "067a928c1a13b5f1a38d7c2d254f3e565799bb28e758179fcf5d6e43ec838d9e",
+        "bytes": 282
+      },
+      {
+        "name": "lucide-circle-person-arms-spread",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "d2b9be660ec3beacb50bd7337b15e3d63ecd3f6d016ccfea38dc7e1bc957ade7",
+        "bytes": 353
+      },
+      {
+        "name": "lucide-clipboard-check",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "449b86002a40e9765405ea441777b73d7f729d6e20338dfefa0f7674c011edeb",
+        "bytes": 377
+      },
+      {
+        "name": "lucide-clock-8",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "b7f3ab1f24bd3b08ef5acafc2d7f71e848d8186582e906be25ba18fd09013514",
+        "bytes": 270
+      },
+      {
+        "name": "lucide-cloud-moon",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "15ea509d904a611e110947ef7cbe165b4617e3d764bf90f77bf00947ca6b3c27",
+        "bytes": 395
+      },
+      {
+        "name": "lucide-columns-3-cog",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "b0700b1ab07afa5f816244666b6e0b294cc0f27c4a1b561a2dcf3009e41e16ad",
+        "bytes": 509
+      },
+      {
+        "name": "lucide-copyleft",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "7f4aff9572f6e920ce788750f11221b0677b4261dd0a519c52f5dbf4d5051f6f",
+        "bytes": 286
+      },
+      {
+        "name": "lucide-crosshair",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "617d4363ef4deb9d8f5515a66d93f93ee220bfb5ea5c4d95366878322c908a32",
+        "bytes": 289
+      },
+      {
+        "name": "lucide-dessert",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "80634d295334f39ed75f3d2e83b8b1bfb7cee1e9b3fe367fe489183c01692b23",
+        "bytes": 438
+      },
+      {
+        "name": "lucide-dna",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "7f8d152a7e9a6dfd3aa92d4dd5a4e7643bcffb9656f3a391b75fea804896c082",
+        "bytes": 450
+      },
+      {
+        "name": "lucide-droplet",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "a3003fd66629ca8c0d77ae16c6c210bed46e7b914f3d3625fd9e10e2393964b6",
+        "bytes": 312
+      },
+      {
+        "name": "lucide-emirati-dirham",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "f57a2910d3f789db285c1cb3bae8fd85e32652163bf5a86d77fa527b1089527e",
+        "bytes": 307
+      },
+      {
+        "name": "lucide-face-slightly-smiling",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "f95d979a8c85e448176f00e9569c194754a176b675e8244177e8b63534052277",
+        "bytes": 299
+      },
+      {
+        "name": "lucide-file-chart-column-increasing",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "98ac16712c7ded1582acdc388ac5c5f361dcdba5ee0d197776e679f778e6754d",
+        "bytes": 393
+      },
+      {
+        "name": "lucide-file-key",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "f6d962bc5c8a7fe4f6664a3c45fa21032061c1e368b149bc30e7d637ae66c286",
+        "bytes": 406
+      },
+      {
+        "name": "lucide-file-sliders",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "5acf65549734d536260db5d376556b82d78b02c21881d1eac275a4ac077391e2",
+        "bytes": 399
+      },
+      {
+        "name": "lucide-filter-x",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "2e9546716f125db146679dc19f62bee37ee479c76fb1121ae93e83a0971ee6de",
+        "bytes": 277
+      },
+      {
+        "name": "lucide-flower-2",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "967d80e771ae9bd5e3575d362e11fcfbba3beb9b16002f2a6745e659a9e05154",
+        "bytes": 460
+      },
+      {
+        "name": "lucide-folder-network",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "17a65d5c998342598f3ba4a4c9dda34aeaf953f5b404c7879ef1bcc5c2727f04",
+        "bytes": 397
+      },
+      {
+        "name": "lucide-frame",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "a13a96e8436143de711f5a238738e7863678ce063f4f5d18bdf0f1ff240c6974",
+        "bytes": 249
+      },
+      {
+        "name": "lucide-georgian-lari",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "d4ecb1f97d9b24d6a19f06ce76ec51b156036a94dd497a2eb5f54eacd4a7b573",
+        "bytes": 260
+      },
+      {
+        "name": "lucide-github",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "42f0acbb3c9c971f14e29999c3ad09d6965b33ded3e539068b6ee2ac5605aa40",
+        "bytes": 499
+      },
+      {
+        "name": "lucide-grid-2x2-plus",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "52e031048bdcf435fc9a0313eac0474543e1d167918930908abcb088ecede8a1",
+        "bytes": 323
+      },
+      {
+        "name": "lucide-hand-metal",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "866e44bc1e35bb6edf7990445d74a39321f97e66f6dba41a6f43e6234029f2e9",
+        "bytes": 428
+      },
+      {
+        "name": "lucide-headphone-off",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "aa508a9e7e878ac70dc965c12a570c8420c587e3ab3d9de55245bd5a308e7755",
+        "bytes": 402
+      },
+      {
+        "name": "lucide-hourglass",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "45ac56a4da959da9f66c3ac501678239e00169b30e28f38eb6cf5205f57fe229",
+        "bytes": 379
+      },
+      {
+        "name": "lucide-image-upscale",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "fe5d16bd8440cd97a56e73386d6791fbfb3336fe4c879c06791e0a775a7cf46a",
+        "bytes": 396
+      },
+      {
+        "name": "lucide-key-round",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "8d5dd4ab532cafe234d4a99e4c3bbfaf68678178b99700744d2666757aadc87c",
+        "bytes": 451
+      },
+      {
+        "name": "lucide-layer-arrow-down",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "9e0d6b8ced9cef5149628efaf3d962570c56138b752dbde88d7b1533c2acbec1",
+        "bytes": 401
+      },
+      {
+        "name": "lucide-leafy-green",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "bc02e580d024eeeabf4fc8bc18982ab43493190d697d383cc013da8072c3f7e0",
+        "bytes": 515
+      },
+      {
+        "name": "lucide-letter-r",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "fa14f21fae23becb2472d0cacda06a87b44d9bfc53ff88a45bf0cb1d4f131306",
+        "bytes": 269
+      },
+      {
+        "name": "lucide-line-dot-right-horizontal",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "ec9f6335c64b96c7b4f60e943faf8aa838cbfca3e93cdd5ede44f5d39b8155d3",
+        "bytes": 265
+      },
+      {
+        "name": "lucide-list-music",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "7abc0a60e8dd297cff677ee1cc38eeb7762e189532500e330361058f26927cde",
+        "bytes": 283
+      },
+      {
+        "name": "lucide-log-out",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "5ee84babf041749277636d960355ab311d2a053a84ae98645c541645b9ae9208",
+        "bytes": 278
+      },
+      {
+        "name": "lucide-map-minus",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "205d383d965d468ebb019dce0cbb7ee885392a08dac918eb23c440e5da9d307b",
+        "bytes": 435
+      },
+      {
+        "name": "lucide-margin-top",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "564ec5bf609bc062002a22ed76b8ee2c440d867851d9d86b9bd1dcba1d0864af",
+        "bytes": 280
+      },
+      {
+        "name": "lucide-message-circle-off",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "810810bb99e44f7eac0679d5f6e8f5f5ab29f581dc49dc2bf5da530e2d1e26de",
+        "bytes": 409
+      },
+      {
+        "name": "lucide-message-square-x",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "36ffd475e9938c97bc60c3ee65637d4728743f2bb6de787fb079ae9d665a4dc1",
+        "bytes": 356
+      },
+      {
+        "name": "lucide-monitor-activity",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "b34100b32fce12caf1102a51d3f93dd614d13b33cbbd980c59c269bf8b4a7c9a",
+        "bytes": 414
+      },
+      {
+        "name": "lucide-mound-shovel",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "422182661ccd5076db39c3fd6173940daefee54b0905b343194e6aa9ad8a6bbd",
+        "bytes": 490
+      },
+      {
+        "name": "lucide-move-left",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "9cc2cc0a8ee71c6400e7738e99780c275823871295e2d661d2484b1d60e6a53d",
+        "bytes": 240
+      },
+      {
+        "name": "lucide-notebook-pen",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "18974695199592f45b6d990813d34094913816b9b712b016e57c903d6e4ffc0b",
+        "bytes": 453
+      },
+      {
+        "name": "lucide-package-open",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "65b7fd642bb8177400e50cfc60fea2a6e7e44adeba53e6b474122b36e98fde7d",
+        "bytes": 622
+      },
+      {
+        "name": "lucide-panel-right",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "68fc4b1d8383f96b9f00a33bd7a4c669e42484d9a08205f9f4c60bcebba584cf",
+        "bytes": 283
+      },
+      {
+        "name": "lucide-pen",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "cd13a6a83f1519648cba57108665b1e1ca9d7258e2cb3d4d3986afd18baea789",
+        "bytes": 347
+      },
+      {
+        "name": "lucide-phone-outgoing",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "ae95d66bf43353a1b4d4a414243ea2b9cc3569652ef1098b73e89a7d13964334",
+        "bytes": 450
+      },
+      {
+        "name": "lucide-play-off",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "3a97e8fffe5699914ac53b5ac5a89122f98f489bce8a00425d01ce1e3a4631a6",
+        "bytes": 324
+      },
+      {
+        "name": "lucide-printer-3d",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "4a498fd925aff3ca399668b12d0a5a067d34255ccd3dd7a35a8905345be330e4",
+        "bytes": 468
+      },
+      {
+        "name": "lucide-ratio",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "68078ad5bbe81de4262c6681963ee1f2a78b962c62c2fac5c7cc7f8934896e25",
+        "bytes": 312
+      },
+      {
+        "name": "lucide-refresh-ccw-dot",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "2e92c05ee63ac5972713cd5f0d5057a53b8fcf63bafbbb4141badd8b17da5fde",
+        "bytes": 400
+      },
+      {
+        "name": "lucide-rose",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "02d00632af9bed320112338f984cfd61da2aa59c1d732cc04ecfc41ad730cb54",
+        "bytes": 483
+      },
+      {
+        "name": "lucide-sailboat",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "162c4e807d89d25b65cefaf08e753561a8955606861d508d5a91747a143e3884",
+        "bytes": 375
+      },
+      {
+        "name": "lucide-scan-qr-code",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "628b42c7a2d6d232a00285eb2d1dab2ad6062fb55198efbab2c87545fc6453d1",
+        "bytes": 407
+      },
+      {
+        "name": "lucide-section",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "1db31e1f37c806652da0f5e0f8fbd4f57dd659a26e312de04dd8347d5c7ad58b",
+        "bytes": 328
+      },
+      {
+        "name": "lucide-shield-ban",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "5dffdea0eaa3f940dad937c4d44be37545168a8f83ebcc4eb864ccb58653d442",
+        "bytes": 405
+      },
+      {
+        "name": "lucide-shopping-cart",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "73539ef901cfbe356273ea573d5d7eb4ad328fac8381b1aee54af418fe57ad82",
+        "bytes": 447
+      },
+      {
+        "name": "lucide-sixteenth-notes",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "d7fe55fc9a1bd542a74584f30611a0fd6c97701d5a89bef42c413009e630b7ae",
+        "bytes": 355
+      },
+      {
+        "name": "lucide-spade",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "4520c66004140f979edbef44ee5a397a34b318a102a27cbe6682b36234176006",
+        "bytes": 381
+      },
+      {
+        "name": "lucide-square-arrow-down-left-exit",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "ceaa7c29721c614a726d36a0e7a70cf6fda701a8cfedde737e3d7abb3cc5a3dd",
+        "bytes": 294
+      },
+      {
+        "name": "lucide-square-axis-horizontal",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "193937eb0099b201725ea51e11f089b2057c2a746327512394ba5651a3e55c0f",
+        "bytes": 306
+      },
+      {
+        "name": "lucide-square-dashed-kanban",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "4db42161a27d7875f431d21ba6848c0318d9646c2ca94adbef77b9ef822db527",
+        "bytes": 360
+      },
+      {
+        "name": "lucide-square-letter-g",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "b2cc5b3484e42afc42cd44625898453bfedf0ad96c1378bdce3258c0259bae5f",
+        "bytes": 332
+      },
+      {
+        "name": "lucide-square-m",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "a93a7ed417ae60a0f6a589748fb71ce1cfd623f42f1aa8e3abc08af4de3a7c65",
+        "bytes": 354
+      },
+      {
+        "name": "lucide-square-round-corner",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "9dd28d4607b5bb4a73f6c7abccf8f6c312e333d1f369182b39876eea262441a5",
+        "bytes": 294
+      },
+      {
+        "name": "lucide-squirrel",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "c7e69db5c69f55dc798adc4b3e449fd33dfe67886e269879ad719747784472d1",
+        "bytes": 457
+      },
+      {
+        "name": "lucide-stretch-horizontal",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "a27a8f3af415272e6047c185cd9f166dbb59d661ae51bddaac529a69481d50f1",
+        "bytes": 311
+      },
+      {
+        "name": "lucide-swiss-franc",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "efb75d4adf3c1fe4eeb20a97c4a3535e6717f0af5f2780b4ae3093af7b5d726a",
+        "bytes": 258
+      },
+      {
+        "name": "lucide-tally-3",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "1d509b76156c31c160b0b22e91f6dc65382eacf36b87f04541745be4271f671c",
+        "bytes": 241
+      },
+      {
+        "name": "lucide-text-initial",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "56ddf777cce17ff029a571b17a46f99c6fa65c5e9dad30c89ba75219a2f92098",
+        "bytes": 295
+      },
+      {
+        "name": "lucide-timer",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "a5d3354815c1e8505fd13376c4fd7cffa3ef4cc01876a915473771dff1548549",
+        "bytes": 274
+      },
+      {
+        "name": "lucide-train-front-tunnel",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "d4fffe7e5dfc86ca07ac402ebfb61ce01f9cffe2f080969dcf85a10cf16cad51",
+        "bytes": 402
+      },
+      {
+        "name": "lucide-turkish-lira",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "b0f13dbc1e806a1d8808c087e9d9a3ef1d47a8b280ed1efa6d078e5d84ffc6ab",
+        "bytes": 296
+      },
+      {
+        "name": "lucide-unlink-2",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "0f053530aca07bd4b7b012844f50fa00b886aa0b1a6ade80d2e2bdf14dd707d2",
+        "bytes": 267
+      },
+      {
+        "name": "lucide-user-round-key",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "c63c3639a1bc7bb9a1d60fbae47d4b1e0fea329cd4340e3e50ed740398d627c6",
+        "bytes": 329
+      },
+      {
+        "name": "lucide-vector-polygon",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "d162136cda84eaa3a1e7012f6bb6a7e4a64bf5e5059c695118404f55a782dfbd",
+        "bytes": 447
+      },
+      {
+        "name": "lucide-wallet",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "7b7598b700fe6cbd292a10f83e0db793a5e351837ced7e6472fdc0f01b8a1f6f",
+        "bytes": 385
+      },
+      {
+        "name": "lucide-weight-tilde",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "faf7646939919648b5778b2044f93cea9856597246b38466bbcb3b4010dda765",
+        "bytes": 416
+      },
+      {
+        "name": "lucide-wrench",
+        "group": "catalog",
+        "source": "@iconify-json/lucide@1.2.158",
+        "sha256": "145cacb87decea2f95bc8e6527ab277bd1dd5eb43734598f69e898d064fd9a09",
+        "bytes": 412
+      },
+      {
+        "name": "repository-favicon",
+        "group": "repository",
+        "source": "apps/web/public/favicon.svg",
+        "sha256": "42bda13d390e065c7ec421e4b8dbe06651de8b4eb6a12ce59854a8b84c243d57",
+        "bytes": 272
+      },
+      {
+        "name": "repository-logo",
+        "group": "repository",
+        "source": "apps/web/public/assets/svg/logo.svg",
+        "sha256": "ec4dc889a23e9b9412522bbbab595ea191c9a46ddeb463d1b41d7ae368d25f78",
+        "bytes": 288
+      },
+      {
+        "name": "workload-zero-24",
+        "group": "generated",
+        "source": "deterministic workload",
+        "sha256": "0be3da9ffe78cdd13fa9290eb67c185ca96895699c165f6a8580b8eb25c2d224",
+        "bytes": 634
+      },
+      {
+        "name": "workload-sparse-24",
+        "group": "generated",
+        "source": "deterministic workload",
+        "sha256": "54bf6ef286fe03d79f85edcea17b28246d67f6f04bfaed5d916e253de082bb01",
+        "bytes": 863
+      },
+      {
+        "name": "workload-dense-24",
+        "group": "generated",
+        "source": "deterministic workload",
+        "sha256": "01d321204a043ce7c3e3053b51a55f4713bbb2af1380908bddc458348afb079d",
+        "bytes": 3378
+      },
+      {
+        "name": "workload-zero-1000",
+        "group": "generated",
+        "source": "deterministic workload",
+        "sha256": "9f2aa52d89d9098947a9a75bb67c6a1c9d0b7b31cfa2cc95826c271b3cb3f84a",
+        "bytes": 24958
+      },
+      {
+        "name": "workload-sparse-1000",
+        "group": "generated",
+        "source": "deterministic workload",
+        "sha256": "8ad5da84c00a653881d69ec9b2083145a7d9961f891fb37ed27f910b15277621",
+        "bytes": 25187
+      },
+      {
+        "name": "workload-dense-1000",
+        "group": "generated",
+        "source": "deterministic workload",
+        "sha256": "482cddd8fc23b372afccd328433c71af96762ba9bcb647f33dc1a9853ddab6dd",
+        "bytes": 144518
+      },
+      {
+        "name": "accessible",
+        "group": "capability",
+        "source": "fixtures/accessible.svg",
+        "sha256": "aa4c1da5908f757e8b5618d40a36a52fa2f88c8796a812d4df3a1c5a9a827591",
+        "bytes": 219
+      },
+      {
+        "name": "caller-gradient",
+        "group": "capability",
+        "source": "fixtures/caller-gradient.svg",
+        "sha256": "8e6442318ea4ad3e9e5b42e594e22f5bb4eab0d4dba33dd966ca2be831e17a6f",
+        "bytes": 238
+      },
+      {
+        "name": "css-hierarchy",
+        "group": "capability",
+        "source": "fixtures/css-hierarchy.svg",
+        "sha256": "2f5acdc8f6bd02eb588729f766a109f1ab5a996ca9c3b72a4eeec0568d8a286e",
+        "bytes": 162
+      },
+      {
+        "name": "css-shape",
+        "group": "capability",
+        "source": "fixtures/css-shape.svg",
+        "sha256": "afca1248e088ce57e93d5dfd66897500c3075818d226519eb08192e373ad9e73",
+        "bytes": 147
+      },
+      {
+        "name": "foreign-content",
+        "group": "capability",
+        "source": "fixtures/foreign-content.svg",
+        "sha256": "4b706227452a02a34229f86c8ca3b44f60b3f35666277580b5adeb5d86a5d8f5",
+        "bytes": 241
+      },
+      {
+        "name": "mask-paint",
+        "group": "capability",
+        "source": "fixtures/mask-paint.svg",
+        "sha256": "18d9d5d889c8c82ae8547115af2a88ea863ef12b8bb6ce94db76e523812c183f",
+        "bytes": 276
+      },
+      {
+        "name": "paint-none",
+        "group": "capability",
+        "source": "fixtures/paint-none.svg",
+        "sha256": "9695468ce28c9be66cda01bf75c472ebe8133a13d35132b0f2e71c4064f9ad73",
+        "bytes": 140
+      },
+      {
+        "name": "references",
+        "group": "capability",
+        "source": "fixtures/references.svg",
+        "sha256": "937242feb53af3cf495a4b2d32f10417219086a198f3eedb0ed4522aa47b439f",
+        "bytes": 251
+      }
+    ],
+    "versions": {
+      "react": "19.3.1",
+      "react-dom": "19.3.1",
+      "react-svg": "19.2.8",
+      "react-inlinesvg": "4.6.0",
+      "vite-plugin-svgr": "5.2.0",
+      "unplugin-icons": "24.0.0",
+      "@svgr/core": "8.1.0",
+      "@iconify-json/lucide": "1.2.158",
+      "svgo": "4.1.0",
+      "vite": "8.3.8"
+    },
+    "betterSvg": {
+      "published": "0.5.1",
+      "workspace": "0.6.0"
+    },
+    "svgrSvgo": "3.3.5",
+    "experimentHash": "8d0ada0ea4abf68b8febdaacc80254f02ac112833042d74ca0272c9d3bfb42a8"
+  },
+  "environment": {
+    "node": "v26.15.1",
+    "platform": "linux",
+    "release": "7.3.8-arch1-1",
+    "cpu": "Intel(R) Core(TM) i7-4600U CPU @ 2.10GHz",
+    "logicalCpus": 4,
+    "sourceCommit": "05aa4d39f943c3d51d5a32136fa1ee25a677ad2e"
+  },
+  "repetitions": 5,
+  "profiles": [
+    {
+      "profile": "released-raw",
+      "buildMs": {
+        "samples": [
+          444.527601,
+          318.4933299999975,
+          397.3085989999963,
+          265.2005699999863,
+          321.4240080000018
+        ],
+        "median": 321.4240080000018,
+        "p95": 444.527601
+      },
+      "dev": [
+        {
+          "status": "ready",
+          "startupEntryMs": 174.93102599999997,
+          "editTransformMs": 80.48538200000007
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 333.328091,
+          "editTransformMs": 72.61090100000001
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 546.149876,
+          "editTransformMs": 83.82261399999993
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 188.38361700000002,
+          "editTransformMs": 61.777228000000036
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 202.79704700000002,
+          "editTransformMs": 72.55399299999999
+        }
+      ],
+      "javascript": {
+        "initialGzip": 169879,
+        "totalGzip": 169879,
+        "chunks": 1
+      },
+      "sparseJavascript": {
+        "initialGzip": 80311,
+        "totalGzip": 105937,
+        "chunks": 2
+      },
+      "assets": [
+        {
+          "name": "index-CY25WBGk.js",
+          "raw": 705466,
+          "gzip": 169879,
+          "brotli": 127817
+        },
+        {
+          "name": "index.html",
+          "raw": 411,
+          "gzip": 282,
+          "brotli": 211
+        }
+      ],
+      "totalBytes": {
+        "raw": 705877,
+        "gzip": 170161,
+        "brotli": 128028
+      },
+      "startupEntryMs": {
+        "samples": [
+          174.93102599999997,
+          333.328091,
+          546.149876,
+          188.38361700000002,
+          202.79704700000002
+        ],
+        "median": 202.79704700000002,
+        "p95": 546.149876
+      },
+      "editTransformMs": {
+        "samples": [
+          80.48538200000007,
+          72.61090100000001,
+          83.82261399999993,
+          61.777228000000036,
+          72.55399299999999
+        ],
+        "median": 72.61090100000001,
+        "p95": 83.82261399999993
+      },
+      "ssr": {
+        "expected": 100,
+        "rendered": 0,
+        "eligible": false,
+        "htmlBytes": {
+          "raw": 0,
+          "gzip": 20,
+          "brotli": 1
+        },
+        "milliseconds": {
+          "samples": [],
+          "median": null,
+          "p95": null
+        }
+      }
+    },
+    {
+      "profile": "released-precompiled",
+      "buildMs": {
+        "samples": [
+          520.0586209999999,
+          568.0004599999957,
+          686.7420089999941,
+          608.7676639999845,
+          597.8190820000018
+        ],
+        "median": 597.8190820000018,
+        "p95": 686.7420089999941
+      },
+      "dev": [
+        {
+          "status": "ready",
+          "startupEntryMs": 196.776045,
+          "editTransformMs": 59.032556
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 197.86298099999993,
+          "editTransformMs": 52.494591000000014
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 242.47708399999993,
+          "editTransformMs": 277.02947399999994
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 187.66008,
+          "editTransformMs": 62.9913029999999
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 270.096348,
+          "editTransformMs": 126.55103000000008
+        }
+      ],
+      "javascript": {
+        "initialGzip": 197911,
+        "totalGzip": 197911,
+        "chunks": 1
+      },
+      "sparseJavascript": {
+        "initialGzip": 80417,
+        "totalGzip": 135547,
+        "chunks": 2
+      },
+      "assets": [
+        {
+          "name": "index-BZjIaAS9.js",
+          "raw": 1288671,
+          "gzip": 197911,
+          "brotli": 138817
+        },
+        {
+          "name": "index.html",
+          "raw": 419,
+          "gzip": 287,
+          "brotli": 215
+        }
+      ],
+      "totalBytes": {
+        "raw": 1289090,
+        "gzip": 198198,
+        "brotli": 139032
+      },
+      "startupEntryMs": {
+        "samples": [
+          196.776045,
+          197.86298099999993,
+          242.47708399999993,
+          187.66008,
+          270.096348
+        ],
+        "median": 197.86298099999993,
+        "p95": 270.096348
+      },
+      "editTransformMs": {
+        "samples": [
+          59.032556,
+          52.494591000000014,
+          277.02947399999994,
+          62.9913029999999,
+          126.55103000000008
+        ],
+        "median": 62.9913029999999,
+        "p95": 277.02947399999994
+      },
+      "ssr": {
+        "expected": 100,
+        "rendered": 0,
+        "eligible": false,
+        "htmlBytes": {
+          "raw": 0,
+          "gzip": 20,
+          "brotli": 1
+        },
+        "milliseconds": {
+          "samples": [],
+          "median": null,
+          "p95": null
+        }
+      }
+    },
+    {
+      "profile": "released-url",
+      "buildMs": {
+        "samples": [
+          305.4878480000002,
+          390.03156399999716,
+          216.73106800000824,
+          248.87702099999296,
+          880.2434009999852
+        ],
+        "median": 305.4878480000002,
+        "p95": 880.2434009999852
+      },
+      "dev": [
+        {
+          "status": "ready",
+          "startupEntryMs": 132.62395099999998,
+          "editTransformMs": null
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 155.134094,
+          "editTransformMs": null
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 141.51067899999998,
+          "editTransformMs": null
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 171.11810800000006,
+          "editTransformMs": null
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 582.153301,
+          "editTransformMs": null
+        }
+      ],
+      "javascript": {
+        "initialGzip": 141954,
+        "totalGzip": 141954,
+        "chunks": 1
+      },
+      "sparseJavascript": {
+        "initialGzip": 78094,
+        "totalGzip": 78094,
+        "chunks": 1
+      },
+      "assets": [
+        {
+          "name": "index-CZnFjKk3.js",
+          "raw": 465307,
+          "gzip": 141954,
+          "brotli": 112611
+        },
+        {
+          "name": "lucide-a-arrow-down.svg",
+          "raw": 295,
+          "gzip": 217,
+          "brotli": 182
+        },
+        {
+          "name": "lucide-align-horizontal-distribute-end.svg",
+          "raw": 339,
+          "gzip": 208,
+          "brotli": 175
+        },
+        {
+          "name": "lucide-ampersands.svg",
+          "raw": 380,
+          "gzip": 221,
+          "brotli": 189
+        },
+        {
+          "name": "lucide-arrow-big-left-dash.svg",
+          "raw": 396,
+          "gzip": 241,
+          "brotli": 205
+        },
+        {
+          "name": "lucide-arrow-right.svg",
+          "raw": 241,
+          "gzip": 178,
+          "brotli": 145
+        },
+        {
+          "name": "lucide-arrows-to-axis-dashed-vertical.svg",
+          "raw": 290,
+          "gzip": 201,
+          "brotli": 173
+        },
+        {
+          "name": "lucide-badge-cent.svg",
+          "raw": 426,
+          "gzip": 239,
+          "brotli": 209
+        },
+        {
+          "name": "lucide-banana.svg",
+          "raw": 415,
+          "gzip": 275,
+          "brotli": 244
+        },
+        {
+          "name": "lucide-battery-medium.svg",
+          "raw": 300,
+          "gzip": 204,
+          "brotli": 175
+        },
+        {
+          "name": "lucide-between-horizontal-start.svg",
+          "raw": 336,
+          "gzip": 207,
+          "brotli": 174
+        },
+        {
+          "name": "lucide-bone-fracture.svg",
+          "raw": 646,
+          "gzip": 354,
+          "brotli": 323
+        },
+        {
+          "name": "lucide-book-text.svg",
+          "raw": 318,
+          "gzip": 219,
+          "brotli": 185
+        },
+        {
+          "name": "lucide-box.svg",
+          "raw": 383,
+          "gzip": 242,
+          "brotli": 209
+        },
+        {
+          "name": "lucide-broom.svg",
+          "raw": 396,
+          "gzip": 266,
+          "brotli": 235
+        },
+        {
+          "name": "lucide-calendar-arrow-right.svg",
+          "raw": 344,
+          "gzip": 232,
+          "brotli": 199
+        },
+        {
+          "name": "lucide-camera.svg",
+          "raw": 435,
+          "gzip": 275,
+          "brotli": 247
+        },
+        {
+          "name": "lucide-carets-from-axis-vertical.svg",
+          "raw": 401,
+          "gzip": 243,
+          "brotli": 209
+        },
+        {
+          "name": "lucide-chart-bar-increasing.svg",
+          "raw": 264,
+          "gzip": 192,
+          "brotli": 161
+        },
+        {
+          "name": "lucide-check.svg",
+          "raw": 234,
+          "gzip": 174,
+          "brotli": 140
+        },
+        {
+          "name": "lucide-chevrons-from-axis-dashed-vertical.svg",
+          "raw": 272,
+          "gzip": 190,
+          "brotli": 158
+        },
+        {
+          "name": "lucide-circle-arrow-down.svg",
+          "raw": 278,
+          "gzip": 198,
+          "brotli": 171
+        },
+        {
+          "name": "lucide-circle-dollar-sign.svg",
+          "raw": 304,
+          "gzip": 214,
+          "brotli": 186
+        },
+        {
+          "name": "lucide-circle-letter-k.svg",
+          "raw": 282,
+          "gzip": 204,
+          "brotli": 174
+        },
+        {
+          "name": "lucide-circle-person-arms-spread.svg",
+          "raw": 353,
+          "gzip": 225,
+          "brotli": 197
+        },
+        {
+          "name": "lucide-clipboard-check.svg",
+          "raw": 377,
+          "gzip": 236,
+          "brotli": 206
+        },
+        {
+          "name": "lucide-clock-8.svg",
+          "raw": 270,
+          "gzip": 192,
+          "brotli": 165
+        },
+        {
+          "name": "lucide-cloud-moon.svg",
+          "raw": 395,
+          "gzip": 270,
+          "brotli": 237
+        },
+        {
+          "name": "lucide-columns-3-cog.svg",
+          "raw": 509,
+          "gzip": 319,
+          "brotli": 296
+        },
+        {
+          "name": "lucide-copyleft.svg",
+          "raw": 286,
+          "gzip": 207,
+          "brotli": 176
+        },
+        {
+          "name": "lucide-crosshair.svg",
+          "raw": 289,
+          "gzip": 209,
+          "brotli": 181
+        },
+        {
+          "name": "lucide-dessert.svg",
+          "raw": 438,
+          "gzip": 264,
+          "brotli": 238
+        },
+        {
+          "name": "lucide-dna.svg",
+          "raw": 450,
+          "gzip": 293,
+          "brotli": 255
+        },
+        {
+          "name": "lucide-droplet.svg",
+          "raw": 312,
+          "gzip": 223,
+          "brotli": 189
+        },
+        {
+          "name": "lucide-emirati-dirham.svg",
+          "raw": 307,
+          "gzip": 215,
+          "brotli": 180
+        },
+        {
+          "name": "lucide-face-slightly-smiling.svg",
+          "raw": 299,
+          "gzip": 216,
+          "brotli": 185
+        },
+        {
+          "name": "lucide-file-chart-column-increasing.svg",
+          "raw": 393,
+          "gzip": 251,
+          "brotli": 218
+        },
+        {
+          "name": "lucide-file-key.svg",
+          "raw": 406,
+          "gzip": 266,
+          "brotli": 237
+        },
+        {
+          "name": "lucide-file-sliders.svg",
+          "raw": 399,
+          "gzip": 253,
+          "brotli": 221
+        },
+        {
+          "name": "lucide-filter-x.svg",
+          "raw": 277,
+          "gzip": 208,
+          "brotli": 174
+        },
+        {
+          "name": "lucide-flower-2.svg",
+          "raw": 460,
+          "gzip": 277,
+          "brotli": 249
+        },
+        {
+          "name": "lucide-folder-network.svg",
+          "raw": 397,
+          "gzip": 256,
+          "brotli": 231
+        },
+        {
+          "name": "lucide-frame.svg",
+          "raw": 249,
+          "gzip": 182,
+          "brotli": 153
+        },
+        {
+          "name": "lucide-georgian-lari.svg",
+          "raw": 260,
+          "gzip": 192,
+          "brotli": 158
+        },
+        {
+          "name": "lucide-github.svg",
+          "raw": 499,
+          "gzip": 315,
+          "brotli": 285
+        },
+        {
+          "name": "lucide-grid-2x2-plus.svg",
+          "raw": 323,
+          "gzip": 214,
+          "brotli": 180
+        },
+        {
+          "name": "lucide-hand-metal.svg",
+          "raw": 428,
+          "gzip": 264,
+          "brotli": 232
+        },
+        {
+          "name": "lucide-headphone-off.svg",
+          "raw": 402,
+          "gzip": 253,
+          "brotli": 224
+        },
+        {
+          "name": "lucide-hourglass.svg",
+          "raw": 379,
+          "gzip": 240,
+          "brotli": 209
+        },
+        {
+          "name": "lucide-image-upscale.svg",
+          "raw": 396,
+          "gzip": 263,
+          "brotli": 235
+        },
+        {
+          "name": "lucide-key-round.svg",
+          "raw": 451,
+          "gzip": 268,
+          "brotli": 237
+        },
+        {
+          "name": "lucide-layer-arrow-down.svg",
+          "raw": 401,
+          "gzip": 264,
+          "brotli": 234
+        },
+        {
+          "name": "lucide-leafy-green.svg",
+          "raw": 515,
+          "gzip": 312,
+          "brotli": 280
+        },
+        {
+          "name": "lucide-letter-r.svg",
+          "raw": 269,
+          "gzip": 193,
+          "brotli": 164
+        },
+        {
+          "name": "lucide-line-dot-right-horizontal.svg",
+          "raw": 265,
+          "gzip": 192,
+          "brotli": 162
+        },
+        {
+          "name": "lucide-list-music.svg",
+          "raw": 283,
+          "gzip": 206,
+          "brotli": 174
+        },
+        {
+          "name": "lucide-log-out.svg",
+          "raw": 278,
+          "gzip": 198,
+          "brotli": 167
+        },
+        {
+          "name": "lucide-map-minus.svg",
+          "raw": 435,
+          "gzip": 274,
+          "brotli": 243
+        },
+        {
+          "name": "lucide-margin-top.svg",
+          "raw": 280,
+          "gzip": 193,
+          "brotli": 164
+        },
+        {
+          "name": "lucide-message-circle-off.svg",
+          "raw": 409,
+          "gzip": 265,
+          "brotli": 232
+        },
+        {
+          "name": "lucide-message-square-x.svg",
+          "raw": 356,
+          "gzip": 241,
+          "brotli": 210
+        },
+        {
+          "name": "lucide-monitor-activity.svg",
+          "raw": 414,
+          "gzip": 264,
+          "brotli": 233
+        },
+        {
+          "name": "lucide-mound-shovel.svg",
+          "raw": 490,
+          "gzip": 310,
+          "brotli": 286
+        },
+        {
+          "name": "lucide-move-left.svg",
+          "raw": 240,
+          "gzip": 175,
+          "brotli": 143
+        },
+        {
+          "name": "lucide-notebook-pen.svg",
+          "raw": 453,
+          "gzip": 273,
+          "brotli": 245
+        },
+        {
+          "name": "lucide-package-open.svg",
+          "raw": 622,
+          "gzip": 328,
+          "brotli": 293
+        },
+        {
+          "name": "lucide-panel-right.svg",
+          "raw": 283,
+          "gzip": 193,
+          "brotli": 164
+        },
+        {
+          "name": "lucide-pen.svg",
+          "raw": 347,
+          "gzip": 239,
+          "brotli": 204
+        },
+        {
+          "name": "lucide-phone-outgoing.svg",
+          "raw": 450,
+          "gzip": 272,
+          "brotli": 239
+        },
+        {
+          "name": "lucide-play-off.svg",
+          "raw": 324,
+          "gzip": 232,
+          "brotli": 197
+        },
+        {
+          "name": "lucide-printer-3d.svg",
+          "raw": 468,
+          "gzip": 280,
+          "brotli": 249
+        },
+        {
+          "name": "lucide-ratio.svg",
+          "raw": 312,
+          "gzip": 190,
+          "brotli": 162
+        },
+        {
+          "name": "lucide-refresh-ccw-dot.svg",
+          "raw": 400,
+          "gzip": 251,
+          "brotli": 220
+        },
+        {
+          "name": "lucide-rose.svg",
+          "raw": 483,
+          "gzip": 312,
+          "brotli": 283
+        },
+        {
+          "name": "lucide-sailboat.svg",
+          "raw": 375,
+          "gzip": 243,
+          "brotli": 212
+        },
+        {
+          "name": "lucide-scan-qr-code.svg",
+          "raw": 407,
+          "gzip": 261,
+          "brotli": 235
+        },
+        {
+          "name": "lucide-section.svg",
+          "raw": 328,
+          "gzip": 212,
+          "brotli": 180
+        },
+        {
+          "name": "lucide-shield-ban.svg",
+          "raw": 405,
+          "gzip": 272,
+          "brotli": 240
+        },
+        {
+          "name": "lucide-shopping-cart.svg",
+          "raw": 447,
+          "gzip": 284,
+          "brotli": 249
+        },
+        {
+          "name": "lucide-sixteenth-notes.svg",
+          "raw": 355,
+          "gzip": 236,
+          "brotli": 208
+        },
+        {
+          "name": "lucide-spade.svg",
+          "raw": 381,
+          "gzip": 257,
+          "brotli": 226
+        },
+        {
+          "name": "lucide-square-arrow-down-left-exit.svg",
+          "raw": 294,
+          "gzip": 203,
+          "brotli": 172
+        },
+        {
+          "name": "lucide-square-axis-horizontal.svg",
+          "raw": 306,
+          "gzip": 207,
+          "brotli": 175
+        },
+        {
+          "name": "lucide-square-dashed-kanban.svg",
+          "raw": 360,
+          "gzip": 231,
+          "brotli": 197
+        },
+        {
+          "name": "lucide-square-letter-g.svg",
+          "raw": 332,
+          "gzip": 231,
+          "brotli": 200
+        },
+        {
+          "name": "lucide-square-m.svg",
+          "raw": 354,
+          "gzip": 234,
+          "brotli": 201
+        },
+        {
+          "name": "lucide-square-round-corner.svg",
+          "raw": 294,
+          "gzip": 200,
+          "brotli": 170
+        },
+        {
+          "name": "lucide-squirrel.svg",
+          "raw": 457,
+          "gzip": 281,
+          "brotli": 253
+        },
+        {
+          "name": "lucide-stretch-horizontal.svg",
+          "raw": 311,
+          "gzip": 183,
+          "brotli": 152
+        },
+        {
+          "name": "lucide-swiss-franc.svg",
+          "raw": 258,
+          "gzip": 188,
+          "brotli": 159
+        },
+        {
+          "name": "lucide-tally-3.svg",
+          "raw": 241,
+          "gzip": 177,
+          "brotli": 142
+        },
+        {
+          "name": "lucide-text-initial.svg",
+          "raw": 295,
+          "gzip": 216,
+          "brotli": 182
+        },
+        {
+          "name": "lucide-timer.svg",
+          "raw": 274,
+          "gzip": 197,
+          "brotli": 168
+        },
+        {
+          "name": "lucide-train-front-tunnel.svg",
+          "raw": 402,
+          "gzip": 261,
+          "brotli": 231
+        },
+        {
+          "name": "lucide-turkish-lira.svg",
+          "raw": 296,
+          "gzip": 215,
+          "brotli": 180
+        },
+        {
+          "name": "lucide-unlink-2.svg",
+          "raw": 267,
+          "gzip": 190,
+          "brotli": 159
+        },
+        {
+          "name": "lucide-user-round-key.svg",
+          "raw": 329,
+          "gzip": 226,
+          "brotli": 197
+        },
+        {
+          "name": "lucide-vector-polygon.svg",
+          "raw": 447,
+          "gzip": 274,
+          "brotli": 244
+        },
+        {
+          "name": "lucide-wallet.svg",
+          "raw": 385,
+          "gzip": 230,
+          "brotli": 201
+        },
+        {
+          "name": "lucide-weight-tilde.svg",
+          "raw": 416,
+          "gzip": 267,
+          "brotli": 234
+        },
+        {
+          "name": "lucide-wrench.svg",
+          "raw": 412,
+          "gzip": 266,
+          "brotli": 236
+        },
+        {
+          "name": "repository-favicon.svg",
+          "raw": 272,
+          "gzip": 188,
+          "brotli": 161
+        },
+        {
+          "name": "repository-logo.svg",
+          "raw": 288,
+          "gzip": 187,
+          "brotli": 160
+        },
+        {
+          "name": "workload-dense-1000.svg",
+          "raw": 144518,
+          "gzip": 14251,
+          "brotli": 5950
+        },
+        {
+          "name": "workload-dense-24.svg",
+          "raw": 3378,
+          "gzip": 483,
+          "brotli": 313
+        },
+        {
+          "name": "workload-sparse-1000.svg",
+          "raw": 25187,
+          "gzip": 2629,
+          "brotli": 1290
+        },
+        {
+          "name": "workload-sparse-24.svg",
+          "raw": 863,
+          "gzip": 291,
+          "brotli": 242
+        },
+        {
+          "name": "workload-zero-1000.svg",
+          "raw": 24958,
+          "gzip": 2432,
+          "brotli": 1136
+        },
+        {
+          "name": "workload-zero-24.svg",
+          "raw": 634,
+          "gzip": 165,
+          "brotli": 128
+        },
+        {
+          "name": "index.html",
+          "raw": 411,
+          "gzip": 283,
+          "brotli": 213
+        }
+      ],
+      "totalBytes": {
+        "raw": 702000,
+        "gzip": 186527,
+        "brotli": 142771
+      },
+      "startupEntryMs": {
+        "samples": [
+          132.62395099999998,
+          155.134094,
+          141.51067899999998,
+          171.11810800000006,
+          582.153301
+        ],
+        "median": 155.134094,
+        "p95": 582.153301
+      },
+      "editTransformMs": {
+        "samples": [],
+        "median": null,
+        "p95": null
+      },
+      "ssr": {
+        "expected": 100,
+        "rendered": 0,
+        "eligible": false,
+        "htmlBytes": {
+          "raw": 0,
+          "gzip": 20,
+          "brotli": 1
+        },
+        "milliseconds": {
+          "samples": [],
+          "median": null,
+          "p95": null
+        }
+      }
+    },
+    {
+      "profile": "better-raw",
+      "buildMs": {
+        "samples": [
+          199.9161949999998,
+          194.62981600000057,
+          196.0973379999923,
+          253.14566300000297,
+          199.00530900000012
+        ],
+        "median": 199.00530900000012,
+        "p95": 253.14566300000297
+      },
+      "dev": [
+        {
+          "status": "ready",
+          "startupEntryMs": 158.990135,
+          "editTransformMs": 92.54001099999999
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 222.376548,
+          "editTransformMs": 99.01131400000008
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 181.02817,
+          "editTransformMs": 101.36794200000008
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 186.32233100000008,
+          "editTransformMs": 152.31345799999997
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 193.386482,
+          "editTransformMs": 99.18482500000005
+        }
+      ],
+      "javascript": {
+        "initialGzip": 170640,
+        "totalGzip": 170640,
+        "chunks": 1
+      },
+      "sparseJavascript": {
+        "initialGzip": 81052,
+        "totalGzip": 106676,
+        "chunks": 2
+      },
+      "assets": [
+        {
+          "name": "index-Cn-rKNIh.js",
+          "raw": 707773,
+          "gzip": 170640,
+          "brotli": 128484
+        },
+        {
+          "name": "index.html",
+          "raw": 409,
+          "gzip": 280,
+          "brotli": 210
+        }
+      ],
+      "totalBytes": {
+        "raw": 708182,
+        "gzip": 170920,
+        "brotli": 128694
+      },
+      "startupEntryMs": {
+        "samples": [
+          158.990135,
+          222.376548,
+          181.02817,
+          186.32233100000008,
+          193.386482
+        ],
+        "median": 186.32233100000008,
+        "p95": 222.376548
+      },
+      "editTransformMs": {
+        "samples": [
+          92.54001099999999,
+          99.01131400000008,
+          101.36794200000008,
+          152.31345799999997,
+          99.18482500000005
+        ],
+        "median": 99.18482500000005,
+        "p95": 152.31345799999997
+      },
+      "ssr": {
+        "expected": 100,
+        "rendered": 0,
+        "eligible": false,
+        "htmlBytes": {
+          "raw": 0,
+          "gzip": 20,
+          "brotli": 1
+        },
+        "milliseconds": {
+          "samples": [],
+          "median": null,
+          "p95": null
+        }
+      }
+    },
+    {
+      "profile": "better-current",
+      "buildMs": {
+        "samples": [
+          900.4840110000005,
+          619.9007159999965,
+          463.5895940000046,
+          731.6193940000085,
+          724.7727310000046
+        ],
+        "median": 724.7727310000046,
+        "p95": 900.4840110000005
+      },
+      "dev": [
+        {
+          "status": "ready",
+          "startupEntryMs": 171.217967,
+          "editTransformMs": 913.05808
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 176.11073299999998,
+          "editTransformMs": 716.3919420000002
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 176.168096,
+          "editTransformMs": 764.704522
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 194.18635499999993,
+          "editTransformMs": 736.0442049999999
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 338.76889299999993,
+          "editTransformMs": 1345.88902
+        }
+      ],
+      "javascript": {
+        "initialGzip": 170561,
+        "totalGzip": 170561,
+        "chunks": 1
+      },
+      "sparseJavascript": {
+        "initialGzip": 81054,
+        "totalGzip": 106636,
+        "chunks": 2
+      },
+      "assets": [
+        {
+          "name": "index-Hcoa-JKm.js",
+          "raw": 707622,
+          "gzip": 170561,
+          "brotli": 128436
+        },
+        {
+          "name": "index.html",
+          "raw": 413,
+          "gzip": 280,
+          "brotli": 207
+        }
+      ],
+      "totalBytes": {
+        "raw": 708035,
+        "gzip": 170841,
+        "brotli": 128643
+      },
+      "startupEntryMs": {
+        "samples": [
+          171.217967,
+          176.11073299999998,
+          176.168096,
+          194.18635499999993,
+          338.76889299999993
+        ],
+        "median": 176.168096,
+        "p95": 338.76889299999993
+      },
+      "editTransformMs": {
+        "samples": [
+          913.05808,
+          716.3919420000002,
+          764.704522,
+          736.0442049999999,
+          1345.88902
+        ],
+        "median": 764.704522,
+        "p95": 1345.88902
+      },
+      "ssr": {
+        "expected": 100,
+        "rendered": 0,
+        "eligible": false,
+        "htmlBytes": {
+          "raw": 0,
+          "gzip": 20,
+          "brotli": 1
+        },
+        "milliseconds": {
+          "samples": [],
+          "median": null,
+          "p95": null
+        }
+      }
+    },
+    {
+      "profile": "better-narrow",
+      "buildMs": {
+        "samples": [
+          359.23840999999993,
+          414.8794759999946,
+          255.13271099999838,
+          396.2810080000054,
+          361.5046530000109
+        ],
+        "median": 361.5046530000109,
+        "p95": 414.8794759999946
+      },
+      "dev": [
+        {
+          "status": "ready",
+          "startupEntryMs": 308.360929,
+          "editTransformMs": 462.26614300000006
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 224.370878,
+          "editTransformMs": 460.38839199999995
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 166.88253299999997,
+          "editTransformMs": 320.793428
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 414.236428,
+          "editTransformMs": 359.74120700000003
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 236.00931100000003,
+          "editTransformMs": 385.96958900000004
+        }
+      ],
+      "javascript": {
+        "initialGzip": 170586,
+        "totalGzip": 170586,
+        "chunks": 1
+      },
+      "sparseJavascript": {
+        "initialGzip": 81053,
+        "totalGzip": 106658,
+        "chunks": 2
+      },
+      "assets": [
+        {
+          "name": "index-DayLl4-b.js",
+          "raw": 707706,
+          "gzip": 170586,
+          "brotli": 128456
+        },
+        {
+          "name": "index.html",
+          "raw": 412,
+          "gzip": 281,
+          "brotli": 211
+        }
+      ],
+      "totalBytes": {
+        "raw": 708118,
+        "gzip": 170867,
+        "brotli": 128667
+      },
+      "startupEntryMs": {
+        "samples": [
+          308.360929,
+          224.370878,
+          166.88253299999997,
+          414.236428,
+          236.00931100000003
+        ],
+        "median": 236.00931100000003,
+        "p95": 414.236428
+      },
+      "editTransformMs": {
+        "samples": [
+          462.26614300000006,
+          460.38839199999995,
+          320.793428,
+          359.74120700000003,
+          385.96958900000004
+        ],
+        "median": 385.96958900000004,
+        "p95": 462.26614300000006
+      },
+      "ssr": {
+        "expected": 100,
+        "rendered": 0,
+        "eligible": false,
+        "htmlBytes": {
+          "raw": 0,
+          "gzip": 20,
+          "brotli": 1
+        },
+        "milliseconds": {
+          "samples": [],
+          "median": null,
+          "p95": null
+        }
+      }
+    },
+    {
+      "profile": "better-precompiled",
+      "buildMs": {
+        "samples": [
+          428.60613999999987,
+          478.12611599999946,
+          446.55882700000075,
+          431.8426179999951,
+          649.1182860000117
+        ],
+        "median": 446.55882700000075,
+        "p95": 649.1182860000117
+      },
+      "dev": [
+        {
+          "status": "ready",
+          "startupEntryMs": 168.307009,
+          "editTransformMs": 206.65167099999996
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 181.259722,
+          "editTransformMs": 225.67793899999992
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 173.20167499999997,
+          "editTransformMs": 298.82517600000006
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 176.817023,
+          "editTransformMs": 239.21056
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 177.11944999999997,
+          "editTransformMs": 243.10985000000005
+        }
+      ],
+      "javascript": {
+        "initialGzip": 198658,
+        "totalGzip": 198658,
+        "chunks": 1
+      },
+      "sparseJavascript": {
+        "initialGzip": 81164,
+        "totalGzip": 136288,
+        "chunks": 2
+      },
+      "assets": [
+        {
+          "name": "index-kf43Xo94.js",
+          "raw": 1290978,
+          "gzip": 198658,
+          "brotli": 139613
+        },
+        {
+          "name": "index.html",
+          "raw": 417,
+          "gzip": 283,
+          "brotli": 212
+        }
+      ],
+      "totalBytes": {
+        "raw": 1291395,
+        "gzip": 198941,
+        "brotli": 139825
+      },
+      "startupEntryMs": {
+        "samples": [
+          168.307009,
+          181.259722,
+          173.20167499999997,
+          176.817023,
+          177.11944999999997
+        ],
+        "median": 176.817023,
+        "p95": 181.259722
+      },
+      "editTransformMs": {
+        "samples": [
+          206.65167099999996,
+          225.67793899999992,
+          298.82517600000006,
+          239.21056,
+          243.10985000000005
+        ],
+        "median": 239.21056,
+        "p95": 298.82517600000006
+      },
+      "ssr": {
+        "expected": 100,
+        "rendered": 0,
+        "eligible": false,
+        "htmlBytes": {
+          "raw": 0,
+          "gzip": 20,
+          "brotli": 1
+        },
+        "milliseconds": {
+          "samples": [],
+          "median": null,
+          "p95": null
+        }
+      }
+    },
+    {
+      "profile": "better-precompiled-current",
+      "buildMs": {
+        "samples": [
+          721.7825699999994,
+          754.1559340000022,
+          687.353820999997,
+          865.935203999994,
+          1404.8251270000183
+        ],
+        "median": 754.1559340000022,
+        "p95": 1404.8251270000183
+      },
+      "dev": [
+        {
+          "status": "ready",
+          "startupEntryMs": 227.265807,
+          "editTransformMs": 1009.062159
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 241.75331599999993,
+          "editTransformMs": 1494.3746259999998
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 173.58673399999998,
+          "editTransformMs": 912.8268499999999
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 227.849713,
+          "editTransformMs": 1433.200675
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 210.02239399999996,
+          "editTransformMs": 1209.0828219999999
+        }
+      ],
+      "javascript": {
+        "initialGzip": 198543,
+        "totalGzip": 198543,
+        "chunks": 1
+      },
+      "sparseJavascript": {
+        "initialGzip": 81163,
+        "totalGzip": 136108,
+        "chunks": 2
+      },
+      "assets": [
+        {
+          "name": "index-sPaisxjJ.js",
+          "raw": 1290221,
+          "gzip": 198543,
+          "brotli": 139500
+        },
+        {
+          "name": "index.html",
+          "raw": 425,
+          "gzip": 287,
+          "brotli": 216
+        }
+      ],
+      "totalBytes": {
+        "raw": 1290646,
+        "gzip": 198830,
+        "brotli": 139716
+      },
+      "startupEntryMs": {
+        "samples": [
+          227.265807,
+          241.75331599999993,
+          173.58673399999998,
+          227.849713,
+          210.02239399999996
+        ],
+        "median": 227.265807,
+        "p95": 241.75331599999993
+      },
+      "editTransformMs": {
+        "samples": [
+          1009.062159,
+          1494.3746259999998,
+          912.8268499999999,
+          1433.200675,
+          1209.0828219999999
+        ],
+        "median": 1209.0828219999999,
+        "p95": 1494.3746259999998
+      },
+      "ssr": {
+        "expected": 100,
+        "rendered": 0,
+        "eligible": false,
+        "htmlBytes": {
+          "raw": 0,
+          "gzip": 20,
+          "brotli": 1
+        },
+        "milliseconds": {
+          "samples": [],
+          "median": null,
+          "p95": null
+        }
+      }
+    },
+    {
+      "profile": "better-precompiled-narrow",
+      "buildMs": {
+        "samples": [
+          476.1061490000011,
+          600.4663079999955,
+          500.9493430000002,
+          978.1423110000032,
+          564.2657870000112
+        ],
+        "median": 564.2657870000112,
+        "p95": 978.1423110000032
+      },
+      "dev": [
+        {
+          "status": "ready",
+          "startupEntryMs": 166.034016,
+          "editTransformMs": 453.236063
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 204.557637,
+          "editTransformMs": 356.18226000000004
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 181.51586700000001,
+          "editTransformMs": 341.485865
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 187.46709500000003,
+          "editTransformMs": 376.277202
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 185.741445,
+          "editTransformMs": 130.99294899999995
+        }
+      ],
+      "javascript": {
+        "initialGzip": 198601,
+        "totalGzip": 198601,
+        "chunks": 1
+      },
+      "sparseJavascript": {
+        "initialGzip": 81166,
+        "totalGzip": 136181,
+        "chunks": 2
+      },
+      "assets": [
+        {
+          "name": "index-DDWJyJzv.js",
+          "raw": 1290506,
+          "gzip": 198601,
+          "brotli": 139534
+        },
+        {
+          "name": "index.html",
+          "raw": 424,
+          "gzip": 289,
+          "brotli": 220
+        }
+      ],
+      "totalBytes": {
+        "raw": 1290930,
+        "gzip": 198890,
+        "brotli": 139754
+      },
+      "startupEntryMs": {
+        "samples": [
+          166.034016,
+          204.557637,
+          181.51586700000001,
+          187.46709500000003,
+          185.741445
+        ],
+        "median": 185.741445,
+        "p95": 204.557637
+      },
+      "editTransformMs": {
+        "samples": [
+          453.236063,
+          356.18226000000004,
+          341.485865,
+          376.277202,
+          130.99294899999995
+        ],
+        "median": 356.18226000000004,
+        "p95": 453.236063
+      },
+      "ssr": {
+        "expected": 100,
+        "rendered": 0,
+        "eligible": false,
+        "htmlBytes": {
+          "raw": 0,
+          "gzip": 20,
+          "brotli": 1
+        },
+        "milliseconds": {
+          "samples": [],
+          "median": null,
+          "p95": null
+        }
+      }
+    },
+    {
+      "profile": "better-tree",
+      "buildMs": {
+        "samples": [
+          299.91627999999764,
+          295.4404859999995,
+          271.00930000000517,
+          332.9714709999971,
+          309.3081879999954
+        ],
+        "median": 299.91627999999764,
+        "p95": 332.9714709999971
+      },
+      "dev": [
+        {
+          "status": "ready",
+          "startupEntryMs": 167.94067,
+          "editTransformMs": 209.754012
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 174.44122700000003,
+          "editTransformMs": 284.22706000000005
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 215.82710199999997,
+          "editTransformMs": 239.6576550000001
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 435.334966,
+          "editTransformMs": 466.2436499999999
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 201.05407100000002,
+          "editTransformMs": 371.3601339999999
+        }
+      ],
+      "javascript": {
+        "initialGzip": 170683,
+        "totalGzip": 170683,
+        "chunks": 1
+      },
+      "sparseJavascript": {
+        "initialGzip": 80730,
+        "totalGzip": 106953,
+        "chunks": 2
+      },
+      "assets": [
+        {
+          "name": "index-yJxv0csD.js",
+          "raw": 730279,
+          "gzip": 170683,
+          "brotli": 127979
+        },
+        {
+          "name": "index.html",
+          "raw": 410,
+          "gzip": 278,
+          "brotli": 208
+        }
+      ],
+      "totalBytes": {
+        "raw": 730689,
+        "gzip": 170961,
+        "brotli": 128187
+      },
+      "startupEntryMs": {
+        "samples": [
+          167.94067,
+          174.44122700000003,
+          215.82710199999997,
+          435.334966,
+          201.05407100000002
+        ],
+        "median": 201.05407100000002,
+        "p95": 435.334966
+      },
+      "editTransformMs": {
+        "samples": [
+          209.754012,
+          284.22706000000005,
+          239.6576550000001,
+          466.2436499999999,
+          371.3601339999999
+        ],
+        "median": 284.22706000000005,
+        "p95": 466.2436499999999
+      },
+      "ssr": {
+        "expected": 100,
+        "rendered": 0,
+        "eligible": false,
+        "htmlBytes": {
+          "raw": 0,
+          "gzip": 20,
+          "brotli": 1
+        },
+        "milliseconds": {
+          "samples": [],
+          "median": null,
+          "p95": null
+        }
+      }
+    },
+    {
+      "profile": "better-static",
+      "buildMs": {
+        "samples": [
+          260.23896700000114,
+          308.3328390000024,
+          366.0561769999913,
+          906.5769730000175,
+          431.27493200000026
+        ],
+        "median": 366.0561769999913,
+        "p95": 906.5769730000175
+      },
+      "dev": [
+        {
+          "status": "ready",
+          "startupEntryMs": 210.609168,
+          "editTransformMs": 72.32865500000003
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 221.10855200000003,
+          "editTransformMs": 100.50972300000001
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 193.710982,
+          "editTransformMs": 63.28643199999999
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 647.0570359999999,
+          "editTransformMs": 190.94131400000015
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 186.829766,
+          "editTransformMs": 57.282010000000014
+        }
+      ],
+      "javascript": {
+        "initialGzip": 166851,
+        "totalGzip": 166851,
+        "chunks": 1
+      },
+      "sparseJavascript": {
+        "initialGzip": 72354,
+        "totalGzip": 72354,
+        "chunks": 1
+      },
+      "assets": [
+        {
+          "name": "index-DxK-dqRN.js",
+          "raw": 741756,
+          "gzip": 166851,
+          "brotli": 121587
+        },
+        {
+          "name": "index.html",
+          "raw": 412,
+          "gzip": 282,
+          "brotli": 211
+        }
+      ],
+      "totalBytes": {
+        "raw": 742168,
+        "gzip": 167133,
+        "brotli": 121798
+      },
+      "startupEntryMs": {
+        "samples": [
+          210.609168,
+          221.10855200000003,
+          193.710982,
+          647.0570359999999,
+          186.829766
+        ],
+        "median": 210.609168,
+        "p95": 647.0570359999999
+      },
+      "editTransformMs": {
+        "samples": [
+          72.32865500000003,
+          100.50972300000001,
+          63.28643199999999,
+          190.94131400000015,
+          57.282010000000014
+        ],
+        "median": 72.32865500000003,
+        "p95": 190.94131400000015
+      },
+      "ssr": {
+        "expected": 100,
+        "rendered": 100,
+        "eligible": true,
+        "htmlBytes": {
+          "raw": 36184,
+          "gzip": 5633,
+          "brotli": 5632
+        },
+        "milliseconds": {
+          "samples": [
+            1.1054850000073202,
+            0.6737169999978505,
+            0.636062999983551,
+            0.723281999991741,
+            0.667619999992894,
+            0.6329019999830052,
+            0.6987420000077691,
+            0.6085179999936372,
+            0.6375810000172351,
+            0.6939840000122786,
+            1.1016209999797866,
+            1.0061970000097062,
+            0.7607279999938328,
+            0.6426879999926314,
+            0.6069060000008903,
+            0.6172609999775887,
+            0.6374619999842253,
+            0.6108209999802057,
+            0.5943910000205506,
+            0.5768069999758154,
+            0.7926150000130292,
+            0.8062489999865647,
+            1.1018000000040047,
+            1.0931540000019595,
+            1.0859179999970365,
+            1.0810810000111815,
+            1.1105370000004768,
+            1.1313739999895915,
+            1.1835230000142474,
+            1.3605749999987893
+          ],
+          "median": 0.723281999991741,
+          "p95": 1.1835230000142474
+        }
+      }
+    },
+    {
+      "profile": "better-static-content",
+      "buildMs": {
+        "samples": [
+          274.01943400000164,
+          285.1260420000035,
+          322.2009250000119,
+          737.3857779999962,
+          310.20169000001624
+        ],
+        "median": 310.20169000001624,
+        "p95": 737.3857779999962
+      },
+      "dev": [
+        {
+          "status": "ready",
+          "startupEntryMs": 177.272896,
+          "editTransformMs": 88.45164199999999
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 186.82853899999998,
+          "editTransformMs": 59.917463999999995
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 203.542953,
+          "editTransformMs": 80.33497599999998
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 645.4507530000001,
+          "editTransformMs": 101.03604499999983
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 210.512785,
+          "editTransformMs": 58.409210999999914
+        }
+      ],
+      "javascript": {
+        "initialGzip": 170674,
+        "totalGzip": 170674,
+        "chunks": 1
+      },
+      "sparseJavascript": {
+        "initialGzip": 72433,
+        "totalGzip": 72433,
+        "chunks": 1
+      },
+      "assets": [
+        {
+          "name": "index-Cc7I8_Ju.js",
+          "raw": 806487,
+          "gzip": 170674,
+          "brotli": 124302
+        },
+        {
+          "name": "index.html",
+          "raw": 420,
+          "gzip": 287,
+          "brotli": 212
+        }
+      ],
+      "totalBytes": {
+        "raw": 806907,
+        "gzip": 170961,
+        "brotli": 124514
+      },
+      "startupEntryMs": {
+        "samples": [
+          177.272896,
+          186.82853899999998,
+          203.542953,
+          645.4507530000001,
+          210.512785
+        ],
+        "median": 203.542953,
+        "p95": 645.4507530000001
+      },
+      "editTransformMs": {
+        "samples": [
+          88.45164199999999,
+          59.917463999999995,
+          80.33497599999998,
+          101.03604499999983,
+          58.409210999999914
+        ],
+        "median": 80.33497599999998,
+        "p95": 101.03604499999983
+      },
+      "ssr": {
+        "expected": 100,
+        "rendered": 100,
+        "eligible": true,
+        "htmlBytes": {
+          "raw": 36184,
+          "gzip": 5633,
+          "brotli": 5632
+        },
+        "milliseconds": {
+          "samples": [
+            0.6774739999964368,
+            0.6573970000026748,
+            0.6137020000023767,
+            0.7109319999872241,
+            0.8733869999996386,
+            1.246008999994956,
+            0.9634409999998752,
+            0.9676240000117105,
+            0.816729000012856,
+            0.5851799999945797,
+            0.5419389999879058,
+            0.7355029999744147,
+            0.7545780000218656,
+            1.1841240000212565,
+            1.0870400000130758,
+            1.1315440000034869,
+            1.297936999995727,
+            1.3133720000041649,
+            0.9616470000182744,
+            0.9579429999866989,
+            1.1666050000058021,
+            1.162744000001112,
+            1.1371230000222567,
+            1.1687349999847356,
+            1.2261560000188183,
+            1.2447689999826252,
+            1.1674570000031963,
+            1.3205069999967236,
+            1.1314760000095703,
+            0.8169819999893662
+          ],
+          "median": 1.0870400000130758,
+          "p95": 1.3133720000041649
+        }
+      }
+    },
+    {
+      "profile": "svgr-raw",
+      "buildMs": {
+        "samples": [
+          1302.9329099999995,
+          937.6918929999956,
+          940.4913839999936,
+          3212.286580999993,
+          911.3473059999815
+        ],
+        "median": 940.4913839999936,
+        "p95": 3212.286580999993
+      },
+      "dev": [
+        {
+          "status": "ready",
+          "startupEntryMs": 222.759862,
+          "editTransformMs": 63.074751000000106
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 192.84197,
+          "editTransformMs": 104.02011099999982
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 180.00462899999997,
+          "editTransformMs": 35.371598000000176
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 651.6042829999999,
+          "editTransformMs": 74.80836699999963
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 204.129707,
+          "editTransformMs": 44.690587999999934
+        }
+      ],
+      "javascript": {
+        "initialGzip": 163073,
+        "totalGzip": 163073,
+        "chunks": 1
+      },
+      "sparseJavascript": {
+        "initialGzip": 68153,
+        "totalGzip": 68153,
+        "chunks": 1
+      },
+      "assets": [
+        {
+          "name": "index-B70cnfBx.js",
+          "raw": 771285,
+          "gzip": 163073,
+          "brotli": 117928
+        },
+        {
+          "name": "index.html",
+          "raw": 407,
+          "gzip": 277,
+          "brotli": 207
+        }
+      ],
+      "totalBytes": {
+        "raw": 771692,
+        "gzip": 163350,
+        "brotli": 118135
+      },
+      "startupEntryMs": {
+        "samples": [
+          222.759862,
+          192.84197,
+          180.00462899999997,
+          651.6042829999999,
+          204.129707
+        ],
+        "median": 204.129707,
+        "p95": 651.6042829999999
+      },
+      "editTransformMs": {
+        "samples": [
+          63.074751000000106,
+          104.02011099999982,
+          35.371598000000176,
+          74.80836699999963,
+          44.690587999999934
+        ],
+        "median": 63.074751000000106,
+        "p95": 104.02011099999982
+      },
+      "ssr": {
+        "expected": 100,
+        "rendered": 100,
+        "eligible": true,
+        "htmlBytes": {
+          "raw": 37318,
+          "gzip": 5704,
+          "brotli": 5703
+        },
+        "milliseconds": {
+          "samples": [
+            1.2894390000146814,
+            1.1048020000162069,
+            1.568507000018144,
+            1.3273120000085328,
+            1.3086119999934454,
+            0.7468599999847356,
+            1.0339709999971092,
+            1.5645559999975376,
+            1.6059400000085589,
+            1.449625000008382,
+            1.6086249999934807,
+            1.3292929999879561,
+            1.2135340000095312,
+            1.41940200002864,
+            1.3407290000177454,
+            1.436916000006022,
+            1.2461360000015702,
+            1.1966280000051484,
+            0.9764980000036303,
+            0.7045290000096429,
+            0.941129999991972,
+            1.2742729999881703,
+            14.352894999989076,
+            1.2922339999931864,
+            2.0233750000188593,
+            1.2010609999997541,
+            1.2117030000081286,
+            1.2487719999917317,
+            1.125912999996217,
+            1.1462410000094678
+          ],
+          "median": 1.2894390000146814,
+          "p95": 2.0233750000188593
+        }
+      }
+    },
+    {
+      "profile": "svgr-optimized",
+      "buildMs": {
+        "samples": [
+          1355.428834000002,
+          1570.282932000002,
+          1353.8938100000087,
+          4449.7261470000085,
+          1230.2099250000028
+        ],
+        "median": 1355.428834000002,
+        "p95": 4449.7261470000085
+      },
+      "dev": [
+        {
+          "status": "ready",
+          "startupEntryMs": 165.51482400000003,
+          "editTransformMs": 53.855659999999716
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 184.852278,
+          "editTransformMs": 38.89931799999977
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 214.53819500000003,
+          "editTransformMs": 69.67427700000007
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 799.8662770000001,
+          "editTransformMs": 108.84835000000021
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 175.76407900000004,
+          "editTransformMs": 58.21003100000007
+        }
+      ],
+      "javascript": {
+        "initialGzip": 156080,
+        "totalGzip": 156080,
+        "chunks": 1
+      },
+      "sparseJavascript": {
+        "initialGzip": 68135,
+        "totalGzip": 68135,
+        "chunks": 1
+      },
+      "assets": [
+        {
+          "name": "index-DX6X5oSx.js",
+          "raw": 738942,
+          "gzip": 156080,
+          "brotli": 117048
+        },
+        {
+          "name": "index.html",
+          "raw": 413,
+          "gzip": 283,
+          "brotli": 215
+        }
+      ],
+      "totalBytes": {
+        "raw": 739355,
+        "gzip": 156363,
+        "brotli": 117263
+      },
+      "startupEntryMs": {
+        "samples": [
+          165.51482400000003,
+          184.852278,
+          214.53819500000003,
+          799.8662770000001,
+          175.76407900000004
+        ],
+        "median": 184.852278,
+        "p95": 799.8662770000001
+      },
+      "editTransformMs": {
+        "samples": [
+          53.855659999999716,
+          38.89931799999977,
+          69.67427700000007,
+          108.84835000000021,
+          58.21003100000007
+        ],
+        "median": 58.21003100000007,
+        "p95": 108.84835000000021
+      },
+      "ssr": {
+        "expected": 100,
+        "rendered": 100,
+        "eligible": true,
+        "htmlBytes": {
+          "raw": 35282,
+          "gzip": 5644,
+          "brotli": 5665
+        },
+        "milliseconds": {
+          "samples": [
+            1.2027349999989383,
+            1.2898669999849517,
+            1.009141999995336,
+            0.944932999991579,
+            0.7738459999964107,
+            0.5046889999939594,
+            0.48798099998384714,
+            0.5000580000050832,
+            0.5795680000155699,
+            0.5204669999948237,
+            0.49640000000363216,
+            0.5003459999861661,
+            0.5936499999952503,
+            0.5083429999940563,
+            0.49117899997509085,
+            0.504741999990074,
+            0.48998899999423884,
+            0.5489159999997355,
+            0.5535129999916535,
+            0.535109000018565,
+            0.5201940000115428,
+            0.5257899999851361,
+            0.6516090000222903,
+            0.5045999999856576,
+            0.5173710000235587,
+            0.5478589999838732,
+            0.5757169999997132,
+            0.8628369999933057,
+            1.0023010000004433,
+            0.8244750000012573
+          ],
+          "median": 0.5478589999838732,
+          "p95": 1.2027349999989383
+        }
+      }
+    },
+    {
+      "profile": "unplugin-icons",
+      "buildMs": {
+        "samples": [
+          1255.9315590000042,
+          987.4243180000049,
+          931.450164000009,
+          2705.383297000022,
+          1165.7991249999905
+        ],
+        "median": 1165.7991249999905,
+        "p95": 2705.383297000022
+      },
+      "dev": [
+        {
+          "status": "ready",
+          "startupEntryMs": 175.311572,
+          "editTransformMs": null
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 221.995996,
+          "editTransformMs": null
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 222.04008100000004,
+          "editTransformMs": null
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 609.9075089999999,
+          "editTransformMs": null
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 231.62321399999996,
+          "editTransformMs": null
+        }
+      ],
+      "javascript": {
+        "initialGzip": 163520,
+        "totalGzip": 163520,
+        "chunks": 1
+      },
+      "sparseJavascript": {
+        "initialGzip": 68227,
+        "totalGzip": 68227,
+        "chunks": 1
+      },
+      "assets": [
+        {
+          "name": "index-CMdcup_3.js",
+          "raw": 784211,
+          "gzip": 163520,
+          "brotli": 118035
+        },
+        {
+          "name": "index.html",
+          "raw": 413,
+          "gzip": 283,
+          "brotli": 212
+        }
+      ],
+      "totalBytes": {
+        "raw": 784624,
+        "gzip": 163803,
+        "brotli": 118247
+      },
+      "startupEntryMs": {
+        "samples": [
+          175.311572,
+          221.995996,
+          222.04008100000004,
+          609.9075089999999,
+          231.62321399999996
+        ],
+        "median": 222.04008100000004,
+        "p95": 609.9075089999999
+      },
+      "editTransformMs": {
+        "samples": [],
+        "median": null,
+        "p95": null
+      },
+      "ssr": {
+        "expected": 100,
+        "rendered": 100,
+        "eligible": true,
+        "htmlBytes": {
+          "raw": 37318,
+          "gzip": 5704,
+          "brotli": 5703
+        },
+        "milliseconds": {
+          "samples": [
+            1.1582669999916106,
+            1.1063539999886416,
+            2.598202000022866,
+            1.7304569999978412,
+            1.0877939999918453,
+            0.6934679999831133,
+            0.6861429999989923,
+            0.6721350000007078,
+            0.7393729999894276,
+            0.7544660000130534,
+            0.8227399999741465,
+            0.8042060000007041,
+            0.7007809999922756,
+            0.6840200000151526,
+            0.6769290000083856,
+            0.6645800000114832,
+            1.1833710000209976,
+            0.7269729999825358,
+            0.7067259999748785,
+            0.794261999981245,
+            1.4529080000065733,
+            1.5162280000222381,
+            1.2122979999985546,
+            1.4071539999858942,
+            1.0128659999754746,
+            0.7839359999925364,
+            0.7633529999875464,
+            0.6851029999961611,
+            0.6964220000081696,
+            0.6695440000039525
+          ],
+          "median": 0.7839359999925364,
+          "p95": 1.7304569999978412
+        }
+      }
+    },
+    {
+      "profile": "inline",
+      "buildMs": {
+        "samples": [
+          191.64674899999955,
+          261.338923000003,
+          188.13317200000165,
+          573.498362000013,
+          171.76516899999115
+        ],
+        "median": 191.64674899999955,
+        "p95": 573.498362000013
+      },
+      "dev": [
+        {
+          "status": "ready",
+          "startupEntryMs": 165.10348,
+          "editTransformMs": null
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 168.78488299999998,
+          "editTransformMs": null
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 183.77855999999997,
+          "editTransformMs": null
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 534.3916109999999,
+          "editTransformMs": null
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 172.69401300000004,
+          "editTransformMs": null
+        }
+      ],
+      "javascript": {
+        "initialGzip": 159358,
+        "totalGzip": 159358,
+        "chunks": 1
+      },
+      "sparseJavascript": {
+        "initialGzip": 68051,
+        "totalGzip": 68051,
+        "chunks": 1
+      },
+      "assets": [
+        {
+          "name": "index-BHHz019b.js",
+          "raw": 670624,
+          "gzip": 159358,
+          "brotli": 117696
+        },
+        {
+          "name": "index.html",
+          "raw": 405,
+          "gzip": 277,
+          "brotli": 205
+        }
+      ],
+      "totalBytes": {
+        "raw": 671029,
+        "gzip": 159635,
+        "brotli": 117901
+      },
+      "startupEntryMs": {
+        "samples": [
+          165.10348,
+          168.78488299999998,
+          183.77855999999997,
+          534.3916109999999,
+          172.69401300000004
+        ],
+        "median": 172.69401300000004,
+        "p95": 534.3916109999999
+      },
+      "editTransformMs": {
+        "samples": [],
+        "median": null,
+        "p95": null
+      },
+      "ssr": {
+        "expected": 100,
+        "rendered": 100,
+        "eligible": true,
+        "htmlBytes": {
+          "raw": 36184,
+          "gzip": 5633,
+          "brotli": 5632
+        },
+        "milliseconds": {
+          "samples": [
+            0.25251300001400523,
+            0.24647500002174638,
+            0.2441359999938868,
+            0.2659069999936037,
+            0.2810919999901671,
+            0.25360799999907613,
+            0.26020799999241717,
+            0.25365700002294034,
+            0.3170959999843035,
+            0.24565399999846704,
+            0.2603999999992084,
+            0.244356000010157,
+            0.24184600001899526,
+            0.24108899998827837,
+            0.2553520000074059,
+            0.24304899998242036,
+            0.2402120000042487,
+            0.24126899999100715,
+            0.2485430000233464,
+            0.2408819999836851,
+            0.2415880000044126,
+            0.2403549999871757,
+            0.24806800001533702,
+            0.2418210000032559,
+            0.24042899999767542,
+            0.24084100002073683,
+            0.24710599999525584,
+            0.24275900001521222,
+            0.24069999999483116,
+            0.24123600000166334
+          ],
+          "median": 0.244356000010157,
+          "p95": 0.2810919999901671
+        }
+      }
+    },
+    {
+      "profile": "better-url",
+      "buildMs": {
+        "samples": [
+          190.7344280000034,
+          528.9421909999946,
+          620.606151999993,
+          603.2915809999977,
+          192.97181399998954
+        ],
+        "median": 528.9421909999946,
+        "p95": 620.606151999993
+      },
+      "dev": [
+        {
+          "status": "ready",
+          "startupEntryMs": 194.71014499999998,
+          "editTransformMs": null
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 197.84743400000002,
+          "editTransformMs": null
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 243.15422999999998,
+          "editTransformMs": null
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 613.188309,
+          "editTransformMs": null
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 203.09411300000005,
+          "editTransformMs": null
+        }
+      ],
+      "javascript": {
+        "initialGzip": 142714,
+        "totalGzip": 142714,
+        "chunks": 1
+      },
+      "sparseJavascript": {
+        "initialGzip": 78863,
+        "totalGzip": 78863,
+        "chunks": 1
+      },
+      "assets": [
+        {
+          "name": "index-B6_7K3ei.js",
+          "raw": 467617,
+          "gzip": 142714,
+          "brotli": 113331
+        },
+        {
+          "name": "lucide-a-arrow-down.svg",
+          "raw": 295,
+          "gzip": 217,
+          "brotli": 182
+        },
+        {
+          "name": "lucide-align-horizontal-distribute-end.svg",
+          "raw": 339,
+          "gzip": 208,
+          "brotli": 175
+        },
+        {
+          "name": "lucide-ampersands.svg",
+          "raw": 380,
+          "gzip": 221,
+          "brotli": 189
+        },
+        {
+          "name": "lucide-arrow-big-left-dash.svg",
+          "raw": 396,
+          "gzip": 241,
+          "brotli": 205
+        },
+        {
+          "name": "lucide-arrow-right.svg",
+          "raw": 241,
+          "gzip": 178,
+          "brotli": 145
+        },
+        {
+          "name": "lucide-arrows-to-axis-dashed-vertical.svg",
+          "raw": 290,
+          "gzip": 201,
+          "brotli": 173
+        },
+        {
+          "name": "lucide-badge-cent.svg",
+          "raw": 426,
+          "gzip": 239,
+          "brotli": 209
+        },
+        {
+          "name": "lucide-banana.svg",
+          "raw": 415,
+          "gzip": 275,
+          "brotli": 244
+        },
+        {
+          "name": "lucide-battery-medium.svg",
+          "raw": 300,
+          "gzip": 204,
+          "brotli": 175
+        },
+        {
+          "name": "lucide-between-horizontal-start.svg",
+          "raw": 336,
+          "gzip": 207,
+          "brotli": 174
+        },
+        {
+          "name": "lucide-bone-fracture.svg",
+          "raw": 646,
+          "gzip": 354,
+          "brotli": 323
+        },
+        {
+          "name": "lucide-book-text.svg",
+          "raw": 318,
+          "gzip": 219,
+          "brotli": 185
+        },
+        {
+          "name": "lucide-box.svg",
+          "raw": 383,
+          "gzip": 242,
+          "brotli": 209
+        },
+        {
+          "name": "lucide-broom.svg",
+          "raw": 396,
+          "gzip": 266,
+          "brotli": 235
+        },
+        {
+          "name": "lucide-calendar-arrow-right.svg",
+          "raw": 344,
+          "gzip": 232,
+          "brotli": 199
+        },
+        {
+          "name": "lucide-camera.svg",
+          "raw": 435,
+          "gzip": 275,
+          "brotli": 247
+        },
+        {
+          "name": "lucide-carets-from-axis-vertical.svg",
+          "raw": 401,
+          "gzip": 243,
+          "brotli": 209
+        },
+        {
+          "name": "lucide-chart-bar-increasing.svg",
+          "raw": 264,
+          "gzip": 192,
+          "brotli": 161
+        },
+        {
+          "name": "lucide-check.svg",
+          "raw": 234,
+          "gzip": 174,
+          "brotli": 140
+        },
+        {
+          "name": "lucide-chevrons-from-axis-dashed-vertical.svg",
+          "raw": 272,
+          "gzip": 190,
+          "brotli": 158
+        },
+        {
+          "name": "lucide-circle-arrow-down.svg",
+          "raw": 278,
+          "gzip": 198,
+          "brotli": 171
+        },
+        {
+          "name": "lucide-circle-dollar-sign.svg",
+          "raw": 304,
+          "gzip": 214,
+          "brotli": 186
+        },
+        {
+          "name": "lucide-circle-letter-k.svg",
+          "raw": 282,
+          "gzip": 204,
+          "brotli": 174
+        },
+        {
+          "name": "lucide-circle-person-arms-spread.svg",
+          "raw": 353,
+          "gzip": 225,
+          "brotli": 197
+        },
+        {
+          "name": "lucide-clipboard-check.svg",
+          "raw": 377,
+          "gzip": 236,
+          "brotli": 206
+        },
+        {
+          "name": "lucide-clock-8.svg",
+          "raw": 270,
+          "gzip": 192,
+          "brotli": 165
+        },
+        {
+          "name": "lucide-cloud-moon.svg",
+          "raw": 395,
+          "gzip": 270,
+          "brotli": 237
+        },
+        {
+          "name": "lucide-columns-3-cog.svg",
+          "raw": 509,
+          "gzip": 319,
+          "brotli": 296
+        },
+        {
+          "name": "lucide-copyleft.svg",
+          "raw": 286,
+          "gzip": 207,
+          "brotli": 176
+        },
+        {
+          "name": "lucide-crosshair.svg",
+          "raw": 289,
+          "gzip": 209,
+          "brotli": 181
+        },
+        {
+          "name": "lucide-dessert.svg",
+          "raw": 438,
+          "gzip": 264,
+          "brotli": 238
+        },
+        {
+          "name": "lucide-dna.svg",
+          "raw": 450,
+          "gzip": 293,
+          "brotli": 255
+        },
+        {
+          "name": "lucide-droplet.svg",
+          "raw": 312,
+          "gzip": 223,
+          "brotli": 189
+        },
+        {
+          "name": "lucide-emirati-dirham.svg",
+          "raw": 307,
+          "gzip": 215,
+          "brotli": 180
+        },
+        {
+          "name": "lucide-face-slightly-smiling.svg",
+          "raw": 299,
+          "gzip": 216,
+          "brotli": 185
+        },
+        {
+          "name": "lucide-file-chart-column-increasing.svg",
+          "raw": 393,
+          "gzip": 251,
+          "brotli": 218
+        },
+        {
+          "name": "lucide-file-key.svg",
+          "raw": 406,
+          "gzip": 266,
+          "brotli": 237
+        },
+        {
+          "name": "lucide-file-sliders.svg",
+          "raw": 399,
+          "gzip": 253,
+          "brotli": 221
+        },
+        {
+          "name": "lucide-filter-x.svg",
+          "raw": 277,
+          "gzip": 208,
+          "brotli": 174
+        },
+        {
+          "name": "lucide-flower-2.svg",
+          "raw": 460,
+          "gzip": 277,
+          "brotli": 249
+        },
+        {
+          "name": "lucide-folder-network.svg",
+          "raw": 397,
+          "gzip": 256,
+          "brotli": 231
+        },
+        {
+          "name": "lucide-frame.svg",
+          "raw": 249,
+          "gzip": 182,
+          "brotli": 153
+        },
+        {
+          "name": "lucide-georgian-lari.svg",
+          "raw": 260,
+          "gzip": 192,
+          "brotli": 158
+        },
+        {
+          "name": "lucide-github.svg",
+          "raw": 499,
+          "gzip": 315,
+          "brotli": 285
+        },
+        {
+          "name": "lucide-grid-2x2-plus.svg",
+          "raw": 323,
+          "gzip": 214,
+          "brotli": 180
+        },
+        {
+          "name": "lucide-hand-metal.svg",
+          "raw": 428,
+          "gzip": 264,
+          "brotli": 232
+        },
+        {
+          "name": "lucide-headphone-off.svg",
+          "raw": 402,
+          "gzip": 253,
+          "brotli": 224
+        },
+        {
+          "name": "lucide-hourglass.svg",
+          "raw": 379,
+          "gzip": 240,
+          "brotli": 209
+        },
+        {
+          "name": "lucide-image-upscale.svg",
+          "raw": 396,
+          "gzip": 263,
+          "brotli": 235
+        },
+        {
+          "name": "lucide-key-round.svg",
+          "raw": 451,
+          "gzip": 268,
+          "brotli": 237
+        },
+        {
+          "name": "lucide-layer-arrow-down.svg",
+          "raw": 401,
+          "gzip": 264,
+          "brotli": 234
+        },
+        {
+          "name": "lucide-leafy-green.svg",
+          "raw": 515,
+          "gzip": 312,
+          "brotli": 280
+        },
+        {
+          "name": "lucide-letter-r.svg",
+          "raw": 269,
+          "gzip": 193,
+          "brotli": 164
+        },
+        {
+          "name": "lucide-line-dot-right-horizontal.svg",
+          "raw": 265,
+          "gzip": 192,
+          "brotli": 162
+        },
+        {
+          "name": "lucide-list-music.svg",
+          "raw": 283,
+          "gzip": 206,
+          "brotli": 174
+        },
+        {
+          "name": "lucide-log-out.svg",
+          "raw": 278,
+          "gzip": 198,
+          "brotli": 167
+        },
+        {
+          "name": "lucide-map-minus.svg",
+          "raw": 435,
+          "gzip": 274,
+          "brotli": 243
+        },
+        {
+          "name": "lucide-margin-top.svg",
+          "raw": 280,
+          "gzip": 193,
+          "brotli": 164
+        },
+        {
+          "name": "lucide-message-circle-off.svg",
+          "raw": 409,
+          "gzip": 265,
+          "brotli": 232
+        },
+        {
+          "name": "lucide-message-square-x.svg",
+          "raw": 356,
+          "gzip": 241,
+          "brotli": 210
+        },
+        {
+          "name": "lucide-monitor-activity.svg",
+          "raw": 414,
+          "gzip": 264,
+          "brotli": 233
+        },
+        {
+          "name": "lucide-mound-shovel.svg",
+          "raw": 490,
+          "gzip": 310,
+          "brotli": 286
+        },
+        {
+          "name": "lucide-move-left.svg",
+          "raw": 240,
+          "gzip": 175,
+          "brotli": 143
+        },
+        {
+          "name": "lucide-notebook-pen.svg",
+          "raw": 453,
+          "gzip": 273,
+          "brotli": 245
+        },
+        {
+          "name": "lucide-package-open.svg",
+          "raw": 622,
+          "gzip": 328,
+          "brotli": 293
+        },
+        {
+          "name": "lucide-panel-right.svg",
+          "raw": 283,
+          "gzip": 193,
+          "brotli": 164
+        },
+        {
+          "name": "lucide-pen.svg",
+          "raw": 347,
+          "gzip": 239,
+          "brotli": 204
+        },
+        {
+          "name": "lucide-phone-outgoing.svg",
+          "raw": 450,
+          "gzip": 272,
+          "brotli": 239
+        },
+        {
+          "name": "lucide-play-off.svg",
+          "raw": 324,
+          "gzip": 232,
+          "brotli": 197
+        },
+        {
+          "name": "lucide-printer-3d.svg",
+          "raw": 468,
+          "gzip": 280,
+          "brotli": 249
+        },
+        {
+          "name": "lucide-ratio.svg",
+          "raw": 312,
+          "gzip": 190,
+          "brotli": 162
+        },
+        {
+          "name": "lucide-refresh-ccw-dot.svg",
+          "raw": 400,
+          "gzip": 251,
+          "brotli": 220
+        },
+        {
+          "name": "lucide-rose.svg",
+          "raw": 483,
+          "gzip": 312,
+          "brotli": 283
+        },
+        {
+          "name": "lucide-sailboat.svg",
+          "raw": 375,
+          "gzip": 243,
+          "brotli": 212
+        },
+        {
+          "name": "lucide-scan-qr-code.svg",
+          "raw": 407,
+          "gzip": 261,
+          "brotli": 235
+        },
+        {
+          "name": "lucide-section.svg",
+          "raw": 328,
+          "gzip": 212,
+          "brotli": 180
+        },
+        {
+          "name": "lucide-shield-ban.svg",
+          "raw": 405,
+          "gzip": 272,
+          "brotli": 240
+        },
+        {
+          "name": "lucide-shopping-cart.svg",
+          "raw": 447,
+          "gzip": 284,
+          "brotli": 249
+        },
+        {
+          "name": "lucide-sixteenth-notes.svg",
+          "raw": 355,
+          "gzip": 236,
+          "brotli": 208
+        },
+        {
+          "name": "lucide-spade.svg",
+          "raw": 381,
+          "gzip": 257,
+          "brotli": 226
+        },
+        {
+          "name": "lucide-square-arrow-down-left-exit.svg",
+          "raw": 294,
+          "gzip": 203,
+          "brotli": 172
+        },
+        {
+          "name": "lucide-square-axis-horizontal.svg",
+          "raw": 306,
+          "gzip": 207,
+          "brotli": 175
+        },
+        {
+          "name": "lucide-square-dashed-kanban.svg",
+          "raw": 360,
+          "gzip": 231,
+          "brotli": 197
+        },
+        {
+          "name": "lucide-square-letter-g.svg",
+          "raw": 332,
+          "gzip": 231,
+          "brotli": 200
+        },
+        {
+          "name": "lucide-square-m.svg",
+          "raw": 354,
+          "gzip": 234,
+          "brotli": 201
+        },
+        {
+          "name": "lucide-square-round-corner.svg",
+          "raw": 294,
+          "gzip": 200,
+          "brotli": 170
+        },
+        {
+          "name": "lucide-squirrel.svg",
+          "raw": 457,
+          "gzip": 281,
+          "brotli": 253
+        },
+        {
+          "name": "lucide-stretch-horizontal.svg",
+          "raw": 311,
+          "gzip": 183,
+          "brotli": 152
+        },
+        {
+          "name": "lucide-swiss-franc.svg",
+          "raw": 258,
+          "gzip": 188,
+          "brotli": 159
+        },
+        {
+          "name": "lucide-tally-3.svg",
+          "raw": 241,
+          "gzip": 177,
+          "brotli": 142
+        },
+        {
+          "name": "lucide-text-initial.svg",
+          "raw": 295,
+          "gzip": 216,
+          "brotli": 182
+        },
+        {
+          "name": "lucide-timer.svg",
+          "raw": 274,
+          "gzip": 197,
+          "brotli": 168
+        },
+        {
+          "name": "lucide-train-front-tunnel.svg",
+          "raw": 402,
+          "gzip": 261,
+          "brotli": 231
+        },
+        {
+          "name": "lucide-turkish-lira.svg",
+          "raw": 296,
+          "gzip": 215,
+          "brotli": 180
+        },
+        {
+          "name": "lucide-unlink-2.svg",
+          "raw": 267,
+          "gzip": 190,
+          "brotli": 159
+        },
+        {
+          "name": "lucide-user-round-key.svg",
+          "raw": 329,
+          "gzip": 226,
+          "brotli": 197
+        },
+        {
+          "name": "lucide-vector-polygon.svg",
+          "raw": 447,
+          "gzip": 274,
+          "brotli": 244
+        },
+        {
+          "name": "lucide-wallet.svg",
+          "raw": 385,
+          "gzip": 230,
+          "brotli": 201
+        },
+        {
+          "name": "lucide-weight-tilde.svg",
+          "raw": 416,
+          "gzip": 267,
+          "brotli": 234
+        },
+        {
+          "name": "lucide-wrench.svg",
+          "raw": 412,
+          "gzip": 266,
+          "brotli": 236
+        },
+        {
+          "name": "repository-favicon.svg",
+          "raw": 272,
+          "gzip": 188,
+          "brotli": 161
+        },
+        {
+          "name": "repository-logo.svg",
+          "raw": 288,
+          "gzip": 187,
+          "brotli": 160
+        },
+        {
+          "name": "workload-dense-1000.svg",
+          "raw": 144518,
+          "gzip": 14251,
+          "brotli": 5950
+        },
+        {
+          "name": "workload-dense-24.svg",
+          "raw": 3378,
+          "gzip": 483,
+          "brotli": 313
+        },
+        {
+          "name": "workload-sparse-1000.svg",
+          "raw": 25187,
+          "gzip": 2629,
+          "brotli": 1290
+        },
+        {
+          "name": "workload-sparse-24.svg",
+          "raw": 863,
+          "gzip": 291,
+          "brotli": 242
+        },
+        {
+          "name": "workload-zero-1000.svg",
+          "raw": 24958,
+          "gzip": 2432,
+          "brotli": 1136
+        },
+        {
+          "name": "workload-zero-24.svg",
+          "raw": 634,
+          "gzip": 165,
+          "brotli": 128
+        },
+        {
+          "name": "index.html",
+          "raw": 409,
+          "gzip": 281,
+          "brotli": 212
+        }
+      ],
+      "totalBytes": {
+        "raw": 704308,
+        "gzip": 187285,
+        "brotli": 143490
+      },
+      "startupEntryMs": {
+        "samples": [
+          194.71014499999998,
+          197.84743400000002,
+          243.15422999999998,
+          613.188309,
+          203.09411300000005
+        ],
+        "median": 203.09411300000005,
+        "p95": 613.188309
+      },
+      "editTransformMs": {
+        "samples": [],
+        "median": null,
+        "p95": null
+      },
+      "ssr": {
+        "expected": 100,
+        "rendered": 0,
+        "eligible": false,
+        "htmlBytes": {
+          "raw": 0,
+          "gzip": 20,
+          "brotli": 1
+        },
+        "milliseconds": {
+          "samples": [],
+          "median": null,
+          "p95": null
+        }
+      }
+    },
+    {
+      "profile": "react-svg",
+      "buildMs": {
+        "samples": [
+          202.58943,
+          680.7559329999931,
+          248.83576800000446,
+          294.48347499998636,
+          204.02908300000126
+        ],
+        "median": 248.83576800000446,
+        "p95": 680.7559329999931
+      },
+      "dev": [
+        {
+          "status": "ready",
+          "startupEntryMs": 230.89757300000002,
+          "editTransformMs": null
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 157.465645,
+          "editTransformMs": null
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 177.93741,
+          "editTransformMs": null
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 236.21763099999998,
+          "editTransformMs": null
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 169.937002,
+          "editTransformMs": null
+        }
+      ],
+      "javascript": {
+        "initialGzip": 135412,
+        "totalGzip": 135412,
+        "chunks": 1
+      },
+      "sparseJavascript": {
+        "initialGzip": 71388,
+        "totalGzip": 71388,
+        "chunks": 1
+      },
+      "assets": [
+        {
+          "name": "index-OmP3J7cf.js",
+          "raw": 440854,
+          "gzip": 135412,
+          "brotli": 106184
+        },
+        {
+          "name": "lucide-a-arrow-down.svg",
+          "raw": 295,
+          "gzip": 217,
+          "brotli": 182
+        },
+        {
+          "name": "lucide-align-horizontal-distribute-end.svg",
+          "raw": 339,
+          "gzip": 208,
+          "brotli": 175
+        },
+        {
+          "name": "lucide-ampersands.svg",
+          "raw": 380,
+          "gzip": 221,
+          "brotli": 189
+        },
+        {
+          "name": "lucide-arrow-big-left-dash.svg",
+          "raw": 396,
+          "gzip": 241,
+          "brotli": 205
+        },
+        {
+          "name": "lucide-arrow-right.svg",
+          "raw": 241,
+          "gzip": 178,
+          "brotli": 145
+        },
+        {
+          "name": "lucide-arrows-to-axis-dashed-vertical.svg",
+          "raw": 290,
+          "gzip": 201,
+          "brotli": 173
+        },
+        {
+          "name": "lucide-badge-cent.svg",
+          "raw": 426,
+          "gzip": 239,
+          "brotli": 209
+        },
+        {
+          "name": "lucide-banana.svg",
+          "raw": 415,
+          "gzip": 275,
+          "brotli": 244
+        },
+        {
+          "name": "lucide-battery-medium.svg",
+          "raw": 300,
+          "gzip": 204,
+          "brotli": 175
+        },
+        {
+          "name": "lucide-between-horizontal-start.svg",
+          "raw": 336,
+          "gzip": 207,
+          "brotli": 174
+        },
+        {
+          "name": "lucide-bone-fracture.svg",
+          "raw": 646,
+          "gzip": 354,
+          "brotli": 323
+        },
+        {
+          "name": "lucide-book-text.svg",
+          "raw": 318,
+          "gzip": 219,
+          "brotli": 185
+        },
+        {
+          "name": "lucide-box.svg",
+          "raw": 383,
+          "gzip": 242,
+          "brotli": 209
+        },
+        {
+          "name": "lucide-broom.svg",
+          "raw": 396,
+          "gzip": 266,
+          "brotli": 235
+        },
+        {
+          "name": "lucide-calendar-arrow-right.svg",
+          "raw": 344,
+          "gzip": 232,
+          "brotli": 199
+        },
+        {
+          "name": "lucide-camera.svg",
+          "raw": 435,
+          "gzip": 275,
+          "brotli": 247
+        },
+        {
+          "name": "lucide-carets-from-axis-vertical.svg",
+          "raw": 401,
+          "gzip": 243,
+          "brotli": 209
+        },
+        {
+          "name": "lucide-chart-bar-increasing.svg",
+          "raw": 264,
+          "gzip": 192,
+          "brotli": 161
+        },
+        {
+          "name": "lucide-check.svg",
+          "raw": 234,
+          "gzip": 174,
+          "brotli": 140
+        },
+        {
+          "name": "lucide-chevrons-from-axis-dashed-vertical.svg",
+          "raw": 272,
+          "gzip": 190,
+          "brotli": 158
+        },
+        {
+          "name": "lucide-circle-arrow-down.svg",
+          "raw": 278,
+          "gzip": 198,
+          "brotli": 171
+        },
+        {
+          "name": "lucide-circle-dollar-sign.svg",
+          "raw": 304,
+          "gzip": 214,
+          "brotli": 186
+        },
+        {
+          "name": "lucide-circle-letter-k.svg",
+          "raw": 282,
+          "gzip": 204,
+          "brotli": 174
+        },
+        {
+          "name": "lucide-circle-person-arms-spread.svg",
+          "raw": 353,
+          "gzip": 225,
+          "brotli": 197
+        },
+        {
+          "name": "lucide-clipboard-check.svg",
+          "raw": 377,
+          "gzip": 236,
+          "brotli": 206
+        },
+        {
+          "name": "lucide-clock-8.svg",
+          "raw": 270,
+          "gzip": 192,
+          "brotli": 165
+        },
+        {
+          "name": "lucide-cloud-moon.svg",
+          "raw": 395,
+          "gzip": 270,
+          "brotli": 237
+        },
+        {
+          "name": "lucide-columns-3-cog.svg",
+          "raw": 509,
+          "gzip": 319,
+          "brotli": 296
+        },
+        {
+          "name": "lucide-copyleft.svg",
+          "raw": 286,
+          "gzip": 207,
+          "brotli": 176
+        },
+        {
+          "name": "lucide-crosshair.svg",
+          "raw": 289,
+          "gzip": 209,
+          "brotli": 181
+        },
+        {
+          "name": "lucide-dessert.svg",
+          "raw": 438,
+          "gzip": 264,
+          "brotli": 238
+        },
+        {
+          "name": "lucide-dna.svg",
+          "raw": 450,
+          "gzip": 293,
+          "brotli": 255
+        },
+        {
+          "name": "lucide-droplet.svg",
+          "raw": 312,
+          "gzip": 223,
+          "brotli": 189
+        },
+        {
+          "name": "lucide-emirati-dirham.svg",
+          "raw": 307,
+          "gzip": 215,
+          "brotli": 180
+        },
+        {
+          "name": "lucide-face-slightly-smiling.svg",
+          "raw": 299,
+          "gzip": 216,
+          "brotli": 185
+        },
+        {
+          "name": "lucide-file-chart-column-increasing.svg",
+          "raw": 393,
+          "gzip": 251,
+          "brotli": 218
+        },
+        {
+          "name": "lucide-file-key.svg",
+          "raw": 406,
+          "gzip": 266,
+          "brotli": 237
+        },
+        {
+          "name": "lucide-file-sliders.svg",
+          "raw": 399,
+          "gzip": 253,
+          "brotli": 221
+        },
+        {
+          "name": "lucide-filter-x.svg",
+          "raw": 277,
+          "gzip": 208,
+          "brotli": 174
+        },
+        {
+          "name": "lucide-flower-2.svg",
+          "raw": 460,
+          "gzip": 277,
+          "brotli": 249
+        },
+        {
+          "name": "lucide-folder-network.svg",
+          "raw": 397,
+          "gzip": 256,
+          "brotli": 231
+        },
+        {
+          "name": "lucide-frame.svg",
+          "raw": 249,
+          "gzip": 182,
+          "brotli": 153
+        },
+        {
+          "name": "lucide-georgian-lari.svg",
+          "raw": 260,
+          "gzip": 192,
+          "brotli": 158
+        },
+        {
+          "name": "lucide-github.svg",
+          "raw": 499,
+          "gzip": 315,
+          "brotli": 285
+        },
+        {
+          "name": "lucide-grid-2x2-plus.svg",
+          "raw": 323,
+          "gzip": 214,
+          "brotli": 180
+        },
+        {
+          "name": "lucide-hand-metal.svg",
+          "raw": 428,
+          "gzip": 264,
+          "brotli": 232
+        },
+        {
+          "name": "lucide-headphone-off.svg",
+          "raw": 402,
+          "gzip": 253,
+          "brotli": 224
+        },
+        {
+          "name": "lucide-hourglass.svg",
+          "raw": 379,
+          "gzip": 240,
+          "brotli": 209
+        },
+        {
+          "name": "lucide-image-upscale.svg",
+          "raw": 396,
+          "gzip": 263,
+          "brotli": 235
+        },
+        {
+          "name": "lucide-key-round.svg",
+          "raw": 451,
+          "gzip": 268,
+          "brotli": 237
+        },
+        {
+          "name": "lucide-layer-arrow-down.svg",
+          "raw": 401,
+          "gzip": 264,
+          "brotli": 234
+        },
+        {
+          "name": "lucide-leafy-green.svg",
+          "raw": 515,
+          "gzip": 312,
+          "brotli": 280
+        },
+        {
+          "name": "lucide-letter-r.svg",
+          "raw": 269,
+          "gzip": 193,
+          "brotli": 164
+        },
+        {
+          "name": "lucide-line-dot-right-horizontal.svg",
+          "raw": 265,
+          "gzip": 192,
+          "brotli": 162
+        },
+        {
+          "name": "lucide-list-music.svg",
+          "raw": 283,
+          "gzip": 206,
+          "brotli": 174
+        },
+        {
+          "name": "lucide-log-out.svg",
+          "raw": 278,
+          "gzip": 198,
+          "brotli": 167
+        },
+        {
+          "name": "lucide-map-minus.svg",
+          "raw": 435,
+          "gzip": 274,
+          "brotli": 243
+        },
+        {
+          "name": "lucide-margin-top.svg",
+          "raw": 280,
+          "gzip": 193,
+          "brotli": 164
+        },
+        {
+          "name": "lucide-message-circle-off.svg",
+          "raw": 409,
+          "gzip": 265,
+          "brotli": 232
+        },
+        {
+          "name": "lucide-message-square-x.svg",
+          "raw": 356,
+          "gzip": 241,
+          "brotli": 210
+        },
+        {
+          "name": "lucide-monitor-activity.svg",
+          "raw": 414,
+          "gzip": 264,
+          "brotli": 233
+        },
+        {
+          "name": "lucide-mound-shovel.svg",
+          "raw": 490,
+          "gzip": 310,
+          "brotli": 286
+        },
+        {
+          "name": "lucide-move-left.svg",
+          "raw": 240,
+          "gzip": 175,
+          "brotli": 143
+        },
+        {
+          "name": "lucide-notebook-pen.svg",
+          "raw": 453,
+          "gzip": 273,
+          "brotli": 245
+        },
+        {
+          "name": "lucide-package-open.svg",
+          "raw": 622,
+          "gzip": 328,
+          "brotli": 293
+        },
+        {
+          "name": "lucide-panel-right.svg",
+          "raw": 283,
+          "gzip": 193,
+          "brotli": 164
+        },
+        {
+          "name": "lucide-pen.svg",
+          "raw": 347,
+          "gzip": 239,
+          "brotli": 204
+        },
+        {
+          "name": "lucide-phone-outgoing.svg",
+          "raw": 450,
+          "gzip": 272,
+          "brotli": 239
+        },
+        {
+          "name": "lucide-play-off.svg",
+          "raw": 324,
+          "gzip": 232,
+          "brotli": 197
+        },
+        {
+          "name": "lucide-printer-3d.svg",
+          "raw": 468,
+          "gzip": 280,
+          "brotli": 249
+        },
+        {
+          "name": "lucide-ratio.svg",
+          "raw": 312,
+          "gzip": 190,
+          "brotli": 162
+        },
+        {
+          "name": "lucide-refresh-ccw-dot.svg",
+          "raw": 400,
+          "gzip": 251,
+          "brotli": 220
+        },
+        {
+          "name": "lucide-rose.svg",
+          "raw": 483,
+          "gzip": 312,
+          "brotli": 283
+        },
+        {
+          "name": "lucide-sailboat.svg",
+          "raw": 375,
+          "gzip": 243,
+          "brotli": 212
+        },
+        {
+          "name": "lucide-scan-qr-code.svg",
+          "raw": 407,
+          "gzip": 261,
+          "brotli": 235
+        },
+        {
+          "name": "lucide-section.svg",
+          "raw": 328,
+          "gzip": 212,
+          "brotli": 180
+        },
+        {
+          "name": "lucide-shield-ban.svg",
+          "raw": 405,
+          "gzip": 272,
+          "brotli": 240
+        },
+        {
+          "name": "lucide-shopping-cart.svg",
+          "raw": 447,
+          "gzip": 284,
+          "brotli": 249
+        },
+        {
+          "name": "lucide-sixteenth-notes.svg",
+          "raw": 355,
+          "gzip": 236,
+          "brotli": 208
+        },
+        {
+          "name": "lucide-spade.svg",
+          "raw": 381,
+          "gzip": 257,
+          "brotli": 226
+        },
+        {
+          "name": "lucide-square-arrow-down-left-exit.svg",
+          "raw": 294,
+          "gzip": 203,
+          "brotli": 172
+        },
+        {
+          "name": "lucide-square-axis-horizontal.svg",
+          "raw": 306,
+          "gzip": 207,
+          "brotli": 175
+        },
+        {
+          "name": "lucide-square-dashed-kanban.svg",
+          "raw": 360,
+          "gzip": 231,
+          "brotli": 197
+        },
+        {
+          "name": "lucide-square-letter-g.svg",
+          "raw": 332,
+          "gzip": 231,
+          "brotli": 200
+        },
+        {
+          "name": "lucide-square-m.svg",
+          "raw": 354,
+          "gzip": 234,
+          "brotli": 201
+        },
+        {
+          "name": "lucide-square-round-corner.svg",
+          "raw": 294,
+          "gzip": 200,
+          "brotli": 170
+        },
+        {
+          "name": "lucide-squirrel.svg",
+          "raw": 457,
+          "gzip": 281,
+          "brotli": 253
+        },
+        {
+          "name": "lucide-stretch-horizontal.svg",
+          "raw": 311,
+          "gzip": 183,
+          "brotli": 152
+        },
+        {
+          "name": "lucide-swiss-franc.svg",
+          "raw": 258,
+          "gzip": 188,
+          "brotli": 159
+        },
+        {
+          "name": "lucide-tally-3.svg",
+          "raw": 241,
+          "gzip": 177,
+          "brotli": 142
+        },
+        {
+          "name": "lucide-text-initial.svg",
+          "raw": 295,
+          "gzip": 216,
+          "brotli": 182
+        },
+        {
+          "name": "lucide-timer.svg",
+          "raw": 274,
+          "gzip": 197,
+          "brotli": 168
+        },
+        {
+          "name": "lucide-train-front-tunnel.svg",
+          "raw": 402,
+          "gzip": 261,
+          "brotli": 231
+        },
+        {
+          "name": "lucide-turkish-lira.svg",
+          "raw": 296,
+          "gzip": 215,
+          "brotli": 180
+        },
+        {
+          "name": "lucide-unlink-2.svg",
+          "raw": 267,
+          "gzip": 190,
+          "brotli": 159
+        },
+        {
+          "name": "lucide-user-round-key.svg",
+          "raw": 329,
+          "gzip": 226,
+          "brotli": 197
+        },
+        {
+          "name": "lucide-vector-polygon.svg",
+          "raw": 447,
+          "gzip": 274,
+          "brotli": 244
+        },
+        {
+          "name": "lucide-wallet.svg",
+          "raw": 385,
+          "gzip": 230,
+          "brotli": 201
+        },
+        {
+          "name": "lucide-weight-tilde.svg",
+          "raw": 416,
+          "gzip": 267,
+          "brotli": 234
+        },
+        {
+          "name": "lucide-wrench.svg",
+          "raw": 412,
+          "gzip": 266,
+          "brotli": 236
+        },
+        {
+          "name": "repository-favicon.svg",
+          "raw": 272,
+          "gzip": 188,
+          "brotli": 161
+        },
+        {
+          "name": "repository-logo.svg",
+          "raw": 288,
+          "gzip": 187,
+          "brotli": 160
+        },
+        {
+          "name": "workload-dense-1000.svg",
+          "raw": 144518,
+          "gzip": 14251,
+          "brotli": 5950
+        },
+        {
+          "name": "workload-dense-24.svg",
+          "raw": 3378,
+          "gzip": 483,
+          "brotli": 313
+        },
+        {
+          "name": "workload-sparse-1000.svg",
+          "raw": 25187,
+          "gzip": 2629,
+          "brotli": 1290
+        },
+        {
+          "name": "workload-sparse-24.svg",
+          "raw": 863,
+          "gzip": 291,
+          "brotli": 242
+        },
+        {
+          "name": "workload-zero-1000.svg",
+          "raw": 24958,
+          "gzip": 2432,
+          "brotli": 1136
+        },
+        {
+          "name": "workload-zero-24.svg",
+          "raw": 634,
+          "gzip": 165,
+          "brotli": 128
+        },
+        {
+          "name": "index.html",
+          "raw": 408,
+          "gzip": 279,
+          "brotli": 210
+        }
+      ],
+      "totalBytes": {
+        "raw": 677544,
+        "gzip": 179981,
+        "brotli": 136341
+      },
+      "startupEntryMs": {
+        "samples": [
+          230.89757300000002,
+          157.465645,
+          177.93741,
+          236.21763099999998,
+          169.937002
+        ],
+        "median": 177.93741,
+        "p95": 236.21763099999998
+      },
+      "editTransformMs": {
+        "samples": [],
+        "median": null,
+        "p95": null
+      },
+      "ssr": {
+        "expected": 100,
+        "rendered": 0,
+        "eligible": false,
+        "htmlBytes": {
+          "raw": 3400,
+          "gzip": 77,
+          "brotli": 40
+        },
+        "milliseconds": {
+          "samples": [],
+          "median": null,
+          "p95": null
+        }
+      }
+    },
+    {
+      "profile": "react-inlinesvg",
+      "buildMs": {
+        "samples": [
+          223.47949899999367,
+          427.48709300000337,
+          239.08509800001048,
+          201.72886600001948,
+          198.86203100002604
+        ],
+        "median": 223.47949899999367,
+        "p95": 427.48709300000337
+      },
+      "dev": [
+        {
+          "status": "ready",
+          "startupEntryMs": 178.47688999999997,
+          "editTransformMs": null
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 248.52743900000002,
+          "editTransformMs": null
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 173.90364899999997,
+          "editTransformMs": null
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 160.91914799999995,
+          "editTransformMs": null
+        },
+        {
+          "status": "ready",
+          "startupEntryMs": 180.32320800000002,
+          "editTransformMs": null
+        }
+      ],
+      "javascript": {
+        "initialGzip": 139486,
+        "totalGzip": 139486,
+        "chunks": 1
+      },
+      "sparseJavascript": {
+        "initialGzip": 75527,
+        "totalGzip": 75527,
+        "chunks": 1
+      },
+      "assets": [
+        {
+          "name": "index-DLibsjuJ.js",
+          "raw": 452353,
+          "gzip": 139486,
+          "brotli": 109764
+        },
+        {
+          "name": "lucide-a-arrow-down.svg",
+          "raw": 295,
+          "gzip": 217,
+          "brotli": 182
+        },
+        {
+          "name": "lucide-align-horizontal-distribute-end.svg",
+          "raw": 339,
+          "gzip": 208,
+          "brotli": 175
+        },
+        {
+          "name": "lucide-ampersands.svg",
+          "raw": 380,
+          "gzip": 221,
+          "brotli": 189
+        },
+        {
+          "name": "lucide-arrow-big-left-dash.svg",
+          "raw": 396,
+          "gzip": 241,
+          "brotli": 205
+        },
+        {
+          "name": "lucide-arrow-right.svg",
+          "raw": 241,
+          "gzip": 178,
+          "brotli": 145
+        },
+        {
+          "name": "lucide-arrows-to-axis-dashed-vertical.svg",
+          "raw": 290,
+          "gzip": 201,
+          "brotli": 173
+        },
+        {
+          "name": "lucide-badge-cent.svg",
+          "raw": 426,
+          "gzip": 239,
+          "brotli": 209
+        },
+        {
+          "name": "lucide-banana.svg",
+          "raw": 415,
+          "gzip": 275,
+          "brotli": 244
+        },
+        {
+          "name": "lucide-battery-medium.svg",
+          "raw": 300,
+          "gzip": 204,
+          "brotli": 175
+        },
+        {
+          "name": "lucide-between-horizontal-start.svg",
+          "raw": 336,
+          "gzip": 207,
+          "brotli": 174
+        },
+        {
+          "name": "lucide-bone-fracture.svg",
+          "raw": 646,
+          "gzip": 354,
+          "brotli": 323
+        },
+        {
+          "name": "lucide-book-text.svg",
+          "raw": 318,
+          "gzip": 219,
+          "brotli": 185
+        },
+        {
+          "name": "lucide-box.svg",
+          "raw": 383,
+          "gzip": 242,
+          "brotli": 209
+        },
+        {
+          "name": "lucide-broom.svg",
+          "raw": 396,
+          "gzip": 266,
+          "brotli": 235
+        },
+        {
+          "name": "lucide-calendar-arrow-right.svg",
+          "raw": 344,
+          "gzip": 232,
+          "brotli": 199
+        },
+        {
+          "name": "lucide-camera.svg",
+          "raw": 435,
+          "gzip": 275,
+          "brotli": 247
+        },
+        {
+          "name": "lucide-carets-from-axis-vertical.svg",
+          "raw": 401,
+          "gzip": 243,
+          "brotli": 209
+        },
+        {
+          "name": "lucide-chart-bar-increasing.svg",
+          "raw": 264,
+          "gzip": 192,
+          "brotli": 161
+        },
+        {
+          "name": "lucide-check.svg",
+          "raw": 234,
+          "gzip": 174,
+          "brotli": 140
+        },
+        {
+          "name": "lucide-chevrons-from-axis-dashed-vertical.svg",
+          "raw": 272,
+          "gzip": 190,
+          "brotli": 158
+        },
+        {
+          "name": "lucide-circle-arrow-down.svg",
+          "raw": 278,
+          "gzip": 198,
+          "brotli": 171
+        },
+        {
+          "name": "lucide-circle-dollar-sign.svg",
+          "raw": 304,
+          "gzip": 214,
+          "brotli": 186
+        },
+        {
+          "name": "lucide-circle-letter-k.svg",
+          "raw": 282,
+          "gzip": 204,
+          "brotli": 174
+        },
+        {
+          "name": "lucide-circle-person-arms-spread.svg",
+          "raw": 353,
+          "gzip": 225,
+          "brotli": 197
+        },
+        {
+          "name": "lucide-clipboard-check.svg",
+          "raw": 377,
+          "gzip": 236,
+          "brotli": 206
+        },
+        {
+          "name": "lucide-clock-8.svg",
+          "raw": 270,
+          "gzip": 192,
+          "brotli": 165
+        },
+        {
+          "name": "lucide-cloud-moon.svg",
+          "raw": 395,
+          "gzip": 270,
+          "brotli": 237
+        },
+        {
+          "name": "lucide-columns-3-cog.svg",
+          "raw": 509,
+          "gzip": 319,
+          "brotli": 296
+        },
+        {
+          "name": "lucide-copyleft.svg",
+          "raw": 286,
+          "gzip": 207,
+          "brotli": 176
+        },
+        {
+          "name": "lucide-crosshair.svg",
+          "raw": 289,
+          "gzip": 209,
+          "brotli": 181
+        },
+        {
+          "name": "lucide-dessert.svg",
+          "raw": 438,
+          "gzip": 264,
+          "brotli": 238
+        },
+        {
+          "name": "lucide-dna.svg",
+          "raw": 450,
+          "gzip": 293,
+          "brotli": 255
+        },
+        {
+          "name": "lucide-droplet.svg",
+          "raw": 312,
+          "gzip": 223,
+          "brotli": 189
+        },
+        {
+          "name": "lucide-emirati-dirham.svg",
+          "raw": 307,
+          "gzip": 215,
+          "brotli": 180
+        },
+        {
+          "name": "lucide-face-slightly-smiling.svg",
+          "raw": 299,
+          "gzip": 216,
+          "brotli": 185
+        },
+        {
+          "name": "lucide-file-chart-column-increasing.svg",
+          "raw": 393,
+          "gzip": 251,
+          "brotli": 218
+        },
+        {
+          "name": "lucide-file-key.svg",
+          "raw": 406,
+          "gzip": 266,
+          "brotli": 237
+        },
+        {
+          "name": "lucide-file-sliders.svg",
+          "raw": 399,
+          "gzip": 253,
+          "brotli": 221
+        },
+        {
+          "name": "lucide-filter-x.svg",
+          "raw": 277,
+          "gzip": 208,
+          "brotli": 174
+        },
+        {
+          "name": "lucide-flower-2.svg",
+          "raw": 460,
+          "gzip": 277,
+          "brotli": 249
+        },
+        {
+          "name": "lucide-folder-network.svg",
+          "raw": 397,
+          "gzip": 256,
+          "brotli": 231
+        },
+        {
+          "name": "lucide-frame.svg",
+          "raw": 249,
+          "gzip": 182,
+          "brotli": 153
+        },
+        {
+          "name": "lucide-georgian-lari.svg",
+          "raw": 260,
+          "gzip": 192,
+          "brotli": 158
+        },
+        {
+          "name": "lucide-github.svg",
+          "raw": 499,
+          "gzip": 315,
+          "brotli": 285
+        },
+        {
+          "name": "lucide-grid-2x2-plus.svg",
+          "raw": 323,
+          "gzip": 214,
+          "brotli": 180
+        },
+        {
+          "name": "lucide-hand-metal.svg",
+          "raw": 428,
+          "gzip": 264,
+          "brotli": 232
+        },
+        {
+          "name": "lucide-headphone-off.svg",
+          "raw": 402,
+          "gzip": 253,
+          "brotli": 224
+        },
+        {
+          "name": "lucide-hourglass.svg",
+          "raw": 379,
+          "gzip": 240,
+          "brotli": 209
+        },
+        {
+          "name": "lucide-image-upscale.svg",
+          "raw": 396,
+          "gzip": 263,
+          "brotli": 235
+        },
+        {
+          "name": "lucide-key-round.svg",
+          "raw": 451,
+          "gzip": 268,
+          "brotli": 237
+        },
+        {
+          "name": "lucide-layer-arrow-down.svg",
+          "raw": 401,
+          "gzip": 264,
+          "brotli": 234
+        },
+        {
+          "name": "lucide-leafy-green.svg",
+          "raw": 515,
+          "gzip": 312,
+          "brotli": 280
+        },
+        {
+          "name": "lucide-letter-r.svg",
+          "raw": 269,
+          "gzip": 193,
+          "brotli": 164
+        },
+        {
+          "name": "lucide-line-dot-right-horizontal.svg",
+          "raw": 265,
+          "gzip": 192,
+          "brotli": 162
+        },
+        {
+          "name": "lucide-list-music.svg",
+          "raw": 283,
+          "gzip": 206,
+          "brotli": 174
+        },
+        {
+          "name": "lucide-log-out.svg",
+          "raw": 278,
+          "gzip": 198,
+          "brotli": 167
+        },
+        {
+          "name": "lucide-map-minus.svg",
+          "raw": 435,
+          "gzip": 274,
+          "brotli": 243
+        },
+        {
+          "name": "lucide-margin-top.svg",
+          "raw": 280,
+          "gzip": 193,
+          "brotli": 164
+        },
+        {
+          "name": "lucide-message-circle-off.svg",
+          "raw": 409,
+          "gzip": 265,
+          "brotli": 232
+        },
+        {
+          "name": "lucide-message-square-x.svg",
+          "raw": 356,
+          "gzip": 241,
+          "brotli": 210
+        },
+        {
+          "name": "lucide-monitor-activity.svg",
+          "raw": 414,
+          "gzip": 264,
+          "brotli": 233
+        },
+        {
+          "name": "lucide-mound-shovel.svg",
+          "raw": 490,
+          "gzip": 310,
+          "brotli": 286
+        },
+        {
+          "name": "lucide-move-left.svg",
+          "raw": 240,
+          "gzip": 175,
+          "brotli": 143
+        },
+        {
+          "name": "lucide-notebook-pen.svg",
+          "raw": 453,
+          "gzip": 273,
+          "brotli": 245
+        },
+        {
+          "name": "lucide-package-open.svg",
+          "raw": 622,
+          "gzip": 328,
+          "brotli": 293
+        },
+        {
+          "name": "lucide-panel-right.svg",
+          "raw": 283,
+          "gzip": 193,
+          "brotli": 164
+        },
+        {
+          "name": "lucide-pen.svg",
+          "raw": 347,
+          "gzip": 239,
+          "brotli": 204
+        },
+        {
+          "name": "lucide-phone-outgoing.svg",
+          "raw": 450,
+          "gzip": 272,
+          "brotli": 239
+        },
+        {
+          "name": "lucide-play-off.svg",
+          "raw": 324,
+          "gzip": 232,
+          "brotli": 197
+        },
+        {
+          "name": "lucide-printer-3d.svg",
+          "raw": 468,
+          "gzip": 280,
+          "brotli": 249
+        },
+        {
+          "name": "lucide-ratio.svg",
+          "raw": 312,
+          "gzip": 190,
+          "brotli": 162
+        },
+        {
+          "name": "lucide-refresh-ccw-dot.svg",
+          "raw": 400,
+          "gzip": 251,
+          "brotli": 220
+        },
+        {
+          "name": "lucide-rose.svg",
+          "raw": 483,
+          "gzip": 312,
+          "brotli": 283
+        },
+        {
+          "name": "lucide-sailboat.svg",
+          "raw": 375,
+          "gzip": 243,
+          "brotli": 212
+        },
+        {
+          "name": "lucide-scan-qr-code.svg",
+          "raw": 407,
+          "gzip": 261,
+          "brotli": 235
+        },
+        {
+          "name": "lucide-section.svg",
+          "raw": 328,
+          "gzip": 212,
+          "brotli": 180
+        },
+        {
+          "name": "lucide-shield-ban.svg",
+          "raw": 405,
+          "gzip": 272,
+          "brotli": 240
+        },
+        {
+          "name": "lucide-shopping-cart.svg",
+          "raw": 447,
+          "gzip": 284,
+          "brotli": 249
+        },
+        {
+          "name": "lucide-sixteenth-notes.svg",
+          "raw": 355,
+          "gzip": 236,
+          "brotli": 208
+        },
+        {
+          "name": "lucide-spade.svg",
+          "raw": 381,
+          "gzip": 257,
+          "brotli": 226
+        },
+        {
+          "name": "lucide-square-arrow-down-left-exit.svg",
+          "raw": 294,
+          "gzip": 203,
+          "brotli": 172
+        },
+        {
+          "name": "lucide-square-axis-horizontal.svg",
+          "raw": 306,
+          "gzip": 207,
+          "brotli": 175
+        },
+        {
+          "name": "lucide-square-dashed-kanban.svg",
+          "raw": 360,
+          "gzip": 231,
+          "brotli": 197
+        },
+        {
+          "name": "lucide-square-letter-g.svg",
+          "raw": 332,
+          "gzip": 231,
+          "brotli": 200
+        },
+        {
+          "name": "lucide-square-m.svg",
+          "raw": 354,
+          "gzip": 234,
+          "brotli": 201
+        },
+        {
+          "name": "lucide-square-round-corner.svg",
+          "raw": 294,
+          "gzip": 200,
+          "brotli": 170
+        },
+        {
+          "name": "lucide-squirrel.svg",
+          "raw": 457,
+          "gzip": 281,
+          "brotli": 253
+        },
+        {
+          "name": "lucide-stretch-horizontal.svg",
+          "raw": 311,
+          "gzip": 183,
+          "brotli": 152
+        },
+        {
+          "name": "lucide-swiss-franc.svg",
+          "raw": 258,
+          "gzip": 188,
+          "brotli": 159
+        },
+        {
+          "name": "lucide-tally-3.svg",
+          "raw": 241,
+          "gzip": 177,
+          "brotli": 142
+        },
+        {
+          "name": "lucide-text-initial.svg",
+          "raw": 295,
+          "gzip": 216,
+          "brotli": 182
+        },
+        {
+          "name": "lucide-timer.svg",
+          "raw": 274,
+          "gzip": 197,
+          "brotli": 168
+        },
+        {
+          "name": "lucide-train-front-tunnel.svg",
+          "raw": 402,
+          "gzip": 261,
+          "brotli": 231
+        },
+        {
+          "name": "lucide-turkish-lira.svg",
+          "raw": 296,
+          "gzip": 215,
+          "brotli": 180
+        },
+        {
+          "name": "lucide-unlink-2.svg",
+          "raw": 267,
+          "gzip": 190,
+          "brotli": 159
+        },
+        {
+          "name": "lucide-user-round-key.svg",
+          "raw": 329,
+          "gzip": 226,
+          "brotli": 197
+        },
+        {
+          "name": "lucide-vector-polygon.svg",
+          "raw": 447,
+          "gzip": 274,
+          "brotli": 244
+        },
+        {
+          "name": "lucide-wallet.svg",
+          "raw": 385,
+          "gzip": 230,
+          "brotli": 201
+        },
+        {
+          "name": "lucide-weight-tilde.svg",
+          "raw": 416,
+          "gzip": 267,
+          "brotli": 234
+        },
+        {
+          "name": "lucide-wrench.svg",
+          "raw": 412,
+          "gzip": 266,
+          "brotli": 236
+        },
+        {
+          "name": "repository-favicon.svg",
+          "raw": 272,
+          "gzip": 188,
+          "brotli": 161
+        },
+        {
+          "name": "repository-logo.svg",
+          "raw": 288,
+          "gzip": 187,
+          "brotli": 160
+        },
+        {
+          "name": "workload-dense-1000.svg",
+          "raw": 144518,
+          "gzip": 14251,
+          "brotli": 5950
+        },
+        {
+          "name": "workload-dense-24.svg",
+          "raw": 3378,
+          "gzip": 483,
+          "brotli": 313
+        },
+        {
+          "name": "workload-sparse-1000.svg",
+          "raw": 25187,
+          "gzip": 2629,
+          "brotli": 1290
+        },
+        {
+          "name": "workload-sparse-24.svg",
+          "raw": 863,
+          "gzip": 291,
+          "brotli": 242
+        },
+        {
+          "name": "workload-zero-1000.svg",
+          "raw": 24958,
+          "gzip": 2432,
+          "brotli": 1136
+        },
+        {
+          "name": "workload-zero-24.svg",
+          "raw": 634,
+          "gzip": 165,
+          "brotli": 128
+        },
+        {
+          "name": "index.html",
+          "raw": 414,
+          "gzip": 282,
+          "brotli": 211
+        }
+      ],
+      "totalBytes": {
+        "raw": 689049,
+        "gzip": 184058,
+        "brotli": 139922
+      },
+      "startupEntryMs": {
+        "samples": [
+          178.47688999999997,
+          248.52743900000002,
+          173.90364899999997,
+          160.91914799999995,
+          180.32320800000002
+        ],
+        "median": 178.47688999999997,
+        "p95": 248.52743900000002
+      },
+      "editTransformMs": {
+        "samples": [],
+        "median": null,
+        "p95": null
+      },
+      "ssr": {
+        "expected": 100,
+        "rendered": 0,
+        "eligible": false,
+        "htmlBytes": {
+          "raw": 0,
+          "gzip": 20,
+          "brotli": 1
+        },
+        "milliseconds": {
+          "samples": [],
+          "median": null,
+          "p95": null
+        }
+      }
+    }
+  ]
+}

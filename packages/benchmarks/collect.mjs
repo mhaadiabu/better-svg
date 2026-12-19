@@ -65,12 +65,30 @@ const run = async ({ repetitions = 15, warmups = 3, coldRepetitions = 15 } = {})
       const controller = await load(`/contracts-${profile}/`);
       data.contracts.push(await controller.contracts());
     }
-    const response = await fetch("/results", {
-      method: "POST",
-      headers: { "Content-Type": "application/json", "X-Benchmark-Token": configuration.token },
-      body: JSON.stringify(data),
-    });
-    if (!response.ok) throw new Error(`Saving results failed: ${response.status}`);
+    const { runs, coldRuns, contracts, ...metadata } = data;
+    const uploadId = crypto.randomUUID();
+    const batches = [
+      ...runs.map((entry) => ({ runs: [entry] })),
+      ...coldRuns.map((entry) => ({ coldRuns: [entry] })),
+      ...contracts.map((entry) => ({ contracts: [entry] })),
+    ];
+    for (const [index, batch] of batches.entries()) {
+      const response = await fetch("/results", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "X-Benchmark-Token": configuration.token },
+        body: JSON.stringify({
+          ...metadata,
+          runs: [],
+          coldRuns: [],
+          contracts: [],
+          ...batch,
+          uploadId,
+          index,
+          final: index === batches.length - 1,
+        }),
+      });
+      if (!response.ok) throw new Error(`Saving results failed: ${response.status}`);
+    }
     window.svgCollection.state = "complete";
     status.textContent = "Saved .cache/browser.json";
     return { runs: data.runs.length, contracts: data.contracts.length };

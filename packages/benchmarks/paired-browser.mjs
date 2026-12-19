@@ -87,23 +87,29 @@ for (let round = 0; round < Number(process.env.ROUNDS || 5); round++)
       for (const variant of profile.startsWith("released-")
         ? ["original"]
         : orderedVariants(round)) {
-        await call("Page.navigate", {
-          url: `http://127.0.0.1:4190/${variant}/${process.env.CONTRACTS ? "contracts-" : ""}${profile}/dist/?r=${round}`,
-        });
-        const expectedPath = `/${variant}/${process.env.CONTRACTS ? "contracts-" : ""}${profile}/dist/`;
+        const previousTimeOrigin = await evaluate("performance.timeOrigin");
+        const expectedProfile = `${process.env.CONTRACTS ? "contracts-" : ""}${profile}`;
+        const expectedURL = `http://127.0.0.1:4190/${variant}/${expectedProfile}/dist/?r=${round}`;
+        await call("Page.navigate", { url: expectedURL });
         let loaded = false;
         for (let i = 0; i < 400; i++) {
-          if (
-            await evaluate(
-              `location.pathname === ${JSON.stringify(expectedPath)} && !!window.svgBenchmark`,
+          try {
+            loaded = await evaluate(
+              `location.href === ${JSON.stringify(expectedURL)} && performance.timeOrigin !== ${previousTimeOrigin} && window.svgBenchmark?.profile === ${JSON.stringify(expectedProfile)}`,
+            );
+          } catch (error) {
+            if (
+              !(error instanceof Error) ||
+              !/Cannot find context|Execution context.*destroyed|Inspected target navigated/.test(
+                error.message,
+              )
             )
-          ) {
-            loaded = true;
-            break;
+              throw error;
           }
-          await new Promise((r) => setTimeout(r, 25));
+          if (loaded) break;
+          await new Promise((resolve) => setTimeout(resolve, 25));
         }
-        if (!loaded) throw new Error(`Controller did not load: ${expectedPath}`);
+        if (!loaded) throw new Error(`Controller did not load: ${expectedURL}`);
         const trace = process.env.TRACE && round === 0;
         if (trace) {
           await call("Profiler.enable");
@@ -145,7 +151,14 @@ for (let round = 0; round < Number(process.env.ROUNDS || 5); round++)
             JSON.stringify(cpu),
           );
         }
-        results.push({ round, variant, scenario, profile, data });
+        results.push({
+          round,
+          variant,
+          scenario,
+          profile,
+          navigation: { previousTimeOrigin, expectedURL },
+          data,
+        });
         console.log(
           round,
           variant,

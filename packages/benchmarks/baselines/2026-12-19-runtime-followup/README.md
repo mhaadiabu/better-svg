@@ -97,6 +97,12 @@ The warm ID-free path returns the shared parsed content before constructing a sc
 
 ## Reproduction and verification
 
+After collection, review identified that the old controller wait did not explicitly reject an unchanged time origin on same-URL reloads. The revised harness requires the exact requested URL, a different time origin and the expected controller profile, and retries transient execution-context destruction during navigation. A same-URL reload probe recorded four distinct documents and zero accepted old origins. [navigation-audit.json](navigation-audit.json) also verifies 540 distinct archived origins and zero profile or entry-bundle mismatches. The archived timing data were collected before this stronger prospective guard; the audit found no observed stale-page reuse or wrong build, but does not retroactively change that collection method. Raw timing data are unchanged.
+
+```sh
+ROUNDS=2 VARIANTS=candidate PROFILES=better-raw SCENARIOS=one,one OUTPUT=/tmp/svg-follow-navigation.json node packages/benchmarks/paired-browser.mjs
+```
+
 [builds.json](builds.json) records runtime sources, harness revision and the actual entry-file hashes. Prepare the same 108 timing inputs and eight contracts as the previous report. Keep the original snapshot under `.cache/original`, the `5a945cf` snapshot under `.cache/previous`, and the candidate under `.cache/candidate`. Snapshot only generated output; the builder clears old assets. Merge both timing and contract icon folders into `.cache/icons`. The library source and fixture corpus are unchanged by the eager experiment.
 
 Build the candidate, then the diagnostic counterfactual:

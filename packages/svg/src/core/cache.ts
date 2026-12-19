@@ -87,6 +87,10 @@ export const cacheMarkup = (
   markupCache.set(JSON.stringify([source, redirect]), markup);
 };
 
+export const getCachedDataMarkup = (source: string): string | undefined => markupCache.get(source);
+export const cacheDataMarkup = (source: string, markup: string): void =>
+  markupCache.set(source, markup);
+
 export const clearSvgCache = (): void => {
   parsedCache.clear();
   nodeCache.clear();

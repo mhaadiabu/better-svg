@@ -11,7 +11,8 @@
 
 ### Changed
 
-- Reuse serialized unchanged SVG subtrees when scoping references in complex artwork.
+- Reuse unchanged artwork when scoping sparse references, with less temporary serialization cache work.
+- Avoid allocating presentation caches for artwork without title or description overrides.
 - Skip asynchronous load notification work for immediately available React artwork when no matching callback is supplied.
 - Ship less JavaScript for static React imports and large precompiled icon registries.
 - Reduce memory use during Vite scans and reuse catalog results, optimized artwork, and precompiled SVGs across rebuilds.

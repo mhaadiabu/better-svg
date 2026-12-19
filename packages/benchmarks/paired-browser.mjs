@@ -58,12 +58,22 @@ const random = () => {
 };
 const results = [];
 await call("Page.enable");
+await call("Emulation.setDeviceMetricsOverride", {
+  width: 1200,
+  height: 720,
+  deviceScaleFactor: 1,
+  mobile: false,
+});
 for (let round = 0; round < Number(process.env.ROUNDS || 5); round++)
   for (const scenario of scenarios)
     for (const profile of [...profiles].sort(() => random() - 0.5))
-      for (const variant of round % 2 ? ["candidate", "original"] : ["original", "candidate"]) {
+      for (const variant of profile.startsWith("released-")
+        ? ["original"]
+        : round % 2
+          ? ["candidate", "original"]
+          : ["original", "candidate"]) {
         await call("Page.navigate", {
-          url: `http://127.0.0.1:4190/${variant}/${profile}/dist/?r=${round}`,
+          url: `http://127.0.0.1:4190/${variant}/${process.env.CONTRACTS ? "contracts-" : ""}${profile}/dist/?r=${round}`,
         });
         for (let i = 0; i < 200; i++) {
           if (await evaluate("!!window.svgBenchmark")) break;
@@ -75,7 +85,9 @@ for (let round = 0; round < Number(process.env.ROUNDS || 5); round++)
           await call("Profiler.start");
         }
         const data = await evaluate(
-          `window.svgBenchmark.runSuite(${JSON.stringify({ scenario, repetitions: 3, warmups: 2 })})`,
+          process.env.CONTRACTS
+            ? "window.svgBenchmark.contracts()"
+            : `window.svgBenchmark.runSuite(${JSON.stringify({ scenario, repetitions: Number(process.env.REPETITIONS ?? 1), warmups: Number(process.env.WARMUPS ?? 1) })})`,
         );
         if (trace) {
           const { profile: cpu } = await call("Profiler.stop");
@@ -90,7 +102,7 @@ for (let round = 0; round < Number(process.env.ROUNDS || 5); round++)
           variant,
           profile,
           scenario,
-          data.scenarios[0].samples.map((s) => Math.round(s.readyMs)),
+          data.scenarios?.[0].samples.map((s) => Math.round(s.readyMs)) ?? "contracts",
         );
         await writeFile(
           process.env.OUTPUT || "/tmp/svg-paired.json",

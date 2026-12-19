@@ -44,7 +44,7 @@ if the browser reports the document as visible. Host-window occlusion can pause
 frames without updating that visibility value.
 
 The server binds to loopback only. It accepts browser results at one fixed file,
-with an origin check, a per-session token, and an 8 MiB request limit. It serves
+with an origin check, a per-session token, and an 8 MiB request limit per batch. The collector uploads each document or capability result separately and writes the combined file after the final batch. It serves
 uncompressed responses. Gzip and Brotli sizes are offline output measurements,
 not the compression used by this HTTP server.
 

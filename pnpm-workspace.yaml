@@ -6,6 +6,12 @@ allowBuilds:
   msw: true
   sharp: false
   workerd: true
+# Alchemy optionally imports undici for its fetch dispatcher. Keep it out of the
+# hoisted store so it falls back to Node's built-in fetch instead of resolving a
+# different undici major than the running Node version bundles.
+hoistPattern:
+  - "*"
+  - "!undici"
 catalog:
   dotenv: ^18.0.10
   zod: 4.6.7

@@ -56,6 +56,23 @@ const random = () => {
   seed = (seed * 1664525 + 1013904223) >>> 0;
   return seed / 2 ** 32;
 };
+const shuffled = (values) => {
+  const result = [...values];
+  for (let index = result.length - 1; index > 0; index--) {
+    const other = Math.floor(random() * (index + 1));
+    [result[index], result[other]] = [result[other], result[index]];
+  }
+  return result;
+};
+const variants = (process.env.VARIANTS ?? "original,candidate").split(",");
+if (variants.some((variant) => !["original", "previous", "candidate", "eager"].includes(variant)))
+  throw new Error("Unknown snapshot variant");
+const orderedVariants = (round) => {
+  if (variants.length === 4) return [0, 1, 3, 2].map((offset) => variants[(round + offset) % 4]);
+  const offset = Math.floor(round / 2) % variants.length;
+  const ordered = variants.slice(offset).concat(variants.slice(0, offset));
+  return round % 2 ? ordered.reverse() : ordered;
+};
 const results = [];
 await call("Page.enable");
 await call("Emulation.setDeviceMetricsOverride", {
@@ -66,19 +83,27 @@ await call("Emulation.setDeviceMetricsOverride", {
 });
 for (let round = 0; round < Number(process.env.ROUNDS || 5); round++)
   for (const scenario of scenarios)
-    for (const profile of [...profiles].sort(() => random() - 0.5))
+    for (const profile of shuffled(profiles))
       for (const variant of profile.startsWith("released-")
         ? ["original"]
-        : round % 2
-          ? ["candidate", "original"]
-          : ["original", "candidate"]) {
+        : orderedVariants(round)) {
         await call("Page.navigate", {
           url: `http://127.0.0.1:4190/${variant}/${process.env.CONTRACTS ? "contracts-" : ""}${profile}/dist/?r=${round}`,
         });
-        for (let i = 0; i < 200; i++) {
-          if (await evaluate("!!window.svgBenchmark")) break;
+        const expectedPath = `/${variant}/${process.env.CONTRACTS ? "contracts-" : ""}${profile}/dist/`;
+        let loaded = false;
+        for (let i = 0; i < 400; i++) {
+          if (
+            await evaluate(
+              `location.pathname === ${JSON.stringify(expectedPath)} && !!window.svgBenchmark`,
+            )
+          ) {
+            loaded = true;
+            break;
+          }
           await new Promise((r) => setTimeout(r, 25));
         }
+        if (!loaded) throw new Error(`Controller did not load: ${expectedPath}`);
         const trace = process.env.TRACE && round === 0;
         if (trace) {
           await call("Profiler.enable");
@@ -87,12 +112,32 @@ for (let round = 0; round < Number(process.env.ROUNDS || 5); round++)
         const expression = process.env.CONTRACTS
           ? "window.svgBenchmark.contracts()"
           : `window.svgBenchmark.runSuite(${JSON.stringify({ scenario, repetitions: Number(process.env.REPETITIONS ?? 1), warmups: Number(process.env.WARMUPS ?? 1) })})`;
+        const timedExpression = process.env.SUITE_TIMING
+          ? `(async () => { const started = performance.now(); const data = await ${expression}; return { ...data, totalSuiteMs: performance.now() - started }; })()`
+          : expression;
+        const memory = process.env.MEMORY ? { before: undefined, retained: [] } : undefined;
+        if (memory) {
+          await call("HeapProfiler.collectGarbage");
+          memory.before = await call("Runtime.getHeapUsage");
+        }
         const data = await evaluate(
           process.env.COUNT_PROMISES
             ? `(async () => { let calls = 0; const original = Promise.prototype.then; Promise.prototype.then = function (...args) { calls++; return original.apply(this, args); }; try { const data = await ${expression}; return { ...data, promiseThenCalls: calls }; } finally { Promise.prototype.then = original; } })()`
-            : expression,
+            : timedExpression,
         );
 
+        if (memory) {
+          for (let iteration = 0; iteration < 6; iteration++) {
+            if (iteration) await evaluate(expression);
+            await call("HeapProfiler.collectGarbage");
+            memory.retained.push({
+              ...(await call("Runtime.getHeapUsage")),
+              dom: await call("Memory.getDOMCounters"),
+              svgCount: await evaluate('document.querySelectorAll("#stage svg").length'),
+            });
+          }
+          data.memory = memory;
+        }
         if (trace) {
           const { profile: cpu } = await call("Profiler.stop");
           await writeFile(
@@ -110,7 +155,7 @@ for (let round = 0; round < Number(process.env.ROUNDS || 5); round++)
         );
         await writeFile(
           process.env.OUTPUT || "/tmp/svg-paired.json",
-          JSON.stringify({ seed: 719, results }, null, 2),
+          JSON.stringify({ seed: 719, variants, results }, null, 2),
         );
       }
 ws.close();

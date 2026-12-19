@@ -41,6 +41,10 @@ try {
             variant === "original"
               ? "../svg/src/core/.benchmark-ids-original.ts"
               : "../svg/src/core/ids.ts",
+          SVG_AST_MODULE:
+            variant === "original"
+              ? "../svg/src/core/.benchmark-ast-original.ts"
+              : "../svg/src/core/ast.ts",
           SVG_STAGE_OUTPUT: `${output}/${repetition}-${variant}.json`,
         },
       });

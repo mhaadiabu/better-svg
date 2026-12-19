@@ -181,18 +181,7 @@ export const sanitizeNode = (node: SvgNode): SvgNode | null => {
   };
 };
 
-type RenderCache = { svg: WeakMap<SvgNode, string>; html: WeakMap<SvgNode, string> };
-
-const serializeNode = (node: SvgNode, html: boolean, cache?: RenderCache): string => {
-  const entries = html ? cache?.html : cache?.svg;
-  const cached = entries?.get(node);
-  if (cached !== undefined) return cached;
-  const markup = serializeUncachedNode(node, html, cache);
-  entries?.set(node, markup);
-  return markup;
-};
-
-const serializeUncachedNode = (node: SvgNode, html: boolean, cache?: RenderCache): string => {
+const serializeNode = (node: SvgNode, html: boolean): string => {
   if (node.tag === "#comment") return `<!--${node.text ?? ""}-->`;
   if (node.tag === "#text") {
     return encodeText(node.text ?? "");
@@ -206,18 +195,44 @@ const serializeUncachedNode = (node: SvgNode, html: boolean, cache?: RenderCache
 
   const htmlChildren = tag === "foreignobject" || (html && tag !== "svg");
   markup += ">";
-  for (const child of node.children)
-    markup += cache
-      ? serializeNode(child, htmlChildren, cache)
-      : serializeUncachedNode(child, htmlChildren);
+  for (const child of node.children) markup += serializeNode(child, htmlChildren);
   return `${markup}</${node.tag}>`;
 };
 
-export const renderNode = (node: SvgNode): string => serializeUncachedNode(node, false);
+export const renderNode = (node: SvgNode): string => serializeNode(node, false);
+
+type RenderCache = { svg: WeakMap<SvgNode, string>; html: WeakMap<SvgNode, string> };
+
+const renderCachedNode = (node: SvgNode, html: boolean, cache: RenderCache): string => {
+  const entries = html ? cache.html : cache.svg;
+  const cached = entries.get(node);
+  if (cached !== undefined) return cached;
+  const markup = serializeCachedNode(node, html, cache);
+  entries.set(node, markup);
+  return markup;
+};
+
+const serializeCachedNode = (node: SvgNode, html: boolean, cache: RenderCache): string => {
+  if (node.tag === "#comment") return `<!--${node.text ?? ""}-->`;
+  if (node.tag === "#text") {
+    return encodeText(node.text ?? "");
+  }
+  let markup = `<${node.tag}`;
+  for (const { name, value } of node.attrs) markup += ` ${name}="${encodeAttr(value)}"`;
+  if (!html && node.children.length === 0) return `${markup}/>`;
+
+  const tag = node.tag.toLowerCase();
+  if (VOID_ELEMENTS.has(tag)) return `${markup}/>`;
+
+  const htmlChildren = tag === "foreignobject" || (html && tag !== "svg");
+  markup += ">";
+  for (const child of node.children) markup += renderCachedNode(child, htmlChildren, cache);
+  return `${markup}</${node.tag}>`;
+};
 
 export const createSvgRenderer = () => {
   const cache: RenderCache = { svg: new WeakMap(), html: new WeakMap() };
-  return (node: SvgNode): string => serializeNode(node, false, cache);
+  return (node: SvgNode): string => renderCachedNode(node, false, cache);
 };
 
 export const toCamelCase = (value: string) =>

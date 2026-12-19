@@ -10,6 +10,8 @@ The [published versus current comparison](baselines/2026-11-18-release-compariso
 adds the npm release and groups competitors by workflow.
 The [November 21 performance stack comparison](baselines/2026-11-21-performance-stack/README.md)
 reports the full Node and Ardia rerun on BetterSVG 0.5.2.
+The [December 18 release 0.6.0 comparison](baselines/2026-12-18-release-0.6.0/README.md)
+reports the Node and headless Chromium run for BetterSVG 0.6.0 against npm 0.5.1.
 
 ## Run it
 
@@ -98,6 +100,8 @@ equivalent merely because their file sizes differ.
 - Independent production builds per adapter, including emitted JavaScript, CSS,
   and SVG assets. Record raw, gzip, and Brotli sizes. Shared React cost stays in
   every build; also report the inline control, not a selectively subtracted size.
+  Fixture bundles include the benchmark controller and browser hydration probe;
+  absolute sizes are not comparable across baseline changes in that probe code.
 - Fresh-process Vite startup to entry-response readiness, production build time,
   and an SVG edit followed by transformed-module readiness. Do not label that
   last metric browser HMR or include an unrequested page reload in it.
@@ -148,9 +152,10 @@ in `coldRuns`, separately from the warm distributions in `runs`. Configure this 
 `svgCollection.run({ coldRepetitions: 15, repetitions: 15, warmups: 3 })`. Each cold
 run reloads the module graph and React root; HTTP, browser-process and OS caches
 remain warm. These are document-cold measurements, not network-cold measurements.
-Raw samples retain document time origins so isolation can be checked. The existing
-report consumes `runs`; inspect `coldRuns` directly until cold reporting is added.
-Do not attribute differences between profiles to individual pipeline stages.
+Raw samples retain document time origins so isolation can be checked. The report
+summarizes `coldRuns` separately from warm distributions, and the raw samples
+remain available for inspection. Do not attribute differences between profiles
+to individual pipeline stages.
 
 ## Isolated Node stages
 
@@ -164,12 +169,13 @@ They are separate operations, not timings subtracted from unrelated profiles.
 These Vite-loaded source measurements include development transforms and are not
 production bundle or browser measurements, even with NODE_ENV=production.
 
-The browser matrix now records hydration commits and recoverable errors separately.
+The browser matrix records hydration commits and recoverable errors separately.
 It generates the initial HTML with browser-side `renderToString`, so this probes
 React hydration mechanics with available browser modules, not actual Node SSR
 eligibility. Use the Node SSR results to determine whether a profile can provide
 that HTML from a server. Server rendering and assigning initial HTML are outside
-the hydration timer. Paint remains a separate opportunity measurement.
+the hydration timer. Paint remains a separate opportunity measurement. The
+report includes hydration columns for warm and document-cold runs.
 
 `rotate-stages.mjs` runs four fresh-process pairs, alternating original/candidate
 order. It temporarily creates an original ID module from a4c3fb4 next to the

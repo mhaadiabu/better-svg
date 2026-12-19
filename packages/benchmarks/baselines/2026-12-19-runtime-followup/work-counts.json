@@ -1,0 +1,22 @@
+{
+  "instances": 24,
+  "pathsPerInstance": 1000,
+  "counts": {
+    "previous": {
+      "stableWrites": 1001,
+      "transientWrites": 72,
+      "stringBytesWritten": 626804
+    },
+    "candidate": {
+      "stableWrites": 2,
+      "transientWrites": 0,
+      "stringBytesWritten": 24914
+    }
+  },
+  "presentationAllocations": {
+    "previous": 1000,
+    "candidate": 0
+  },
+  "scopedFixtureEquivalence": 116,
+  "sharedHtmlSvgContext": true
+}

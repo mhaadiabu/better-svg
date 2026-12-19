@@ -1,5 +1,7 @@
 # Runtime optimisation follow-up
 
+These measurements describe PR #94 at `5a945cf`. The [later paired follow-up](../2026-12-19-runtime-followup/README.md) updates the implementation, restores the exact release heading and adds stronger variance, allocation and memory evidence. Raw measurements below are unchanged.
+
 The strongest result is sparse-ID serialization. The first recursive cache also made dense serialization slower. The final implementation keeps the existing 16-ID sparse-reference threshold and bypasses cache dispatch for uncached rendering.
 
 This branch starts at `3ce299c`, the benchmark PR #93 head. `packages/svg` has no source differences between that commit and `05aa4d3`. The original browser builds therefore measure unmodified `05aa4d3`. npm controls use 0.5.1. The PR targets `release/svg-0.6.0` directly. Its delta beyond #93 is the runtime changes, comparison scripts, this archive, the unreleased changelog entry and a note explaining the website's historical snapshot. Nothing was merged, tagged or published.

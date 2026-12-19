@@ -9,7 +9,10 @@ const original = fileURLToPath(
 );
 const output = fileURLToPath(new URL(".cache/rotated-stages/", import.meta.url));
 await mkdir(output, { recursive: true });
-const { stdout } = await execute("git", ["show", "a4c3fb4:packages/svg/src/core/ids.ts"]);
+const { stdout } = await execute("git", [
+  "show",
+  `${process.env.SVG_STAGE_REFERENCE ?? "a4c3fb4"}:packages/svg/src/core/ids.ts`,
+]);
 await writeFile(original, stdout, { flag: "wx" });
 try {
   const runs = Number(process.env.SVG_STAGE_RUNS ?? 4);

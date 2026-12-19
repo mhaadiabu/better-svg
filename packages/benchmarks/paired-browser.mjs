@@ -84,11 +84,15 @@ for (let round = 0; round < Number(process.env.ROUNDS || 5); round++)
           await call("Profiler.enable");
           await call("Profiler.start");
         }
+        const expression = process.env.CONTRACTS
+          ? "window.svgBenchmark.contracts()"
+          : `window.svgBenchmark.runSuite(${JSON.stringify({ scenario, repetitions: Number(process.env.REPETITIONS ?? 1), warmups: Number(process.env.WARMUPS ?? 1) })})`;
         const data = await evaluate(
-          process.env.CONTRACTS
-            ? "window.svgBenchmark.contracts()"
-            : `window.svgBenchmark.runSuite(${JSON.stringify({ scenario, repetitions: Number(process.env.REPETITIONS ?? 1), warmups: Number(process.env.WARMUPS ?? 1) })})`,
+          process.env.COUNT_PROMISES
+            ? `(async () => { let calls = 0; const original = Promise.prototype.then; Promise.prototype.then = function (...args) { calls++; return original.apply(this, args); }; try { const data = await ${expression}; return { ...data, promiseThenCalls: calls }; } finally { Promise.prototype.then = original; } })()`
+            : expression,
         );
+
         if (trace) {
           const { profile: cpu } = await call("Profiler.stop");
           await writeFile(

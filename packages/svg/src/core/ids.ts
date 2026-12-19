@@ -249,20 +249,22 @@ export const scopeParsedSvgIds = (content: ParsedInlineSvg, prefix: string): Par
     warm && names.length <= 16
       ? rewritePlannedNodeIds(content.node, ids)
       : rewriteNodeIds(content.node, ids);
-  const parsed = inlineSvgFromNode(node, () =>
-    node.children
-      .map((child, index) => {
-        if (names.length <= 16) return renderSparseNode(child);
-        if (child !== content.node.children[index]) return renderNode(child);
-        let markup = renderedChildren.get(child);
-        if (markup === undefined) {
-          markup = renderNode(child);
-          renderedChildren.set(child, markup);
-        }
-        return markup;
-      })
-      .join(""),
-  );
+  const parsed =
+    names.length <= 16
+      ? inlineSvgFromNode(node, () => node.children.map(renderSparseNode).join(""))
+      : inlineSvgFromNode(node, () =>
+          node.children
+            .map((child, index) => {
+              if (child !== content.node.children[index]) return renderNode(child);
+              let markup = renderedChildren.get(child);
+              if (markup === undefined) {
+                markup = renderNode(child);
+                renderedChildren.set(child, markup);
+              }
+              return markup;
+            })
+            .join(""),
+        );
   parsed.ids = ids;
   return parsed;
 };

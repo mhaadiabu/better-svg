@@ -1,0 +1,105 @@
+{
+  "runtimeSources": {
+    "original": "05aa4d3, identical packages/svg source at 3ce299c",
+    "previous": "5a945cf",
+    "candidate": "2ced9e6",
+    "eager": "2ced9e6 with build-only rollback of the three presentation allocation expressions"
+  },
+  "harnessRevision": "582673e9d236c69f9f80e127b44f6d0d37b2c8b1",
+  "entries": {
+    "original": {
+      "better-precompiled": {
+        "entry": "assets/index-KQoH3A9t.js",
+        "bytes": 1290978,
+        "sha256": "b5b62813116c00d221bf25988d272639ca60f4a377fd3d5dff5e98a6ca7ae9f7"
+      },
+      "better-raw": {
+        "entry": "assets/index-B2-bDuNG.js",
+        "bytes": 707773,
+        "sha256": "8c278ede81927f685331d885d2d2e974aade6a89c50ca5db5925208660a50c9b"
+      },
+      "better-static": {
+        "entry": "assets/index-fYnXH_VG.js",
+        "bytes": 741756,
+        "sha256": "2fc2dc128cf0167ae01afbf3c4e7666be032e44c2e7319a785d07cd9e49f9494"
+      },
+      "better-static-content": {
+        "entry": "assets/index-BlKYU8f_.js",
+        "bytes": 806487,
+        "sha256": "9115ba3de3fcc7a775aba13bfe58c66adc68ff3cb65d17c4a619b315c4b5da3c"
+      },
+      "better-url": {
+        "entry": "assets/index-DZvVJXoq.js",
+        "bytes": 467617,
+        "sha256": "1253ee3cd39fcc51e9d74673035708db7f3a12d51d4ad423f72b621a54897a68"
+      }
+    },
+    "previous": {
+      "better-precompiled": {
+        "entry": "assets/index-CNAdLtOI.js",
+        "bytes": 1291638,
+        "sha256": "c016793d000790b6b92c634f2b06319a9544d0da1e027539666149b549bcea07"
+      },
+      "better-raw": {
+        "entry": "assets/index-CsFAtgi-.js",
+        "bytes": 708433,
+        "sha256": "cf078c14e9477490458bed418bda1f004a5c805ae71ec77b9a6018e8c9055d48"
+      },
+      "better-static": {
+        "entry": "assets/index-DP6bigBw.js",
+        "bytes": 742330,
+        "sha256": "6240a29d8fea372e808086230c4ad3a47fce0b86092688bbc5133ef39ea6f236"
+      },
+      "better-static-content": {
+        "entry": "assets/index-CsrmMpZI.js",
+        "bytes": 807061,
+        "sha256": "52e876b6b97ab4dde600aea45deab0207423eec742c51122e3bb901c0fb06cee"
+      },
+      "better-url": {
+        "entry": "assets/index-sJ3YsnCQ.js",
+        "bytes": 468275,
+        "sha256": "7b1f0be6a26758d231fd6758b51f61bbe00c6a72f6ff6f3385abbc6ee5ac408d"
+      }
+    },
+    "candidate": {
+      "better-precompiled": {
+        "entry": "assets/index-CU8Fjht-.js",
+        "bytes": 1291485,
+        "sha256": "3cc8babe5f3e3f873cf8af0c8ab091ea1c9a2266a9a40012d60358ba48f0ba53"
+      },
+      "better-raw": {
+        "entry": "assets/index-BNvt0maE.js",
+        "bytes": 708280,
+        "sha256": "780492ac7000d07f0f9abcf84aa68e7aa81b433be52c4b765b1657a107152f2a"
+      },
+      "better-static": {
+        "entry": "assets/index-DyDvV6Jk.js",
+        "bytes": 742199,
+        "sha256": "f63c5d6ff92dc92ca5240e43ff092524828b5909464847eb174ad8c152659a24"
+      },
+      "better-static-content": {
+        "entry": "assets/index-DZ9g_0Pn.js",
+        "bytes": 806930,
+        "sha256": "bb184de31079422d5ed7f9265ebf6a4af18939c7e5eda51138d5fcde2b578c4f"
+      },
+      "better-url": {
+        "entry": "assets/index-B962a6Gq.js",
+        "bytes": 468121,
+        "sha256": "c6b61b4da5053ece98c3fd81d2ada22ae21980179f3c67d61a124ea9e8bca24d"
+      }
+    },
+    "eager": {
+      "better-precompiled": {
+        "entry": "assets/index-Dh3ruqYW.js",
+        "bytes": 1291480,
+        "sha256": "99e8dcb8ffa95602932e728b672a86758a54e8b297fd1511b442b537e6dcd955"
+      },
+      "better-raw": {
+        "entry": "assets/index-B4FPnzgr.js",
+        "bytes": 708275,
+        "sha256": "367fe41ce80344a9a205cb8d0468234853020f613c3dea39ce39b47583ed86e3"
+      }
+    }
+  },
+  "chromium": "Chromium 159.0.8154.58 Arch Linux"
+}

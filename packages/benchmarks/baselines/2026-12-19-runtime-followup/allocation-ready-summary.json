@@ -1,0 +1,642 @@
+{
+  "candidateVariant": "eager",
+  "metric": "readyMs",
+  "documents": 192,
+  "distinctTimeOrigins": 192,
+  "retainedSamples": 384,
+  "invalidSamples": [],
+  "comparisons": [
+    {
+      "profile": "better-precompiled",
+      "scenario": "unique-100",
+      "reference": "candidate",
+      "before": {
+        "count": 12,
+        "median": 30.850000005215406,
+        "q1": 29.174999998882413,
+        "q3": 32.625,
+        "min": 25.899999998509884,
+        "max": 41.600000001490116,
+        "sampleSd": 4.602790655625797
+      },
+      "after": {
+        "count": 12,
+        "median": 28.449999999254942,
+        "q1": 27.275000002235174,
+        "q3": 29.824999999254942,
+        "min": 24.19999999552965,
+        "max": 38.79999999701977,
+        "sampleSd": 3.85211472847625
+      },
+      "deltaMs": {
+        "count": 12,
+        "median": -2.4000000059604645,
+        "q1": -6.025000004097819,
+        "q3": 2.400000000372529,
+        "min": -13.300000004470348,
+        "max": 7.999999992549419,
+        "sampleSd": 6.619181263719239
+      },
+      "deltaPercent": {
+        "count": 12,
+        "median": -7.475436618849008,
+        "q1": -19.35994739265628,
+        "q3": 9.2441342457725,
+        "min": -31.971153855754665,
+        "max": 25.974025946065883,
+        "sampleSd": 19.507371672526734
+      },
+      "fasterPairs": 8,
+      "candidateFirst": {
+        "count": 6,
+        "median": -5.25000000372529,
+        "q1": -10.824999997392297,
+        "q3": 2.125,
+        "min": -13.300000004470348,
+        "max": 5.600000001490116,
+        "sampleSd": 7.941641309015485
+      },
+      "candidateSecond": {
+        "count": 6,
+        "median": -1.8500000014901161,
+        "q1": -4.224999999627471,
+        "q3": 1.200000001117587,
+        "min": -5.300000004470348,
+        "max": 7.999999992549419,
+        "sampleSd": 4.9882528653692715
+      },
+      "pairs": [
+        {
+          "round": 0,
+          "before": 32.399999998509884,
+          "after": 24.19999999552965,
+          "deltaMs": -8.200000002980232,
+          "deltaPercent": -25.308641985670867,
+          "candidateFirst": true
+        },
+        {
+          "round": 1,
+          "before": 26,
+          "after": 28,
+          "deltaMs": 2,
+          "deltaPercent": 7.692307692307687,
+          "candidateFirst": false
+        },
+        {
+          "round": 2,
+          "before": 29.799999997019768,
+          "after": 28.600000001490116,
+          "deltaMs": -1.1999999955296516,
+          "deltaPercent": -4.026845622985443,
+          "candidateFirst": false
+        },
+        {
+          "round": 3,
+          "before": 27.30000000447035,
+          "after": 32.900000005960464,
+          "deltaMs": 5.600000001490116,
+          "deltaPercent": 20.51282051491985,
+          "candidateFirst": true
+        },
+        {
+          "round": 4,
+          "before": 25.899999998509884,
+          "after": 29.5,
+          "deltaMs": 3.600000001490116,
+          "deltaPercent": 13.899613906166941,
+          "candidateFirst": true
+        },
+        {
+          "round": 5,
+          "before": 32.399999998509884,
+          "after": 27.600000001490116,
+          "deltaMs": -4.799999997019768,
+          "deltaPercent": -14.814814806297916,
+          "candidateFirst": false
+        },
+        {
+          "round": 6,
+          "before": 30.80000000447035,
+          "after": 38.79999999701977,
+          "deltaMs": 7.999999992549419,
+          "deltaPercent": 25.974025946065883,
+          "candidateFirst": false
+        },
+        {
+          "round": 7,
+          "before": 41.600000001490116,
+          "after": 28.299999997019768,
+          "deltaMs": -13.300000004470348,
+          "deltaPercent": -31.971153855754665,
+          "candidateFirst": true
+        },
+        {
+          "round": 8,
+          "before": 30.900000005960464,
+          "after": 28.600000001490116,
+          "deltaMs": -2.3000000044703484,
+          "deltaPercent": -7.443365708824235,
+          "candidateFirst": true
+        },
+        {
+          "round": 9,
+          "before": 30.5,
+          "after": 25.19999999552965,
+          "deltaMs": -5.300000004470348,
+          "deltaPercent": -17.37704919498475,
+          "candidateFirst": false
+        },
+        {
+          "round": 10,
+          "before": 33.30000000447035,
+          "after": 30.799999997019768,
+          "deltaMs": -2.5000000074505806,
+          "deltaPercent": -7.507507528873781,
+          "candidateFirst": false
+        },
+        {
+          "round": 11,
+          "before": 38,
+          "after": 26.30000000447035,
+          "deltaMs": -11.699999995529652,
+          "deltaPercent": -30.789473672446455,
+          "candidateFirst": true
+        }
+      ]
+    },
+    {
+      "profile": "better-precompiled",
+      "scenario": "repeated-1000",
+      "reference": "candidate",
+      "before": {
+        "count": 12,
+        "median": 47.30000000074506,
+        "q1": 46.14999999664724,
+        "q3": 50.29999999515712,
+        "min": 41.5,
+        "max": 90.60000000149012,
+        "sampleSd": 12.883840007756303
+      },
+      "after": {
+        "count": 12,
+        "median": 52.24999999627471,
+        "q1": 49.1750000026077,
+        "q3": 60.74999999627471,
+        "min": 44.599999994039536,
+        "max": 76.79999999701977,
+        "sampleSd": 10.977784039551802
+      },
+      "deltaMs": {
+        "count": 12,
+        "median": 4.050000000745058,
+        "q1": -2.400000000372529,
+        "q3": 7.449999997392297,
+        "min": -14.800000004470348,
+        "max": 35.29999999701977,
+        "sampleSd": 12.665926015536227
+      },
+      "deltaPercent": {
+        "count": 12,
+        "median": 8.010027948166588,
+        "q1": -5.073995772552687,
+        "q3": 16.55664142724872,
+        "min": -16.33554084351758,
+        "max": 85.06024095667415,
+        "sampleSd": 27.38771364617593
+      },
+      "fasterPairs": 4,
+      "candidateFirst": {
+        "count": 6,
+        "median": 3.75,
+        "q1": -1.1250000074505806,
+        "q3": 4.949999997392297,
+        "min": -4.799999997019768,
+        "max": 17.80000000447035,
+        "sampleSd": 7.930888981700243
+      },
+      "candidateSecond": {
+        "count": 6,
+        "median": 4.350000001490116,
+        "q1": -0.6749999970197678,
+        "q3": 11.549999998882413,
+        "min": -14.800000004470348,
+        "max": 35.29999999701977,
+        "sampleSd": 16.876492526187715
+      },
+      "pairs": [
+        {
+          "round": 0,
+          "before": 47.30000000447035,
+          "after": 44.599999994039536,
+          "deltaMs": -2.700000010430813,
+          "deltaPercent": -5.708245264641931,
+          "candidateFirst": true
+        },
+        {
+          "round": 1,
+          "before": 41.5,
+          "after": 76.79999999701977,
+          "deltaMs": 35.29999999701977,
+          "deltaPercent": 85.06024095667415,
+          "candidateFirst": false
+        },
+        {
+          "round": 2,
+          "before": 45.69999999552965,
+          "after": 59.599999994039536,
+          "deltaMs": 13.899999998509884,
+          "deltaPercent": 30.41575492312818,
+          "candidateFirst": false
+        },
+        {
+          "round": 3,
+          "before": 44.400000005960464,
+          "after": 49.70000000298023,
+          "deltaMs": 5.299999997019768,
+          "deltaPercent": 11.936936928622233,
+          "candidateFirst": true
+        },
+        {
+          "round": 4,
+          "before": 49.599999994039536,
+          "after": 53.19999999552965,
+          "deltaMs": 3.600000001490116,
+          "deltaPercent": 7.258064520005503,
+          "candidateFirst": true
+        },
+        {
+          "round": 5,
+          "before": 53.899999998509884,
+          "after": 58.100000001490116,
+          "deltaMs": 4.200000002980232,
+          "deltaPercent": 7.7922077979524,
+          "candidateFirst": false
+        },
+        {
+          "round": 6,
+          "before": 90.60000000149012,
+          "after": 75.79999999701977,
+          "deltaMs": -14.800000004470348,
+          "deltaPercent": -16.33554084351758,
+          "candidateFirst": false
+        },
+        {
+          "round": 7,
+          "before": 52.399999998509884,
+          "after": 47.600000001490116,
+          "deltaMs": -4.799999997019768,
+          "deltaPercent": -9.160305338084473,
+          "candidateFirst": true
+        },
+        {
+          "round": 8,
+          "before": 46.399999998509884,
+          "after": 64.20000000298023,
+          "deltaMs": 17.80000000447035,
+          "deltaPercent": 38.36206897638359,
+          "candidateFirst": true
+        },
+        {
+          "round": 9,
+          "before": 47.29999999701977,
+          "after": 45,
+          "deltaMs": -2.2999999970197678,
+          "deltaPercent": -4.862579275189605,
+          "candidateFirst": false
+        },
+        {
+          "round": 10,
+          "before": 46.29999999701977,
+          "after": 50.79999999701977,
+          "deltaMs": 4.5,
+          "deltaPercent": 9.719222462828636,
+          "candidateFirst": false
+        },
+        {
+          "round": 11,
+          "before": 47.399999998509884,
+          "after": 51.29999999701977,
+          "deltaMs": 3.899999998509884,
+          "deltaPercent": 8.227848098380775,
+          "candidateFirst": true
+        }
+      ]
+    },
+    {
+      "profile": "better-raw",
+      "scenario": "unique-100",
+      "reference": "candidate",
+      "before": {
+        "count": 12,
+        "median": 29.649999998509884,
+        "q1": 29.299999998882413,
+        "q3": 30.82499999552965,
+        "min": 26.799999997019768,
+        "max": 41.100000001490116,
+        "sampleSd": 3.596073195978191
+      },
+      "after": {
+        "count": 12,
+        "median": 31.799999997019768,
+        "q1": 29.5,
+        "q3": 32.6999999973923,
+        "min": 28.30000000447035,
+        "max": 40.399999998509884,
+        "sampleSd": 3.335983794052673
+      },
+      "deltaMs": {
+        "count": 12,
+        "median": 2.100000001490116,
+        "q1": -0.8999999966472387,
+        "q3": 3.475000001490116,
+        "min": -6.899999998509884,
+        "max": 8.600000001490116,
+        "sampleSd": 3.961203902221315
+      },
+      "deltaPercent": {
+        "count": 12,
+        "median": 7.3307301322516505,
+        "q1": -3.0371511617341973,
+        "q3": 12.3082861611507,
+        "min": -16.788321163648945,
+        "max": 27.044025164453124,
+        "sampleSd": 11.951676030746164
+      },
+      "fasterPairs": 4,
+      "candidateFirst": {
+        "count": 6,
+        "median": 1.75,
+        "q1": -0.6249999962747097,
+        "q3": 2.5499999951571226,
+        "min": -6.899999998509884,
+        "max": 3.100000001490116,
+        "sampleSd": 3.7996929685400773
+      },
+      "candidateSecond": {
+        "count": 6,
+        "median": 3.2000000029802322,
+        "q1": -0.14999999664723873,
+        "q3": 5.124999998137355,
+        "min": -1.6999999955296516,
+        "max": 8.600000001490116,
+        "sampleSd": 3.9286978317624985
+      },
+      "pairs": [
+        {
+          "round": 0,
+          "before": 29,
+          "after": 32.100000001490116,
+          "deltaMs": 3.100000001490116,
+          "deltaPercent": 10.689655177552115,
+          "candidateFirst": true
+        },
+        {
+          "round": 1,
+          "before": 31.799999997019768,
+          "after": 40.399999998509884,
+          "deltaMs": 8.600000001490116,
+          "deltaPercent": 27.044025164453124,
+          "candidateFirst": false
+        },
+        {
+          "round": 2,
+          "before": 27.69999999552965,
+          "after": 29.5,
+          "deltaMs": 1.8000000044703484,
+          "deltaPercent": 6.49819496303552,
+          "candidateFirst": false
+        },
+        {
+          "round": 3,
+          "before": 29.600000001490116,
+          "after": 32.19999999552965,
+          "deltaMs": 2.5999999940395355,
+          "deltaPercent": 8.783783763204877,
+          "candidateFirst": true
+        },
+        {
+          "round": 4,
+          "before": 29.5,
+          "after": 28.30000000447035,
+          "deltaMs": -1.1999999955296516,
+          "deltaPercent": -4.067796595015771,
+          "candidateFirst": true
+        },
+        {
+          "round": 5,
+          "before": 31.19999999552965,
+          "after": 29.5,
+          "deltaMs": -1.6999999955296516,
+          "deltaPercent": -5.448717935170599,
+          "candidateFirst": false
+        },
+        {
+          "round": 6,
+          "before": 30,
+          "after": 35.29999999701977,
+          "deltaMs": 5.299999997019768,
+          "deltaPercent": 17.666666656732556,
+          "candidateFirst": false
+        },
+        {
+          "round": 7,
+          "before": 41.100000001490116,
+          "after": 34.20000000298023,
+          "deltaMs": -6.899999998509884,
+          "deltaPercent": -16.788321163648945,
+          "candidateFirst": true
+        },
+        {
+          "round": 8,
+          "before": 30.69999999552965,
+          "after": 31.799999997019768,
+          "deltaMs": 1.1000000014901161,
+          "deltaPercent": 3.5830618946263604,
+          "candidateFirst": true
+        },
+        {
+          "round": 9,
+          "before": 26.799999997019768,
+          "after": 31.399999998509884,
+          "deltaMs": 4.600000001490116,
+          "deltaPercent": 17.164179111946453,
+          "candidateFirst": false
+        },
+        {
+          "round": 10,
+          "before": 29.69999999552965,
+          "after": 28.899999998509884,
+          "deltaMs": -0.7999999970197678,
+          "deltaPercent": -2.6936026839736726,
+          "candidateFirst": false
+        },
+        {
+          "round": 11,
+          "before": 29.399999998509884,
+          "after": 31.799999997019768,
+          "deltaMs": 2.399999998509884,
+          "deltaPercent": 8.163265301467781,
+          "candidateFirst": true
+        }
+      ]
+    },
+    {
+      "profile": "better-raw",
+      "scenario": "repeated-1000",
+      "reference": "candidate",
+      "before": {
+        "count": 12,
+        "median": 49.099999997764826,
+        "q1": 46.875,
+        "q3": 51.25,
+        "min": 45.600000001490116,
+        "max": 119.19999999552965,
+        "sampleSd": 22.022158261928613
+      },
+      "after": {
+        "count": 12,
+        "median": 50.25,
+        "q1": 48.375,
+        "q3": 52.92500000074506,
+        "min": 43,
+        "max": 79.60000000149012,
+        "sampleSd": 9.666448534895682
+      },
+      "deltaMs": {
+        "count": 12,
+        "median": 0.30000000074505806,
+        "q1": -4.74999999627471,
+        "q3": 3.099999999627471,
+        "min": -67.09999999403954,
+        "max": 27.600000001490116,
+        "sampleSd": 22.82037068310955
+      },
+      "deltaPercent": {
+        "count": 12,
+        "median": 0.6014610139196019,
+        "q1": -9.415336977765982,
+        "q3": 6.656168345587682,
+        "min": -56.29194630583556,
+        "max": 53.076923079788685,
+        "sampleSd": 26.258106676952973
+      },
+      "fasterPairs": 5,
+      "candidateFirst": {
+        "count": 6,
+        "median": 1.5,
+        "q1": -1.7749999985098839,
+        "q3": 7.924999995157123,
+        "min": -23.399999998509884,
+        "max": 27.600000001490116,
+        "sampleSd": 16.619867628171598
+      },
+      "candidateSecond": {
+        "count": 6,
+        "median": -1.8499999977648258,
+        "q1": -5.849999997764826,
+        "q3": 1.9250000044703484,
+        "min": -67.09999999403954,
+        "max": 3.7000000029802322,
+        "sampleSd": 27.34291498611136
+      },
+      "pairs": [
+        {
+          "round": 0,
+          "before": 46.5,
+          "after": 44.100000001490116,
+          "deltaMs": -2.399999998509884,
+          "deltaPercent": -5.1612903193761,
+          "candidateFirst": true
+        },
+        {
+          "round": 1,
+          "before": 45.600000001490116,
+          "after": 49.30000000447035,
+          "deltaMs": 3.7000000029802322,
+          "deltaPercent": 8.114035093989735,
+          "candidateFirst": false
+        },
+        {
+          "round": 2,
+          "before": 49.399999998509884,
+          "after": 43,
+          "deltaMs": -6.399999998509884,
+          "deltaPercent": -12.955465584418901,
+          "candidateFirst": false
+        },
+        {
+          "round": 3,
+          "before": 83.30000000447035,
+          "after": 59.900000005960464,
+          "deltaMs": -23.399999998509884,
+          "deltaPercent": -28.09123649130145,
+          "candidateFirst": true
+        },
+        {
+          "round": 4,
+          "before": 45.80000000447035,
+          "after": 55.399999998509884,
+          "deltaMs": 9.599999994039536,
+          "deltaPercent": 20.96069867489634,
+          "candidateFirst": true
+        },
+        {
+          "round": 5,
+          "before": 119.19999999552965,
+          "after": 52.100000001490116,
+          "deltaMs": -67.09999999403954,
+          "deltaPercent": -56.29194630583556,
+          "candidateFirst": false
+        },
+        {
+          "round": 6,
+          "before": 51,
+          "after": 46.80000000447035,
+          "deltaMs": -4.199999995529652,
+          "deltaPercent": -8.235294108881675,
+          "candidateFirst": false
+        },
+        {
+          "round": 7,
+          "before": 52,
+          "after": 79.60000000149012,
+          "deltaMs": 27.600000001490116,
+          "deltaPercent": 53.076923079788685,
+          "candidateFirst": true
+        },
+        {
+          "round": 8,
+          "before": 47,
+          "after": 49.899999998509884,
+          "deltaMs": 2.899999998509884,
+          "deltaPercent": 6.170212762786997,
+          "candidateFirst": true
+        },
+        {
+          "round": 9,
+          "before": 50.100000001490116,
+          "after": 50.600000001490116,
+          "deltaMs": 0.5,
+          "deltaPercent": 0.9980039919862849,
+          "candidateFirst": false
+        },
+        {
+          "round": 10,
+          "before": 48.29999999701977,
+          "after": 50.70000000298023,
+          "deltaMs": 2.4000000059604645,
+          "deltaPercent": 4.968944112025975,
+          "candidateFirst": false
+        },
+        {
+          "round": 11,
+          "before": 48.79999999701977,
+          "after": 48.899999998509884,
+          "deltaMs": 0.10000000149011612,
+          "deltaPercent": 0.204918035852919,
+          "candidateFirst": true
+        }
+      ]
+    }
+  ]
+}

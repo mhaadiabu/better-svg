@@ -1,0 +1,154 @@
+[
+  {
+    "run": 0,
+    "results": [
+      {
+        "frameAvailable": true,
+        "frameWaitMs": 4.5,
+        "geometryReadyMs": 0.5,
+        "height": 10,
+        "key": "warm",
+        "mode": "inline",
+        "temperature": "inline",
+        "visibility": "visible",
+        "width": 100
+      },
+      {
+        "frameAvailable": true,
+        "frameWaitMs": 4.199999999254942,
+        "geometryReadyMs": 12.300000000745058,
+        "height": 10,
+        "key": "cold-04937890-a827-4d4c-9dc2-1d3f1e6df799",
+        "mode": "sprite",
+        "temperature": "cold",
+        "visibility": "visible",
+        "width": 100
+      },
+      {
+        "frameAvailable": true,
+        "frameWaitMs": 15.399999998509884,
+        "geometryReadyMs": 1.3999999985098839,
+        "height": 10,
+        "key": "warm",
+        "mode": "sprite",
+        "temperature": "warm",
+        "visibility": "visible",
+        "width": 100
+      }
+    ]
+  },
+  {
+    "run": 1,
+    "results": [
+      {
+        "frameAvailable": false,
+        "frameWaitMs": 250.40000000223517,
+        "geometryReadyMs": 8.099999997764826,
+        "height": 10,
+        "key": "cold-6fa10161-bb94-42fa-8a50-d93396fc7049",
+        "mode": "sprite",
+        "temperature": "cold",
+        "visibility": "visible",
+        "width": 100
+      },
+      {
+        "frameAvailable": true,
+        "frameWaitMs": 4.800000000745058,
+        "geometryReadyMs": 3.199999999254942,
+        "height": 10,
+        "key": "warm",
+        "mode": "sprite",
+        "temperature": "warm",
+        "visibility": "visible",
+        "width": 100
+      },
+      {
+        "frameAvailable": true,
+        "frameWaitMs": 3,
+        "geometryReadyMs": 7.399999998509884,
+        "height": 10,
+        "key": "warm",
+        "mode": "inline",
+        "temperature": "inline",
+        "visibility": "visible",
+        "width": 100
+      }
+    ]
+  },
+  {
+    "run": 2,
+    "results": [
+      {
+        "frameAvailable": true,
+        "frameWaitMs": 14.300000000745058,
+        "geometryReadyMs": 1.1000000014901161,
+        "height": 10,
+        "key": "warm",
+        "mode": "sprite",
+        "temperature": "warm",
+        "visibility": "visible",
+        "width": 100
+      },
+      {
+        "frameAvailable": true,
+        "frameWaitMs": 15.600000001490116,
+        "geometryReadyMs": 0.8000000007450581,
+        "height": 10,
+        "key": "warm",
+        "mode": "inline",
+        "temperature": "inline",
+        "visibility": "visible",
+        "width": 100
+      },
+      {
+        "frameAvailable": true,
+        "frameWaitMs": 10.099999997764826,
+        "geometryReadyMs": 7.400000002235174,
+        "height": 10,
+        "key": "cold-cf75ecfb-f220-4929-9449-0dd4dd278651",
+        "mode": "sprite",
+        "temperature": "cold",
+        "visibility": "visible",
+        "width": 100
+      }
+    ]
+  },
+  {
+    "run": 3,
+    "results": [
+      {
+        "frameAvailable": true,
+        "frameWaitMs": 1.199999999254942,
+        "geometryReadyMs": 0.8000000007450581,
+        "height": 10,
+        "key": "warm",
+        "mode": "inline",
+        "temperature": "inline",
+        "visibility": "visible",
+        "width": 100
+      },
+      {
+        "frameAvailable": true,
+        "frameWaitMs": 4,
+        "geometryReadyMs": 12.5,
+        "height": 10,
+        "key": "cold-2e1137bc-e1c4-4b32-8081-ee03fc910027",
+        "mode": "sprite",
+        "temperature": "cold",
+        "visibility": "visible",
+        "width": 100
+      },
+      {
+        "frameAvailable": true,
+        "frameWaitMs": 15.299999997019768,
+        "geometryReadyMs": 1.300000000745058,
+        "height": 10,
+        "key": "warm",
+        "mode": "sprite",
+        "temperature": "warm",
+        "visibility": "visible",
+        "width": 100
+      }
+    ]
+  }
+]

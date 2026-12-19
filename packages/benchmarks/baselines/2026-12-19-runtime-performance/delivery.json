@@ -1,0 +1,75 @@
+{
+  "brotliQuality": 6,
+  "profiles": {
+    "better-raw": {
+      "original": {
+        "entry": "assets/index-B2-bDuNG.js",
+        "raw": 707773,
+        "gzip": 171131,
+        "brotli": 127422
+      },
+      "candidate": {
+        "entry": "assets/index-CsFAtgi-.js",
+        "raw": 708433,
+        "gzip": 171286,
+        "brotli": 127575
+      }
+    },
+    "better-precompiled": {
+      "original": {
+        "entry": "assets/index-KQoH3A9t.js",
+        "raw": 1290978,
+        "gzip": 202061,
+        "brotli": 138527
+      },
+      "candidate": {
+        "entry": "assets/index-CNAdLtOI.js",
+        "raw": 1291638,
+        "gzip": 202206,
+        "brotli": 138691
+      }
+    },
+    "better-static": {
+      "original": {
+        "entry": "assets/index-fYnXH_VG.js",
+        "raw": 741756,
+        "gzip": 167193,
+        "brotli": 120173
+      },
+      "candidate": {
+        "entry": "assets/index-DP6bigBw.js",
+        "raw": 742330,
+        "gzip": 167306,
+        "brotli": 120704
+      }
+    },
+    "better-static-content": {
+      "original": {
+        "entry": "assets/index-BlKYU8f_.js",
+        "raw": 806487,
+        "gzip": 170886,
+        "brotli": 123013
+      },
+      "candidate": {
+        "entry": "assets/index-CsrmMpZI.js",
+        "raw": 807061,
+        "gzip": 170949,
+        "brotli": 123655
+      }
+    },
+    "better-url": {
+      "original": {
+        "entry": "assets/index-DZvVJXoq.js",
+        "raw": 467617,
+        "gzip": 142987,
+        "brotli": 111965
+      },
+      "candidate": {
+        "entry": "assets/index-sJ3YsnCQ.js",
+        "raw": 468275,
+        "gzip": 143169,
+        "brotli": 112104
+      }
+    }
+  }
+}

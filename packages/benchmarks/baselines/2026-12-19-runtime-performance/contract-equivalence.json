@@ -1,0 +1,5 @@
+{
+  "cases": 40,
+  "failures": [],
+  "normalisation": "per-SVG IDs replaced by ordered tokens before comparing every observation"
+}

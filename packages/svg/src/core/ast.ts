@@ -181,7 +181,19 @@ export const sanitizeNode = (node: SvgNode): SvgNode | null => {
   };
 };
 
-const serializeNode = (node: SvgNode, html: boolean): string => {
+type ChildRenderer = (children: SvgNode[], html: boolean) => string;
+
+const serializeChildren: ChildRenderer = (children, html) => {
+  let markup = "";
+  for (const child of children) markup += serializeNode(child, html);
+  return markup;
+};
+
+const serializeNode = (
+  node: SvgNode,
+  html: boolean,
+  renderChildren: ChildRenderer = serializeChildren,
+): string => {
   if (node.tag === "#comment") return `<!--${node.text ?? ""}-->`;
   if (node.tag === "#text") {
     return encodeText(node.text ?? "");
@@ -195,11 +207,38 @@ const serializeNode = (node: SvgNode, html: boolean): string => {
 
   const htmlChildren = tag === "foreignobject" || (html && tag !== "svg");
   markup += ">";
-  for (const child of node.children) markup += serializeNode(child, htmlChildren);
+  markup += renderChildren(node.children, htmlChildren);
   return `${markup}</${node.tag}>`;
 };
 
 export const renderNode = (node: SvgNode): string => serializeNode(node, false);
+
+export const createSvgRenderer = () => {
+  const svg = new WeakMap<SvgNode | SvgNode[], string>();
+  const html = new WeakMap<SvgNode | SvgNode[], string>();
+  const cached = (key: SvgNode | SvgNode[], htmlContext: boolean, render: () => string) => {
+    const entries = htmlContext ? html : svg;
+    let markup = entries.get(key);
+    if (markup === undefined) {
+      markup = render();
+      entries.set(key, markup);
+    }
+    return markup;
+  };
+  const render = (node: SvgNode, original: SvgNode, htmlContext: boolean): string => {
+    if (node === original)
+      return cached(original, htmlContext, () => serializeNode(original, htmlContext));
+    return serializeNode(node, htmlContext, (children, childContext) => {
+      if (children === original.children)
+        return cached(children, childContext, () => serializeChildren(children, childContext));
+      let markup = "";
+      for (let index = 0; index < children.length; index++)
+        markup += render(children[index]!, original.children[index]!, childContext);
+      return markup;
+    });
+  };
+  return (node: SvgNode, original = node): string => render(node, original, false);
+};
 
 export const toCamelCase = (value: string) =>
   value.replace(/^-/, "").replace(/-([a-z])/g, (_, char) => char.toUpperCase());

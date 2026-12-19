@@ -1,8 +1,8 @@
-import browser from "../../../../packages/benchmarks/baselines/2026-11-21-performance-stack/browser.json";
-import node from "../../../../packages/benchmarks/baselines/2026-11-21-performance-stack/node.json";
+import browser from "../../../../packages/benchmarks/baselines/2026-12-18-release-0.6.0/browser.json";
+import node from "../../../../packages/benchmarks/baselines/2026-12-18-release-0.6.0/node.json";
 
 const repository = "https://github.com/mhaadiabu/better-svg";
-export const archive = `${repository}/blob/cf0154c70e894cfbf756231c12c3bb4390a4c6d0/packages/benchmarks/baselines/2026-11-21-performance-stack`;
+export const archive = `${repository}/blob/8c10ad2b5c15e2dd783b5ce133cf294306399a2f/packages/benchmarks/baselines/2026-12-18-release-0.6.0`;
 export const benchmarkCommit = node.manifest.sourceCommit;
 export const benchmarkSource = `${repository}/tree/${benchmarkCommit}/packages/benchmarks`;
 export const published = node.manifest.betterSvg.published;
@@ -22,6 +22,7 @@ const labels = {
   "better-precompiled-narrow": [current, "Named · legacy precompiled + narrow SVGO"],
   "better-tree": [current, "Named · compact tree"],
   "better-static": [current, "Static import"],
+  "better-static-content": [current, "Static import · pre-rendered"],
   "svgr-raw": ["vite-plugin-svgr", "Static import · raw"],
   "svgr-optimized": ["vite-plugin-svgr", "Static import · SVGO"],
   "unplugin-icons": ["unplugin-icons", "Static import"],
@@ -39,6 +40,9 @@ export const workloads = [
   { id: "grid-24", title: "24 icons in a grid" },
   { id: "unique-100", title: "100 unique icons" },
   { id: "repeated-1000", title: "1,000 copies of one icon" },
+  { id: "zero-complex-24", title: "24 × 1,000 paths (no IDs)" },
+  { id: "sparse-complex-24", title: "24 × 1,000 paths (sparse IDs)" },
+  { id: "dense-complex-24", title: "24 × 1,000 paths (dense IDs)" },
 ] as const;
 
 type Sample = (typeof browser.runs)[number]["scenarios"][number]["samples"][number];
@@ -96,7 +100,7 @@ export const resultFor = (id: ProfileId, workload: WorkloadId) => {
   return result;
 };
 
-export const staticProfiles = ["better-static", "svgr-raw", "unplugin-icons"] as const;
+export const staticProfiles = ["better-static", "better-static-content", "svgr-raw", "unplugin-icons"] as const;
 export const urlProfiles = ["released-url", "better-url", "react-inlinesvg", "react-svg"] as const;
 
 export const rows = (["released-raw", "better-raw", ...staticProfiles, ...urlProfiles] as const).map((id) => {
@@ -120,6 +124,7 @@ export const runInfo = {
   warmups: browser.runs[0].warmups,
   repetitions: browser.runs[0].repetitions,
   browserDocuments: browser.runs.length,
+  coldDocuments: browser.coldRuns?.length ?? 0,
   browserViewport: browser.runs[0].environment.viewport,
   chromiumVersion: browser.runs[0].environment.userAgent.match(/Chrome\/([\d.]+)/)?.[1] ?? "unknown",
   warmSamples: browserResults.reduce((total, result) => total + result.warmCount, 0),

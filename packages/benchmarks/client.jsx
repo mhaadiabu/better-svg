@@ -1,5 +1,6 @@
 import * as React from "react";
-import { createRoot } from "react-dom/client";
+import { renderToString } from "react-dom/server";
+import { createRoot, hydrateRoot } from "react-dom/client";
 import { flushSync } from "react-dom";
 import { RenderIcon, names, profile, fixtureHash, experimentHash } from "./adapter.jsx";
 
@@ -72,15 +73,34 @@ const sample = async (indices, phase) => {
   const sizeMismatch = bounds.filter(
     (box) => Math.abs(box.width - 24) > 0.1 || Math.abs(box.height - 24) > 0.1,
   ).length;
+  const resources = performance
+    .getEntriesByType("resource")
+    .filter((entry) => new URL(entry.name).pathname.startsWith("/icons/"));
+  flushSync(() => activeRoot.unmount());
+  const hydrationNodes = renderIcons(indices, 0);
+  stage.innerHTML = renderToString(hydrationNodes);
+  const serverRendered = stage.querySelectorAll("svg").length;
+  const hydrationErrors = [];
+  let hydrationCommitMs = null;
+  if (serverRendered === indices.length) {
+    const hydrationStart = performance.now();
+    flushSync(() => {
+      activeRoot = hydrateRoot(stage, hydrationNodes, {
+        onRecoverableError: (error) => hydrationErrors.push(String(error)),
+      });
+    });
+    hydrationCommitMs = performance.now() - hydrationStart;
+    await settle();
+  } else {
+    activeRoot = createRoot(stage);
+    await ready(indices.length, () => flushSync(() => activeRoot.render(hydrationNodes)));
+  }
   const beforeUpdate = performance.now();
   flushSync(() => activeRoot.render(renderIcons(indices, 1)));
   const updateCommitMs = performance.now() - beforeUpdate;
   const updateFrames = await settle();
   const updatePaintOpportunityMs = performance.now() - beforeUpdate;
   const updates = stage.querySelectorAll('[data-bench-state="1"]').length;
-  const resources = performance
-    .getEntriesByType("resource")
-    .filter((entry) => new URL(entry.name).pathname.startsWith("/icons/"));
   return {
     phase,
     ...state,
@@ -93,6 +113,10 @@ const sample = async (indices, phase) => {
     mountCommitMs,
     readyMs,
     paintOpportunityMs,
+    hydrationSource: "browser-renderToString",
+    hydrationCommitMs,
+    hydrationErrors,
+    serverRendered,
     updateCommitMs,
     updatePaintOpportunityMs,
     requests: resources.length,
@@ -104,8 +128,8 @@ const sample = async (indices, phase) => {
 };
 
 const runSuite = async ({ repetitions = 15, warmups = 3, scenario: selectedScenario } = {}) => {
-  if (!Number.isInteger(repetitions) || repetitions < 1 || repetitions > 100)
-    throw new Error("repetitions must be an integer between 1 and 100");
+  if (!Number.isInteger(repetitions) || repetitions < 0 || repetitions > 100)
+    throw new Error("repetitions must be an integer between 0 and 100");
   if (!Number.isInteger(warmups) || warmups < 0 || warmups > 20)
     throw new Error("warmups must be between 0 and 20");
   const workloads = [
@@ -119,6 +143,10 @@ const runSuite = async ({ repetitions = 15, warmups = 3, scenario: selectedScena
       ),
     ],
   ];
+  for (const kind of ["zero", "sparse", "dense"]) {
+    const index = names.indexOf(`workload-${kind}-1000`);
+    if (index >= 0) workloads.push([`${kind}-complex-24`, Array(24).fill(index)]);
+  }
   if (selectedScenario && !workloads.some(([name]) => name === selectedScenario))
     throw new Error(`Unknown scenario: ${selectedScenario}`);
   if (document.visibilityState !== "visible") throw new Error("The benchmark page must be visible");

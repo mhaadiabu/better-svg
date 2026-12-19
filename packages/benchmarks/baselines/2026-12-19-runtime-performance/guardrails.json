@@ -1,0 +1,4273 @@
+{
+  "seed": 719,
+  "results": [
+    {
+      "round": 0,
+      "variant": "original",
+      "scenario": "dense-complex-24",
+      "profile": "better-url",
+      "data": {
+        "profile": "better-url",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "initialResources": [
+          {
+            "name": "/original/better-url/dist/assets/index-DZvVJXoq.js",
+            "transferBytes": 467917,
+            "encodedBodyBytes": 467617
+          }
+        ],
+        "environment": {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+          "viewport": {
+            "width": 1200,
+            "height": 720
+          },
+          "devicePixelRatio": 1,
+          "hardwareConcurrency": 4,
+          "visibility": "visible",
+          "timeOrigin": 1797670088036.6
+        },
+        "repetitions": 1,
+        "warmups": 1,
+        "scenarios": [
+          {
+            "scenario": "dense-complex-24",
+            "samples": [
+              {
+                "phase": "first-use",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 3.600000001490116,
+                "readyMs": 563.6000000014901,
+                "paintOpportunityMs": 1233.7000000029802,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 1.1000000014901161,
+                "updatePaintOpportunityMs": 744.8000000044703,
+                "requests": 1,
+                "transferredResources": 1,
+                "transferBytes": 144818,
+                "encodedBodyBytes": 144518,
+                "elements": 96024
+              },
+              {
+                "phase": "warm",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 602.7999999970198,
+                "readyMs": 607.5,
+                "paintOpportunityMs": 1300.6000000014901,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 1,
+                "updatePaintOpportunityMs": 1194.6999999955297,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 96024
+              }
+            ]
+          }
+        ],
+        "diagnostics": {
+          "heapBefore": 57116546,
+          "heapAfter": 75087593,
+          "longTasks": [
+            {
+              "startTime": 101.5,
+              "duration": 127
+            },
+            {
+              "startTime": 229.40000000596046,
+              "duration": 427
+            },
+            {
+              "startTime": 657.3000000044703,
+              "duration": 669
+            },
+            {
+              "startTime": 1327.1000000014901,
+              "duration": 1419
+            },
+            {
+              "startTime": 2762.8000000044703,
+              "duration": 1699
+            },
+            {
+              "startTime": 4462.4000000059605,
+              "duration": 56
+            },
+            {
+              "startTime": 4520.4000000059605,
+              "duration": 1536
+            },
+            {
+              "startTime": 6063.10000000149,
+              "duration": 1476
+            },
+            {
+              "startTime": 7550.80000000447,
+              "duration": 1929
+            },
+            {
+              "startTime": 9480.40000000596,
+              "duration": 70
+            }
+          ],
+          "moduleReadyMs": 66.40000000596046
+        }
+      }
+    },
+    {
+      "round": 0,
+      "variant": "candidate",
+      "scenario": "dense-complex-24",
+      "profile": "better-url",
+      "data": {
+        "profile": "better-url",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "initialResources": [
+          {
+            "name": "/candidate/better-url/dist/assets/index-sJ3YsnCQ.js",
+            "transferBytes": 468575,
+            "encodedBodyBytes": 468275
+          }
+        ],
+        "environment": {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+          "viewport": {
+            "width": 1200,
+            "height": 720
+          },
+          "devicePixelRatio": 1,
+          "hardwareConcurrency": 4,
+          "visibility": "visible",
+          "timeOrigin": 1797670097934.6
+        },
+        "repetitions": 1,
+        "warmups": 1,
+        "scenarios": [
+          {
+            "scenario": "dense-complex-24",
+            "samples": [
+              {
+                "phase": "first-use",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 5.100000001490116,
+                "readyMs": 759.2000000029802,
+                "paintOpportunityMs": 1410.8999999985099,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 1.8999999985098839,
+                "updatePaintOpportunityMs": 725.3999999985099,
+                "requests": 1,
+                "transferredResources": 1,
+                "transferBytes": 144818,
+                "encodedBodyBytes": 144518,
+                "elements": 96024
+              },
+              {
+                "phase": "warm",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 562.5,
+                "readyMs": 565.7000000029802,
+                "paintOpportunityMs": 1715,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 1.2000000029802322,
+                "updatePaintOpportunityMs": 669,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 96024
+              }
+            ]
+          }
+        ],
+        "diagnostics": {
+          "heapBefore": 75834660,
+          "heapAfter": 100130993,
+          "longTasks": [
+            {
+              "startTime": 153.19999999552965,
+              "duration": 233
+            },
+            {
+              "startTime": 387.79999999701977,
+              "duration": 500
+            },
+            {
+              "startTime": 888.0999999940395,
+              "duration": 650
+            },
+            {
+              "startTime": 1539.6999999955297,
+              "duration": 1483
+            },
+            {
+              "startTime": 3035.1999999955297,
+              "duration": 1498
+            },
+            {
+              "startTime": 4550.19999999553,
+              "duration": 1588
+            },
+            {
+              "startTime": 6149.5,
+              "duration": 1793
+            },
+            {
+              "startTime": 7943,
+              "duration": 84
+            },
+            {
+              "startTime": 8050.39999999851,
+              "duration": 1460
+            }
+          ],
+          "moduleReadyMs": 103
+        }
+      }
+    },
+    {
+      "round": 0,
+      "variant": "original",
+      "scenario": "dense-complex-24",
+      "profile": "better-static",
+      "data": {
+        "profile": "better-static",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "initialResources": [
+          {
+            "name": "/original/better-static/dist/assets/index-fYnXH_VG.js",
+            "transferBytes": 742056,
+            "encodedBodyBytes": 741756
+          }
+        ],
+        "environment": {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+          "viewport": {
+            "width": 1200,
+            "height": 720
+          },
+          "devicePixelRatio": 1,
+          "hardwareConcurrency": 4,
+          "visibility": "visible",
+          "timeOrigin": 1797670107619.4
+        },
+        "repetitions": 1,
+        "warmups": 1,
+        "scenarios": [
+          {
+            "scenario": "dense-complex-24",
+            "samples": [
+              {
+                "phase": "first-use",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 546.5999999940395,
+                "readyMs": 552,
+                "paintOpportunityMs": 1201.8999999985099,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": 198.5,
+                "hydrationErrors": [],
+                "serverRendered": 24,
+                "updateCommitMs": 2.1999999955296516,
+                "updatePaintOpportunityMs": 165.89999999850988,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 96024
+              },
+              {
+                "phase": "warm",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 883.6000000014901,
+                "readyMs": 888.1000000014901,
+                "paintOpportunityMs": 1577.6000000014901,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": 136.60000000149012,
+                "hydrationErrors": [],
+                "serverRendered": 24,
+                "updateCommitMs": 1.2999999970197678,
+                "updatePaintOpportunityMs": 183.89999999850988,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 96024
+              }
+            ]
+          }
+        ],
+        "diagnostics": {
+          "heapBefore": 102215200,
+          "heapAfter": 117049939,
+          "longTasks": [
+            {
+              "startTime": 123.69999999552965,
+              "duration": 553
+            },
+            {
+              "startTime": 677.1999999955297,
+              "duration": 648
+            },
+            {
+              "startTime": 1326.6999999955297,
+              "duration": 1639
+            },
+            {
+              "startTime": 2983.5,
+              "duration": 154
+            },
+            {
+              "startTime": 3149.39999999851,
+              "duration": 1392
+            },
+            {
+              "startTime": 4547.89999999851,
+              "duration": 1567
+            },
+            {
+              "startTime": 6131.29999999702,
+              "duration": 159
+            },
+            {
+              "startTime": 6297,
+              "duration": 1743
+            },
+            {
+              "startTime": 8046.79999999702,
+              "duration": 1438
+            },
+            {
+              "startTime": 9496.39999999851,
+              "duration": 172
+            }
+          ],
+          "moduleReadyMs": 111.60000000149012
+        }
+      }
+    },
+    {
+      "round": 0,
+      "variant": "candidate",
+      "scenario": "dense-complex-24",
+      "profile": "better-static",
+      "data": {
+        "profile": "better-static",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "initialResources": [
+          {
+            "name": "/candidate/better-static/dist/assets/index-DP6bigBw.js",
+            "transferBytes": 742630,
+            "encodedBodyBytes": 742330
+          }
+        ],
+        "environment": {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+          "viewport": {
+            "width": 1200,
+            "height": 720
+          },
+          "devicePixelRatio": 1,
+          "hardwareConcurrency": 4,
+          "visibility": "visible",
+          "timeOrigin": 1797670117463.3
+        },
+        "repetitions": 1,
+        "warmups": 1,
+        "scenarios": [
+          {
+            "scenario": "dense-complex-24",
+            "samples": [
+              {
+                "phase": "first-use",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 527.7999999970198,
+                "readyMs": 533.1000000014901,
+                "paintOpportunityMs": 1170.2999999970198,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": 156.29999999701977,
+                "hydrationErrors": [],
+                "serverRendered": 24,
+                "updateCommitMs": 2.0999999940395355,
+                "updatePaintOpportunityMs": 166.89999999850988,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 96024
+              },
+              {
+                "phase": "warm",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 476,
+                "readyMs": 479.8999999985099,
+                "paintOpportunityMs": 1125.6000000014901,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": 150,
+                "hydrationErrors": [],
+                "serverRendered": 24,
+                "updateCommitMs": 4,
+                "updatePaintOpportunityMs": 293.3999999985099,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 96024
+              }
+            ]
+          }
+        ],
+        "diagnostics": {
+          "heapBefore": 119135994,
+          "heapAfter": 126426492,
+          "longTasks": [
+            {
+              "startTime": 129.5,
+              "duration": 534
+            },
+            {
+              "startTime": 664,
+              "duration": 636
+            },
+            {
+              "startTime": 1301,
+              "duration": 1457
+            },
+            {
+              "startTime": 2769.8000000044703,
+              "duration": 155
+            },
+            {
+              "startTime": 2936.7000000029802,
+              "duration": 1356
+            },
+            {
+              "startTime": 4304.20000000298,
+              "duration": 1907
+            },
+            {
+              "startTime": 6222.39999999851,
+              "duration": 148
+            },
+            {
+              "startTime": 6386.70000000298,
+              "duration": 1275
+            },
+            {
+              "startTime": 7673.10000000149,
+              "duration": 1899
+            },
+            {
+              "startTime": 9596.30000000447,
+              "duration": 287
+            }
+          ],
+          "moduleReadyMs": 107.30000000447035
+        }
+      }
+    },
+    {
+      "round": 0,
+      "variant": "original",
+      "scenario": "dense-complex-24",
+      "profile": "better-static-content",
+      "data": {
+        "profile": "better-static-content",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "initialResources": [
+          {
+            "name": "/original/better-static-content/dist/assets/index-BlKYU8f_.js",
+            "transferBytes": 806787,
+            "encodedBodyBytes": 806487
+          }
+        ],
+        "environment": {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+          "viewport": {
+            "width": 1200,
+            "height": 720
+          },
+          "devicePixelRatio": 1,
+          "hardwareConcurrency": 4,
+          "visibility": "visible",
+          "timeOrigin": 1797670127587.1
+        },
+        "repetitions": 1,
+        "warmups": 1,
+        "scenarios": [
+          {
+            "scenario": "dense-complex-24",
+            "samples": [
+              {
+                "phase": "first-use",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 563.3000000044703,
+                "readyMs": 567.1000000014901,
+                "paintOpportunityMs": 1235.9000000059605,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": 150.29999999701977,
+                "hydrationErrors": [],
+                "serverRendered": 24,
+                "updateCommitMs": 2.3000000044703484,
+                "updatePaintOpportunityMs": 167.80000000447035,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 96024
+              },
+              {
+                "phase": "warm",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 1028.3000000044703,
+                "readyMs": 1033.2000000029802,
+                "paintOpportunityMs": 1755,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": 145,
+                "hydrationErrors": [],
+                "serverRendered": 24,
+                "updateCommitMs": 2.100000001490116,
+                "updatePaintOpportunityMs": 191.79999999701977,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 96024
+              }
+            ]
+          }
+        ],
+        "diagnostics": {
+          "heapBefore": 128549143,
+          "heapAfter": 105063071,
+          "longTasks": [
+            {
+              "startTime": 143.5,
+              "duration": 568
+            },
+            {
+              "startTime": 712.1000000014901,
+              "duration": 668
+            },
+            {
+              "startTime": 1380.9000000059605,
+              "duration": 1705
+            },
+            {
+              "startTime": 3098.4000000059605,
+              "duration": 162
+            },
+            {
+              "startTime": 3266.2000000029802,
+              "duration": 1480
+            },
+            {
+              "startTime": 4782.5,
+              "duration": 1613
+            },
+            {
+              "startTime": 6421.70000000298,
+              "duration": 205
+            },
+            {
+              "startTime": 6649.60000000149,
+              "duration": 1950
+            },
+            {
+              "startTime": 8611.40000000596,
+              "duration": 1569
+            },
+            {
+              "startTime": 10220.10000000149,
+              "duration": 181
+            }
+          ],
+          "moduleReadyMs": 115.40000000596046
+        }
+      }
+    },
+    {
+      "round": 0,
+      "variant": "candidate",
+      "scenario": "dense-complex-24",
+      "profile": "better-static-content",
+      "data": {
+        "profile": "better-static-content",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "initialResources": [
+          {
+            "name": "/candidate/better-static-content/dist/assets/index-CsrmMpZI.js",
+            "transferBytes": 807361,
+            "encodedBodyBytes": 807061
+          }
+        ],
+        "environment": {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+          "viewport": {
+            "width": 1200,
+            "height": 720
+          },
+          "devicePixelRatio": 1,
+          "hardwareConcurrency": 4,
+          "visibility": "visible",
+          "timeOrigin": 1797670138182.2
+        },
+        "repetitions": 1,
+        "warmups": 1,
+        "scenarios": [
+          {
+            "scenario": "dense-complex-24",
+            "samples": [
+              {
+                "phase": "first-use",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 543.8999999985099,
+                "readyMs": 548.1000000014901,
+                "paintOpportunityMs": 1228,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": 181.80000000447035,
+                "hydrationErrors": [],
+                "serverRendered": 24,
+                "updateCommitMs": 2.3000000044703484,
+                "updatePaintOpportunityMs": 179.60000000149012,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 96024
+              },
+              {
+                "phase": "warm",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 490.6000000014901,
+                "readyMs": 494.59999999403954,
+                "paintOpportunityMs": 1197.0999999940395,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": 141.60000000149012,
+                "hydrationErrors": [],
+                "serverRendered": 24,
+                "updateCommitMs": 1.6000000014901161,
+                "updatePaintOpportunityMs": 219.30000000447035,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 96024
+              }
+            ]
+          }
+        ],
+        "diagnostics": {
+          "heapBefore": 107187130,
+          "heapAfter": 122199968,
+          "longTasks": [
+            {
+              "startTime": 133.40000000596046,
+              "duration": 549
+            },
+            {
+              "startTime": 682.8000000044703,
+              "duration": 679
+            },
+            {
+              "startTime": 1362.6000000014901,
+              "duration": 1783
+            },
+            {
+              "startTime": 3152.4000000059605,
+              "duration": 168
+            },
+            {
+              "startTime": 3332,
+              "duration": 1410
+            },
+            {
+              "startTime": 4748.60000000149,
+              "duration": 2131
+            },
+            {
+              "startTime": 6879.80000000447,
+              "duration": 76
+            },
+            {
+              "startTime": 6959.4000000059605,
+              "duration": 290
+            },
+            {
+              "startTime": 7266.70000000298,
+              "duration": 1397
+            },
+            {
+              "startTime": 8670.40000000596,
+              "duration": 1534
+            },
+            {
+              "startTime": 10233.40000000596,
+              "duration": 203
+            }
+          ],
+          "moduleReadyMs": 106.20000000298023
+        }
+      }
+    },
+    {
+      "round": 0,
+      "variant": "original",
+      "scenario": "dense-complex-24",
+      "profile": "better-raw",
+      "data": {
+        "profile": "better-raw",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "initialResources": [
+          {
+            "name": "/original/better-raw/dist/assets/index-B2-bDuNG.js",
+            "transferBytes": 708073,
+            "encodedBodyBytes": 707773
+          }
+        ],
+        "environment": {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+          "viewport": {
+            "width": 1200,
+            "height": 720
+          },
+          "devicePixelRatio": 1,
+          "hardwareConcurrency": 4,
+          "visibility": "visible",
+          "timeOrigin": 1797670148818.5
+        },
+        "repetitions": 1,
+        "warmups": 1,
+        "scenarios": [
+          {
+            "scenario": "dense-complex-24",
+            "samples": [
+              {
+                "phase": "first-use",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 808.2999999970198,
+                "readyMs": 811.8999999985099,
+                "paintOpportunityMs": 1496.2999999970198,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 2.600000001490116,
+                "updatePaintOpportunityMs": 704.7000000029802,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 96024
+              },
+              {
+                "phase": "warm",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 579.9000000059605,
+                "readyMs": 584.0999999940395,
+                "paintOpportunityMs": 1899.5999999940395,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 0.8999999985098839,
+                "updatePaintOpportunityMs": 718.5999999940395,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 96024
+              }
+            ]
+          }
+        ],
+        "diagnostics": {
+          "heapBefore": 123000023,
+          "heapAfter": 99784711,
+          "longTasks": [
+            {
+              "startTime": 98.29999999701977,
+              "duration": 813
+            },
+            {
+              "startTime": 911.5,
+              "duration": 683
+            },
+            {
+              "startTime": 1595.6999999955297,
+              "duration": 1502
+            },
+            {
+              "startTime": 3115.7999999970198,
+              "duration": 1468
+            },
+            {
+              "startTime": 4600,
+              "duration": 1510
+            },
+            {
+              "startTime": 6116.19999999553,
+              "duration": 1975
+            },
+            {
+              "startTime": 8091.29999999702,
+              "duration": 83
+            },
+            {
+              "startTime": 8203.39999999851,
+              "duration": 1733
+            }
+          ],
+          "moduleReadyMs": 81.29999999701977
+        }
+      }
+    },
+    {
+      "round": 0,
+      "variant": "candidate",
+      "scenario": "dense-complex-24",
+      "profile": "better-raw",
+      "data": {
+        "profile": "better-raw",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "initialResources": [
+          {
+            "name": "/candidate/better-raw/dist/assets/index-CsFAtgi-.js",
+            "transferBytes": 708733,
+            "encodedBodyBytes": 708433
+          }
+        ],
+        "environment": {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+          "viewport": {
+            "width": 1200,
+            "height": 720
+          },
+          "devicePixelRatio": 1,
+          "hardwareConcurrency": 4,
+          "visibility": "visible",
+          "timeOrigin": 1797670158951.4
+        },
+        "repetitions": 1,
+        "warmups": 1,
+        "scenarios": [
+          {
+            "scenario": "dense-complex-24",
+            "samples": [
+              {
+                "phase": "first-use",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 603.5,
+                "readyMs": 608.3999999985099,
+                "paintOpportunityMs": 1296.6000000014901,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 2.7000000029802322,
+                "updatePaintOpportunityMs": 678.6000000014901,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 96024
+              },
+              {
+                "phase": "warm",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 612.3999999985099,
+                "readyMs": 616.5,
+                "paintOpportunityMs": 1857.3999999985099,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 0.8000000044703484,
+                "updatePaintOpportunityMs": 702.8999999985099,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 96024
+              }
+            ]
+          }
+        ],
+        "diagnostics": {
+          "heapBefore": 100584194,
+          "heapAfter": 100355988,
+          "longTasks": [
+            {
+              "startTime": 97.89999999850988,
+              "duration": 609
+            },
+            {
+              "startTime": 707.7000000029802,
+              "duration": 687
+            },
+            {
+              "startTime": 1395.6000000014901,
+              "duration": 1430
+            },
+            {
+              "startTime": 2833.2999999970198,
+              "duration": 1443
+            },
+            {
+              "startTime": 4283,
+              "duration": 1434
+            },
+            {
+              "startTime": 5729.10000000149,
+              "duration": 1888
+            },
+            {
+              "startTime": 7617.79999999702,
+              "duration": 107
+            },
+            {
+              "startTime": 7760.79999999702,
+              "duration": 1530
+            }
+          ],
+          "moduleReadyMs": 70.5
+        }
+      }
+    },
+    {
+      "round": 0,
+      "variant": "original",
+      "scenario": "dense-complex-24",
+      "profile": "better-precompiled",
+      "data": {
+        "profile": "better-precompiled",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "initialResources": [
+          {
+            "name": "/original/better-precompiled/dist/assets/index-KQoH3A9t.js",
+            "transferBytes": 1291278,
+            "encodedBodyBytes": 1290978
+          }
+        ],
+        "environment": {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+          "viewport": {
+            "width": 1200,
+            "height": 720
+          },
+          "devicePixelRatio": 1,
+          "hardwareConcurrency": 4,
+          "visibility": "visible",
+          "timeOrigin": 1797670168426.6
+        },
+        "repetitions": 1,
+        "warmups": 1,
+        "scenarios": [
+          {
+            "scenario": "dense-complex-24",
+            "samples": [
+              {
+                "phase": "first-use",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 602.8000000044703,
+                "readyMs": 607.5,
+                "paintOpportunityMs": 1275.7000000029802,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 2.5,
+                "updatePaintOpportunityMs": 724.2999999970198,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 96024
+              },
+              {
+                "phase": "warm",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 542.8000000044703,
+                "readyMs": 546.8000000044703,
+                "paintOpportunityMs": 1312.5,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 1.1999999955296516,
+                "updatePaintOpportunityMs": 1529.5999999940395,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 96024
+              }
+            ]
+          }
+        ],
+        "diagnostics": {
+          "heapBefore": 105380059,
+          "heapAfter": 75539762,
+          "longTasks": [
+            {
+              "startTime": 169.80000000447035,
+              "duration": 609
+            },
+            {
+              "startTime": 779.1000000014901,
+              "duration": 667
+            },
+            {
+              "startTime": 1447.1000000014901,
+              "duration": 1457
+            },
+            {
+              "startTime": 2922,
+              "duration": 2623
+            },
+            {
+              "startTime": 5567.10000000149,
+              "duration": 3048
+            },
+            {
+              "startTime": 8621.90000000596,
+              "duration": 1497
+            },
+            {
+              "startTime": 10130.90000000596,
+              "duration": 2316
+            },
+            {
+              "startTime": 12447,
+              "duration": 62
+            }
+          ],
+          "moduleReadyMs": 158.20000000298023
+        }
+      }
+    },
+    {
+      "round": 0,
+      "variant": "candidate",
+      "scenario": "dense-complex-24",
+      "profile": "better-precompiled",
+      "data": {
+        "profile": "better-precompiled",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "initialResources": [
+          {
+            "name": "/candidate/better-precompiled/dist/assets/index-CNAdLtOI.js",
+            "transferBytes": 1291938,
+            "encodedBodyBytes": 1291638
+          }
+        ],
+        "environment": {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+          "viewport": {
+            "width": 1200,
+            "height": 720
+          },
+          "devicePixelRatio": 1,
+          "hardwareConcurrency": 4,
+          "visibility": "visible",
+          "timeOrigin": 1797670181198.9
+        },
+        "repetitions": 1,
+        "warmups": 1,
+        "scenarios": [
+          {
+            "scenario": "dense-complex-24",
+            "samples": [
+              {
+                "phase": "first-use",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 643.4000000059605,
+                "readyMs": 647.7000000029802,
+                "paintOpportunityMs": 1354.3000000044703,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 2,
+                "updatePaintOpportunityMs": 869.4000000059605,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 96024
+              },
+              {
+                "phase": "warm",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 772.1000000014901,
+                "readyMs": 776.3000000044703,
+                "paintOpportunityMs": 2099.10000000149,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 0.8999999985098839,
+                "updatePaintOpportunityMs": 1039.2000000029802,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 96024
+              }
+            ]
+          }
+        ],
+        "diagnostics": {
+          "heapBefore": 80575037,
+          "heapAfter": 100879034,
+          "longTasks": [
+            {
+              "startTime": 267.1000000014901,
+              "duration": 649
+            },
+            {
+              "startTime": 916.5,
+              "duration": 705
+            },
+            {
+              "startTime": 1622.8999999985099,
+              "duration": 1590
+            },
+            {
+              "startTime": 3215.5,
+              "duration": 1410
+            },
+            {
+              "startTime": 4634.29999999702,
+              "duration": 1442
+            },
+            {
+              "startTime": 6094.69999999553,
+              "duration": 2112
+            },
+            {
+              "startTime": 8207.10000000149,
+              "duration": 189
+            },
+            {
+              "startTime": 8403.29999999702,
+              "duration": 1887
+            }
+          ],
+          "moduleReadyMs": 256.19999999552965
+        }
+      }
+    },
+    {
+      "round": 0,
+      "variant": "original",
+      "scenario": "zero-complex-24",
+      "profile": "better-static-content",
+      "data": {
+        "profile": "better-static-content",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "initialResources": [
+          {
+            "name": "/original/better-static-content/dist/assets/index-BlKYU8f_.js",
+            "transferBytes": 806787,
+            "encodedBodyBytes": 806487
+          }
+        ],
+        "environment": {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+          "viewport": {
+            "width": 1200,
+            "height": 720
+          },
+          "devicePixelRatio": 1,
+          "hardwareConcurrency": 4,
+          "visibility": "visible",
+          "timeOrigin": 1797670191755.9
+        },
+        "repetitions": 1,
+        "warmups": 1,
+        "scenarios": [
+          {
+            "scenario": "zero-complex-24",
+            "samples": [
+              {
+                "phase": "first-use",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 66.09999999403954,
+                "readyMs": 67.60000000149012,
+                "paintOpportunityMs": 210.39999999850988,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": 4.699999995529652,
+                "hydrationErrors": [],
+                "serverRendered": 24,
+                "updateCommitMs": 2.100000001490116,
+                "updatePaintOpportunityMs": 44.899999998509884,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 24024
+              },
+              {
+                "phase": "warm",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 38.600000001490116,
+                "readyMs": 39.20000000298023,
+                "paintOpportunityMs": 157.10000000149012,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": 1.1000000014901161,
+                "hydrationErrors": [],
+                "serverRendered": 24,
+                "updateCommitMs": 0.6999999955296516,
+                "updatePaintOpportunityMs": 48.69999999552965,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 24024
+              }
+            ]
+          }
+        ],
+        "diagnostics": {
+          "heapBefore": 103003193,
+          "heapAfter": 104145918,
+          "longTasks": [
+            {
+              "startTime": 167.5,
+              "duration": 69
+            },
+            {
+              "startTime": 236.79999999701977,
+              "duration": 142
+            },
+            {
+              "startTime": 379.5,
+              "duration": 219
+            },
+            {
+              "startTime": 660.2999999970198,
+              "duration": 166
+            },
+            {
+              "startTime": 843.2999999970198,
+              "duration": 166
+            },
+            {
+              "startTime": 1074.5,
+              "duration": 164
+            },
+            {
+              "startTime": 1244.2999999970198,
+              "duration": 180
+            }
+          ],
+          "moduleReadyMs": 154.89999999850988
+        }
+      }
+    },
+    {
+      "round": 0,
+      "variant": "candidate",
+      "scenario": "zero-complex-24",
+      "profile": "better-static-content",
+      "data": {
+        "profile": "better-static-content",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "initialResources": [
+          {
+            "name": "/candidate/better-static-content/dist/assets/index-CsrmMpZI.js",
+            "transferBytes": 807361,
+            "encodedBodyBytes": 807061
+          }
+        ],
+        "environment": {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+          "viewport": {
+            "width": 1200,
+            "height": 720
+          },
+          "devicePixelRatio": 1,
+          "hardwareConcurrency": 4,
+          "visibility": "visible",
+          "timeOrigin": 1797670193265.3
+        },
+        "repetitions": 1,
+        "warmups": 1,
+        "scenarios": [
+          {
+            "scenario": "zero-complex-24",
+            "samples": [
+              {
+                "phase": "first-use",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 48.600000001490116,
+                "readyMs": 49.5,
+                "paintOpportunityMs": 177.59999999403954,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": 1.8999999985098839,
+                "hydrationErrors": [],
+                "serverRendered": 24,
+                "updateCommitMs": 2.5,
+                "updatePaintOpportunityMs": 46.70000000298023,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 24024
+              },
+              {
+                "phase": "warm",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 37.79999999701977,
+                "readyMs": 38.19999999552965,
+                "paintOpportunityMs": 152.69999999552965,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": 0.5,
+                "hydrationErrors": [],
+                "serverRendered": 24,
+                "updateCommitMs": 0.8000000044703484,
+                "updatePaintOpportunityMs": 33.20000000298023,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 24024
+              }
+            ]
+          }
+        ],
+        "diagnostics": {
+          "heapBefore": 106256361,
+          "heapAfter": 107386767,
+          "longTasks": [
+            {
+              "startTime": 115.20000000298023,
+              "duration": 50
+            },
+            {
+              "startTime": 166,
+              "duration": 127
+            },
+            {
+              "startTime": 293.80000000447035,
+              "duration": 183
+            },
+            {
+              "startTime": 530.2000000029802,
+              "duration": 174
+            },
+            {
+              "startTime": 720.6000000014901,
+              "duration": 182
+            },
+            {
+              "startTime": 963.3999999985099,
+              "duration": 165
+            },
+            {
+              "startTime": 1130,
+              "duration": 167
+            }
+          ],
+          "moduleReadyMs": 97.70000000298023
+        }
+      }
+    },
+    {
+      "round": 0,
+      "variant": "original",
+      "scenario": "zero-complex-24",
+      "profile": "better-precompiled",
+      "data": {
+        "profile": "better-precompiled",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "initialResources": [
+          {
+            "name": "/original/better-precompiled/dist/assets/index-KQoH3A9t.js",
+            "transferBytes": 1291278,
+            "encodedBodyBytes": 1290978
+          }
+        ],
+        "environment": {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+          "viewport": {
+            "width": 1200,
+            "height": 720
+          },
+          "devicePixelRatio": 1,
+          "hardwareConcurrency": 4,
+          "visibility": "visible",
+          "timeOrigin": 1797670194630.1
+        },
+        "repetitions": 1,
+        "warmups": 1,
+        "scenarios": [
+          {
+            "scenario": "zero-complex-24",
+            "samples": [
+              {
+                "phase": "first-use",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 52.29999999701977,
+                "readyMs": 53.5,
+                "paintOpportunityMs": 181,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 2.100000001490116,
+                "updatePaintOpportunityMs": 136.80000000447035,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 24024
+              },
+              {
+                "phase": "warm",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 44.5,
+                "readyMs": 45,
+                "paintOpportunityMs": 185.30000000447035,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 1.1000000014901161,
+                "updatePaintOpportunityMs": 133.29999999701977,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 24024
+              }
+            ]
+          }
+        ],
+        "diagnostics": {
+          "heapBefore": 112400522,
+          "heapAfter": 114076344,
+          "longTasks": [
+            {
+              "startTime": 128.39999999850988,
+              "duration": 54
+            },
+            {
+              "startTime": 183.29999999701977,
+              "duration": 126
+            },
+            {
+              "startTime": 310.59999999403954,
+              "duration": 197
+            },
+            {
+              "startTime": 519.3999999985099,
+              "duration": 195
+            },
+            {
+              "startTime": 716.1999999955297,
+              "duration": 246
+            },
+            {
+              "startTime": 965.0999999940395,
+              "duration": 191
+            },
+            {
+              "startTime": 1168.3999999985099,
+              "duration": 182
+            }
+          ],
+          "moduleReadyMs": 117.79999999701977
+        }
+      }
+    },
+    {
+      "round": 0,
+      "variant": "candidate",
+      "scenario": "zero-complex-24",
+      "profile": "better-precompiled",
+      "data": {
+        "profile": "better-precompiled",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "initialResources": [
+          {
+            "name": "/candidate/better-precompiled/dist/assets/index-CNAdLtOI.js",
+            "transferBytes": 1291938,
+            "encodedBodyBytes": 1291638
+          }
+        ],
+        "environment": {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+          "viewport": {
+            "width": 1200,
+            "height": 720
+          },
+          "devicePixelRatio": 1,
+          "hardwareConcurrency": 4,
+          "visibility": "visible",
+          "timeOrigin": 1797670196016.1
+        },
+        "repetitions": 1,
+        "warmups": 1,
+        "scenarios": [
+          {
+            "scenario": "zero-complex-24",
+            "samples": [
+              {
+                "phase": "first-use",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 149.20000000298023,
+                "readyMs": 150.69999999552965,
+                "paintOpportunityMs": 339.3999999985099,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 2,
+                "updatePaintOpportunityMs": 125.29999999701977,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 24024
+              },
+              {
+                "phase": "warm",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 40.899999998509884,
+                "readyMs": 41.5,
+                "paintOpportunityMs": 167.09999999403954,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 0.6000000014901161,
+                "updatePaintOpportunityMs": 131.20000000298023,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 24024
+              }
+            ]
+          }
+        ],
+        "diagnostics": {
+          "heapBefore": 61878148,
+          "heapAfter": 63557457,
+          "longTasks": [
+            {
+              "startTime": 305.90000000596046,
+              "duration": 153
+            },
+            {
+              "startTime": 459.70000000298023,
+              "duration": 187
+            },
+            {
+              "startTime": 648.3000000044703,
+              "duration": 193
+            },
+            {
+              "startTime": 848.6000000014901,
+              "duration": 174
+            },
+            {
+              "startTime": 1039.6000000014901,
+              "duration": 187
+            },
+            {
+              "startTime": 1232.6000000014901,
+              "duration": 165
+            },
+            {
+              "startTime": 1414.4000000059605,
+              "duration": 166
+            }
+          ],
+          "moduleReadyMs": 292.90000000596046
+        }
+      }
+    },
+    {
+      "round": 0,
+      "variant": "original",
+      "scenario": "zero-complex-24",
+      "profile": "better-raw",
+      "data": {
+        "profile": "better-raw",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "initialResources": [
+          {
+            "name": "/original/better-raw/dist/assets/index-B2-bDuNG.js",
+            "transferBytes": 708073,
+            "encodedBodyBytes": 707773
+          }
+        ],
+        "environment": {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+          "viewport": {
+            "width": 1200,
+            "height": 720
+          },
+          "devicePixelRatio": 1,
+          "hardwareConcurrency": 4,
+          "visibility": "visible",
+          "timeOrigin": 1797670197632.7
+        },
+        "repetitions": 1,
+        "warmups": 1,
+        "scenarios": [
+          {
+            "scenario": "zero-complex-24",
+            "samples": [
+              {
+                "phase": "first-use",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 66.20000000298023,
+                "readyMs": 67.20000000298023,
+                "paintOpportunityMs": 203.39999999850988,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 2.0999999940395355,
+                "updatePaintOpportunityMs": 141.09999999403954,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 24024
+              },
+              {
+                "phase": "warm",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 45.5,
+                "readyMs": 46.100000001490116,
+                "paintOpportunityMs": 380.1000000014901,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 0.7999999970197678,
+                "updatePaintOpportunityMs": 127.09999999403954,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 24024
+              }
+            ]
+          }
+        ],
+        "diagnostics": {
+          "heapBefore": 64340524,
+          "heapAfter": 66633470,
+          "longTasks": [
+            {
+              "startTime": 95.80000000447035,
+              "duration": 68
+            },
+            {
+              "startTime": 164.39999999850988,
+              "duration": 135
+            },
+            {
+              "startTime": 300.3999999985099,
+              "duration": 189
+            },
+            {
+              "startTime": 512.3000000044703,
+              "duration": 198
+            },
+            {
+              "startTime": 716.3999999985099,
+              "duration": 182
+            },
+            {
+              "startTime": 915.2000000029802,
+              "duration": 188
+            },
+            {
+              "startTime": 1308.8999999985099,
+              "duration": 158
+            }
+          ],
+          "moduleReadyMs": 73
+        }
+      }
+    },
+    {
+      "round": 0,
+      "variant": "candidate",
+      "scenario": "zero-complex-24",
+      "profile": "better-raw",
+      "data": {
+        "profile": "better-raw",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "initialResources": [
+          {
+            "name": "/candidate/better-raw/dist/assets/index-CsFAtgi-.js",
+            "transferBytes": 708733,
+            "encodedBodyBytes": 708433
+          }
+        ],
+        "environment": {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+          "viewport": {
+            "width": 1200,
+            "height": 720
+          },
+          "devicePixelRatio": 1,
+          "hardwareConcurrency": 4,
+          "visibility": "visible",
+          "timeOrigin": 1797670199139.5
+        },
+        "repetitions": 1,
+        "warmups": 1,
+        "scenarios": [
+          {
+            "scenario": "zero-complex-24",
+            "samples": [
+              {
+                "phase": "first-use",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 82.10000000149012,
+                "readyMs": 83,
+                "paintOpportunityMs": 221.10000000149012,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 3.600000001490116,
+                "updatePaintOpportunityMs": 137.60000000149012,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 24024
+              },
+              {
+                "phase": "warm",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 43.30000000447035,
+                "readyMs": 44,
+                "paintOpportunityMs": 183.20000000298023,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 0.7999999970197678,
+                "updatePaintOpportunityMs": 169.5,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 24024
+              }
+            ]
+          }
+        ],
+        "diagnostics": {
+          "heapBefore": 67419629,
+          "heapAfter": 69649120,
+          "longTasks": [
+            {
+              "startTime": 108.5,
+              "duration": 84
+            },
+            {
+              "startTime": 193,
+              "duration": 137
+            },
+            {
+              "startTime": 330.8999999985099,
+              "duration": 182
+            },
+            {
+              "startTime": 530.8999999985099,
+              "duration": 170
+            },
+            {
+              "startTime": 712.2999999970198,
+              "duration": 167
+            },
+            {
+              "startTime": 896.6999999955297,
+              "duration": 189
+            },
+            {
+              "startTime": 1092.6999999955297,
+              "duration": 223
+            }
+          ],
+          "moduleReadyMs": 85.19999999552965
+        }
+      }
+    },
+    {
+      "round": 0,
+      "variant": "original",
+      "scenario": "zero-complex-24",
+      "profile": "better-url",
+      "data": {
+        "profile": "better-url",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "initialResources": [
+          {
+            "name": "/original/better-url/dist/assets/index-DZvVJXoq.js",
+            "transferBytes": 467917,
+            "encodedBodyBytes": 467617
+          }
+        ],
+        "environment": {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+          "viewport": {
+            "width": 1200,
+            "height": 720
+          },
+          "devicePixelRatio": 1,
+          "hardwareConcurrency": 4,
+          "visibility": "visible",
+          "timeOrigin": 1797670200491.3
+        },
+        "repetitions": 1,
+        "warmups": 1,
+        "scenarios": [
+          {
+            "scenario": "zero-complex-24",
+            "samples": [
+              {
+                "phase": "first-use",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 5.699999995529652,
+                "readyMs": 133,
+                "paintOpportunityMs": 328.29999999701977,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 2,
+                "updatePaintOpportunityMs": 164.20000000298023,
+                "requests": 1,
+                "transferredResources": 1,
+                "transferBytes": 25258,
+                "encodedBodyBytes": 24958,
+                "elements": 24024
+              },
+              {
+                "phase": "warm",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 45.30000000447035,
+                "readyMs": 45.900000005960464,
+                "paintOpportunityMs": 191.70000000298023,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 1.2000000029802322,
+                "updatePaintOpportunityMs": 133.20000000298023,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 24024
+              }
+            ]
+          }
+        ],
+        "diagnostics": {
+          "heapBefore": 70377871,
+          "heapAfter": 58539075,
+          "longTasks": [
+            {
+              "startTime": 487.6000000014901,
+              "duration": 87
+            },
+            {
+              "startTime": 575.2000000029802,
+              "duration": 189
+            },
+            {
+              "startTime": 770.2999999970198,
+              "duration": 222
+            },
+            {
+              "startTime": 1010.6000000014901,
+              "duration": 180
+            },
+            {
+              "startTime": 1207.2000000029802,
+              "duration": 203
+            },
+            {
+              "startTime": 1427.2000000029802,
+              "duration": 189
+            },
+            {
+              "startTime": 1632.5,
+              "duration": 187
+            }
+          ],
+          "moduleReadyMs": 408.70000000298023
+        }
+      }
+    },
+    {
+      "round": 0,
+      "variant": "candidate",
+      "scenario": "zero-complex-24",
+      "profile": "better-url",
+      "data": {
+        "profile": "better-url",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "initialResources": [
+          {
+            "name": "/candidate/better-url/dist/assets/index-sJ3YsnCQ.js",
+            "transferBytes": 468575,
+            "encodedBodyBytes": 468275
+          }
+        ],
+        "environment": {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+          "viewport": {
+            "width": 1200,
+            "height": 720
+          },
+          "devicePixelRatio": 1,
+          "hardwareConcurrency": 4,
+          "visibility": "visible",
+          "timeOrigin": 1797670202346.6
+        },
+        "repetitions": 1,
+        "warmups": 1,
+        "scenarios": [
+          {
+            "scenario": "zero-complex-24",
+            "samples": [
+              {
+                "phase": "first-use",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 3.5,
+                "readyMs": 76.59999999403954,
+                "paintOpportunityMs": 286.8999999985099,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 1.2000000029802322,
+                "updatePaintOpportunityMs": 145.10000000149012,
+                "requests": 1,
+                "transferredResources": 1,
+                "transferBytes": 25258,
+                "encodedBodyBytes": 24958,
+                "elements": 24024
+              },
+              {
+                "phase": "warm",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 40.600000001490116,
+                "readyMs": 41,
+                "paintOpportunityMs": 167.10000000149012,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 1,
+                "updatePaintOpportunityMs": 127.5,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 24024
+              }
+            ]
+          }
+        ],
+        "diagnostics": {
+          "heapBefore": 59278398,
+          "heapAfter": 61648736,
+          "longTasks": [
+            {
+              "startTime": 175.09999999403954,
+              "duration": 54
+            },
+            {
+              "startTime": 229.69999999552965,
+              "duration": 209
+            },
+            {
+              "startTime": 439.79999999701977,
+              "duration": 217
+            },
+            {
+              "startTime": 678.6999999955297,
+              "duration": 178
+            },
+            {
+              "startTime": 869.0999999940395,
+              "duration": 171
+            },
+            {
+              "startTime": 1057,
+              "duration": 162
+            },
+            {
+              "startTime": 1236.1999999955297,
+              "duration": 166
+            }
+          ],
+          "moduleReadyMs": 108.5
+        }
+      }
+    },
+    {
+      "round": 0,
+      "variant": "original",
+      "scenario": "zero-complex-24",
+      "profile": "better-static",
+      "data": {
+        "profile": "better-static",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "initialResources": [
+          {
+            "name": "/original/better-static/dist/assets/index-fYnXH_VG.js",
+            "transferBytes": 742056,
+            "encodedBodyBytes": 741756
+          }
+        ],
+        "environment": {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+          "viewport": {
+            "width": 1200,
+            "height": 720
+          },
+          "devicePixelRatio": 1,
+          "hardwareConcurrency": 4,
+          "visibility": "visible",
+          "timeOrigin": 1797670203782.9
+        },
+        "repetitions": 1,
+        "warmups": 1,
+        "scenarios": [
+          {
+            "scenario": "zero-complex-24",
+            "samples": [
+              {
+                "phase": "first-use",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 71.69999999552965,
+                "readyMs": 72.60000000149012,
+                "paintOpportunityMs": 252.69999999552965,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": 2.3000000044703484,
+                "hydrationErrors": [],
+                "serverRendered": 24,
+                "updateCommitMs": 2.2999999970197678,
+                "updatePaintOpportunityMs": 45.19999999552965,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 24024
+              },
+              {
+                "phase": "warm",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 38.70000000298023,
+                "readyMs": 40,
+                "paintOpportunityMs": 179.70000000298023,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": 1.3000000044703484,
+                "hydrationErrors": [],
+                "serverRendered": 24,
+                "updateCommitMs": 0.7999999970197678,
+                "updatePaintOpportunityMs": 40.899999998509884,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 24024
+              }
+            ]
+          }
+        ],
+        "diagnostics": {
+          "heapBefore": 55827152,
+          "heapAfter": 57619271,
+          "longTasks": [
+            {
+              "startTime": 191,
+              "duration": 74
+            },
+            {
+              "startTime": 265.79999999701977,
+              "duration": 179
+            },
+            {
+              "startTime": 445.70000000298023,
+              "duration": 204
+            },
+            {
+              "startTime": 714.7000000029802,
+              "duration": 180
+            },
+            {
+              "startTime": 912.2999999970198,
+              "duration": 167
+            },
+            {
+              "startTime": 1132.8999999985099,
+              "duration": 166
+            },
+            {
+              "startTime": 1325.8999999985099,
+              "duration": 195
+            }
+          ],
+          "moduleReadyMs": 139.5
+        }
+      }
+    },
+    {
+      "round": 0,
+      "variant": "candidate",
+      "scenario": "zero-complex-24",
+      "profile": "better-static",
+      "data": {
+        "profile": "better-static",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "initialResources": [
+          {
+            "name": "/candidate/better-static/dist/assets/index-DP6bigBw.js",
+            "transferBytes": 742630,
+            "encodedBodyBytes": 742330
+          }
+        ],
+        "environment": {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+          "viewport": {
+            "width": 1200,
+            "height": 720
+          },
+          "devicePixelRatio": 1,
+          "hardwareConcurrency": 4,
+          "visibility": "visible",
+          "timeOrigin": 1797670205380.3
+        },
+        "repetitions": 1,
+        "warmups": 1,
+        "scenarios": [
+          {
+            "scenario": "zero-complex-24",
+            "samples": [
+              {
+                "phase": "first-use",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 52.69999999552965,
+                "readyMs": 53.600000001490116,
+                "paintOpportunityMs": 190.29999999701977,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": 2.2000000029802322,
+                "hydrationErrors": [],
+                "serverRendered": 24,
+                "updateCommitMs": 2.100000001490116,
+                "updatePaintOpportunityMs": 45.900000005960464,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 24024
+              },
+              {
+                "phase": "warm",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 38.20000000298023,
+                "readyMs": 38.70000000298023,
+                "paintOpportunityMs": 159.70000000298023,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": 0.5,
+                "hydrationErrors": [],
+                "serverRendered": 24,
+                "updateCommitMs": 0.7999999970197678,
+                "updatePaintOpportunityMs": 33.899999998509884,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 24024
+              }
+            ]
+          }
+        ],
+        "diagnostics": {
+          "heapBefore": 59701366,
+          "heapAfter": 61488852,
+          "longTasks": [
+            {
+              "startTime": 105,
+              "duration": 55
+            },
+            {
+              "startTime": 160.20000000298023,
+              "duration": 136
+            },
+            {
+              "startTime": 296.79999999701977,
+              "duration": 177
+            },
+            {
+              "startTime": 531.1000000014901,
+              "duration": 162
+            },
+            {
+              "startTime": 702.2999999970198,
+              "duration": 179
+            },
+            {
+              "startTime": 931,
+              "duration": 162
+            },
+            {
+              "startTime": 1103.6000000014901,
+              "duration": 180
+            }
+          ],
+          "moduleReadyMs": 85.39999999850988
+        }
+      }
+    },
+    {
+      "round": 0,
+      "variant": "original",
+      "scenario": "grid-24",
+      "profile": "better-url",
+      "data": {
+        "profile": "better-url",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "initialResources": [
+          {
+            "name": "/original/better-url/dist/assets/index-DZvVJXoq.js",
+            "transferBytes": 467917,
+            "encodedBodyBytes": 467617
+          }
+        ],
+        "environment": {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+          "viewport": {
+            "width": 1200,
+            "height": 720
+          },
+          "devicePixelRatio": 1,
+          "hardwareConcurrency": 4,
+          "visibility": "visible",
+          "timeOrigin": 1797670206732.3
+        },
+        "repetitions": 1,
+        "warmups": 1,
+        "scenarios": [
+          {
+            "scenario": "grid-24",
+            "samples": [
+              {
+                "phase": "first-use",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 10.299999997019768,
+                "readyMs": 59.29999999701977,
+                "paintOpportunityMs": 83.10000000149012,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 2.2999999970197678,
+                "updatePaintOpportunityMs": 25.5,
+                "requests": 8,
+                "transferredResources": 8,
+                "transferBytes": 5182,
+                "encodedBodyBytes": 2782,
+                "elements": 69
+              },
+              {
+                "phase": "warm",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 4.5,
+                "readyMs": 4.600000001490116,
+                "paintOpportunityMs": 28.600000001490116,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 0.5999999940395355,
+                "updatePaintOpportunityMs": 30,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 69
+              }
+            ]
+          }
+        ],
+        "diagnostics": {
+          "heapBefore": 53843260,
+          "heapAfter": 55434583,
+          "longTasks": [],
+          "moduleReadyMs": 109.70000000298023
+        }
+      }
+    },
+    {
+      "round": 0,
+      "variant": "candidate",
+      "scenario": "grid-24",
+      "profile": "better-url",
+      "data": {
+        "profile": "better-url",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "initialResources": [
+          {
+            "name": "/candidate/better-url/dist/assets/index-sJ3YsnCQ.js",
+            "transferBytes": 468575,
+            "encodedBodyBytes": 468275
+          }
+        ],
+        "environment": {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+          "viewport": {
+            "width": 1200,
+            "height": 720
+          },
+          "devicePixelRatio": 1,
+          "hardwareConcurrency": 4,
+          "visibility": "visible",
+          "timeOrigin": 1797670207117.7
+        },
+        "repetitions": 1,
+        "warmups": 1,
+        "scenarios": [
+          {
+            "scenario": "grid-24",
+            "samples": [
+              {
+                "phase": "first-use",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 6.100000001490116,
+                "readyMs": 32,
+                "paintOpportunityMs": 56.70000000298023,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 2,
+                "updatePaintOpportunityMs": 21.600000001490116,
+                "requests": 8,
+                "transferredResources": 8,
+                "transferBytes": 5182,
+                "encodedBodyBytes": 2782,
+                "elements": 69
+              },
+              {
+                "phase": "warm",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 2,
+                "readyMs": 2.100000001490116,
+                "paintOpportunityMs": 32.899999998509884,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 1,
+                "updatePaintOpportunityMs": 30.600000001490116,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 69
+              }
+            ]
+          }
+        ],
+        "diagnostics": {
+          "heapBefore": 56160614,
+          "heapAfter": 57726258,
+          "longTasks": [],
+          "moduleReadyMs": 72.5
+        }
+      }
+    },
+    {
+      "round": 0,
+      "variant": "original",
+      "scenario": "grid-24",
+      "profile": "better-precompiled",
+      "data": {
+        "profile": "better-precompiled",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "initialResources": [
+          {
+            "name": "/original/better-precompiled/dist/assets/index-KQoH3A9t.js",
+            "transferBytes": 1291278,
+            "encodedBodyBytes": 1290978
+          }
+        ],
+        "environment": {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+          "viewport": {
+            "width": 1200,
+            "height": 720
+          },
+          "devicePixelRatio": 1,
+          "hardwareConcurrency": 4,
+          "visibility": "visible",
+          "timeOrigin": 1797670207435.7
+        },
+        "repetitions": 1,
+        "warmups": 1,
+        "scenarios": [
+          {
+            "scenario": "grid-24",
+            "samples": [
+              {
+                "phase": "first-use",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 5.899999998509884,
+                "readyMs": 6.0999999940395355,
+                "paintOpportunityMs": 16.5,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 2.3000000044703484,
+                "updatePaintOpportunityMs": 22.700000002980232,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 69
+              },
+              {
+                "phase": "warm",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 1.8000000044703484,
+                "readyMs": 2,
+                "paintOpportunityMs": 32.70000000298023,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 0.6000000014901161,
+                "updatePaintOpportunityMs": 29.700000002980232,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 69
+              }
+            ]
+          }
+        ],
+        "diagnostics": {
+          "heapBefore": 62739061,
+          "heapAfter": 64086123,
+          "longTasks": [],
+          "moduleReadyMs": 105.70000000298023
+        }
+      }
+    },
+    {
+      "round": 0,
+      "variant": "candidate",
+      "scenario": "grid-24",
+      "profile": "better-precompiled",
+      "data": {
+        "profile": "better-precompiled",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "initialResources": [
+          {
+            "name": "/candidate/better-precompiled/dist/assets/index-CNAdLtOI.js",
+            "transferBytes": 1291938,
+            "encodedBodyBytes": 1291638
+          }
+        ],
+        "environment": {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+          "viewport": {
+            "width": 1200,
+            "height": 720
+          },
+          "devicePixelRatio": 1,
+          "hardwareConcurrency": 4,
+          "visibility": "visible",
+          "timeOrigin": 1797670207737.3
+        },
+        "repetitions": 1,
+        "warmups": 1,
+        "scenarios": [
+          {
+            "scenario": "grid-24",
+            "samples": [
+              {
+                "phase": "first-use",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 5.200000002980232,
+                "readyMs": 5.399999998509884,
+                "paintOpportunityMs": 17,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 2.600000001490116,
+                "updatePaintOpportunityMs": 26.100000001490116,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 69
+              },
+              {
+                "phase": "warm",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 2.899999998509884,
+                "readyMs": 2.899999998509884,
+                "paintOpportunityMs": 32.600000001490116,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 0.9000000059604645,
+                "updatePaintOpportunityMs": 29.700000002980232,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 69
+              }
+            ]
+          }
+        ],
+        "diagnostics": {
+          "heapBefore": 69099186,
+          "heapAfter": 70445653,
+          "longTasks": [],
+          "moduleReadyMs": 103.80000000447035
+        }
+      }
+    },
+    {
+      "round": 0,
+      "variant": "original",
+      "scenario": "grid-24",
+      "profile": "better-raw",
+      "data": {
+        "profile": "better-raw",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "initialResources": [
+          {
+            "name": "/original/better-raw/dist/assets/index-B2-bDuNG.js",
+            "transferBytes": 708073,
+            "encodedBodyBytes": 707773
+          }
+        ],
+        "environment": {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+          "viewport": {
+            "width": 1200,
+            "height": 720
+          },
+          "devicePixelRatio": 1,
+          "hardwareConcurrency": 4,
+          "visibility": "visible",
+          "timeOrigin": 1797670208038.9
+        },
+        "repetitions": 1,
+        "warmups": 1,
+        "scenarios": [
+          {
+            "scenario": "grid-24",
+            "samples": [
+              {
+                "phase": "first-use",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 10.199999995529652,
+                "readyMs": 10.299999997019768,
+                "paintOpportunityMs": 23.69999999552965,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 4.299999997019768,
+                "updatePaintOpportunityMs": 19.69999999552965,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 69
+              },
+              {
+                "phase": "warm",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 2.399999998509884,
+                "readyMs": 2.5,
+                "paintOpportunityMs": 32.69999999552965,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 1.8999999985098839,
+                "updatePaintOpportunityMs": 28.299999997019768,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 69
+              }
+            ]
+          }
+        ],
+        "diagnostics": {
+          "heapBefore": 71227036,
+          "heapAfter": 72644910,
+          "longTasks": [],
+          "moduleReadyMs": 67.70000000298023
+        }
+      }
+    },
+    {
+      "round": 0,
+      "variant": "candidate",
+      "scenario": "grid-24",
+      "profile": "better-raw",
+      "data": {
+        "profile": "better-raw",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "initialResources": [
+          {
+            "name": "/candidate/better-raw/dist/assets/index-CsFAtgi-.js",
+            "transferBytes": 708733,
+            "encodedBodyBytes": 708433
+          }
+        ],
+        "environment": {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+          "viewport": {
+            "width": 1200,
+            "height": 720
+          },
+          "devicePixelRatio": 1,
+          "hardwareConcurrency": 4,
+          "visibility": "visible",
+          "timeOrigin": 1797670208323.4
+        },
+        "repetitions": 1,
+        "warmups": 1,
+        "scenarios": [
+          {
+            "scenario": "grid-24",
+            "samples": [
+              {
+                "phase": "first-use",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 10.400000005960464,
+                "readyMs": 10.599999994039536,
+                "paintOpportunityMs": 20.899999998509884,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 3,
+                "updatePaintOpportunityMs": 20.799999997019768,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 69
+              },
+              {
+                "phase": "warm",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 3.5,
+                "readyMs": 3.5,
+                "paintOpportunityMs": 32.399999998509884,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 0.8000000044703484,
+                "updatePaintOpportunityMs": 29,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 69
+              }
+            ]
+          }
+        ],
+        "diagnostics": {
+          "heapBefore": 73428317,
+          "heapAfter": 74812444,
+          "longTasks": [],
+          "moduleReadyMs": 95.39999999850988
+        }
+      }
+    },
+    {
+      "round": 0,
+      "variant": "original",
+      "scenario": "grid-24",
+      "profile": "better-static-content",
+      "data": {
+        "profile": "better-static-content",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "initialResources": [
+          {
+            "name": "/original/better-static-content/dist/assets/index-BlKYU8f_.js",
+            "transferBytes": 806787,
+            "encodedBodyBytes": 806487
+          }
+        ],
+        "environment": {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+          "viewport": {
+            "width": 1200,
+            "height": 720
+          },
+          "devicePixelRatio": 1,
+          "hardwareConcurrency": 4,
+          "visibility": "visible",
+          "timeOrigin": 1797670208618.7
+        },
+        "repetitions": 1,
+        "warmups": 1,
+        "scenarios": [
+          {
+            "scenario": "grid-24",
+            "samples": [
+              {
+                "phase": "first-use",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 5.200000002980232,
+                "readyMs": 5.399999998509884,
+                "paintOpportunityMs": 28,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": 1.7999999970197678,
+                "hydrationErrors": [],
+                "serverRendered": 24,
+                "updateCommitMs": 2,
+                "updatePaintOpportunityMs": 33.399999998509884,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 69
+              },
+              {
+                "phase": "warm",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 1.8999999985098839,
+                "readyMs": 2.2000000029802322,
+                "paintOpportunityMs": 33,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": 3.399999998509884,
+                "hydrationErrors": [],
+                "serverRendered": 24,
+                "updateCommitMs": 1.5,
+                "updatePaintOpportunityMs": 33.399999998509884,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 69
+              }
+            ]
+          }
+        ],
+        "diagnostics": {
+          "heapBefore": 76920087,
+          "heapAfter": 78068460,
+          "longTasks": [],
+          "moduleReadyMs": 72.70000000298023
+        }
+      }
+    },
+    {
+      "round": 0,
+      "variant": "candidate",
+      "scenario": "grid-24",
+      "profile": "better-static-content",
+      "data": {
+        "profile": "better-static-content",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "initialResources": [
+          {
+            "name": "/candidate/better-static-content/dist/assets/index-CsrmMpZI.js",
+            "transferBytes": 807361,
+            "encodedBodyBytes": 807061
+          }
+        ],
+        "environment": {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+          "viewport": {
+            "width": 1200,
+            "height": 720
+          },
+          "devicePixelRatio": 1,
+          "hardwareConcurrency": 4,
+          "visibility": "visible",
+          "timeOrigin": 1797670209004
+        },
+        "repetitions": 1,
+        "warmups": 1,
+        "scenarios": [
+          {
+            "scenario": "grid-24",
+            "samples": [
+              {
+                "phase": "first-use",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 4.0999999940395355,
+                "readyMs": 4.299999997019768,
+                "paintOpportunityMs": 29.799999997019768,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": 1.6999999955296516,
+                "hydrationErrors": [],
+                "serverRendered": 24,
+                "updateCommitMs": 1.8999999985098839,
+                "updatePaintOpportunityMs": 33.399999998509884,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 69
+              },
+              {
+                "phase": "warm",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 4.600000001490116,
+                "readyMs": 4.700000002980232,
+                "paintOpportunityMs": 32.5,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": 2.1999999955296516,
+                "hydrationErrors": [],
+                "serverRendered": 24,
+                "updateCommitMs": 1.7999999970197678,
+                "updatePaintOpportunityMs": 33.599999994039536,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 69
+              }
+            ]
+          }
+        ],
+        "diagnostics": {
+          "heapBefore": 80177227,
+          "heapAfter": 81316093,
+          "longTasks": [],
+          "moduleReadyMs": 72.10000000149012
+        }
+      }
+    },
+    {
+      "round": 0,
+      "variant": "original",
+      "scenario": "grid-24",
+      "profile": "better-static",
+      "data": {
+        "profile": "better-static",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "initialResources": [
+          {
+            "name": "/original/better-static/dist/assets/index-fYnXH_VG.js",
+            "transferBytes": 742056,
+            "encodedBodyBytes": 741756
+          }
+        ],
+        "environment": {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+          "viewport": {
+            "width": 1200,
+            "height": 720
+          },
+          "devicePixelRatio": 1,
+          "hardwareConcurrency": 4,
+          "visibility": "visible",
+          "timeOrigin": 1797670209395.1
+        },
+        "repetitions": 1,
+        "warmups": 1,
+        "scenarios": [
+          {
+            "scenario": "grid-24",
+            "samples": [
+              {
+                "phase": "first-use",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 4.5999999940395355,
+                "readyMs": 4.699999995529652,
+                "paintOpportunityMs": 24.299999997019768,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": 1.6000000014901161,
+                "hydrationErrors": [],
+                "serverRendered": 24,
+                "updateCommitMs": 2.100000001490116,
+                "updatePaintOpportunityMs": 33.5,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 69
+              },
+              {
+                "phase": "warm",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 7,
+                "readyMs": 7,
+                "paintOpportunityMs": 31.5,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": 2.7000000029802322,
+                "hydrationErrors": [],
+                "serverRendered": 24,
+                "updateCommitMs": 2.1999999955296516,
+                "updatePaintOpportunityMs": 33.19999999552965,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 69
+              }
+            ]
+          }
+        ],
+        "diagnostics": {
+          "heapBefore": 83385748,
+          "heapAfter": 84597617,
+          "longTasks": [],
+          "moduleReadyMs": 84.59999999403954
+        }
+      }
+    },
+    {
+      "round": 0,
+      "variant": "candidate",
+      "scenario": "grid-24",
+      "profile": "better-static",
+      "data": {
+        "profile": "better-static",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "initialResources": [
+          {
+            "name": "/candidate/better-static/dist/assets/index-DP6bigBw.js",
+            "transferBytes": 742630,
+            "encodedBodyBytes": 742330
+          }
+        ],
+        "environment": {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+          "viewport": {
+            "width": 1200,
+            "height": 720
+          },
+          "devicePixelRatio": 1,
+          "hardwareConcurrency": 4,
+          "visibility": "visible",
+          "timeOrigin": 1797670209794.3
+        },
+        "repetitions": 1,
+        "warmups": 1,
+        "scenarios": [
+          {
+            "scenario": "grid-24",
+            "samples": [
+              {
+                "phase": "first-use",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 6.299999997019768,
+                "readyMs": 6.399999998509884,
+                "paintOpportunityMs": 29.899999998509884,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": 2.6999999955296516,
+                "hydrationErrors": [],
+                "serverRendered": 24,
+                "updateCommitMs": 2.2000000029802322,
+                "updatePaintOpportunityMs": 33.399999998509884,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 69
+              },
+              {
+                "phase": "warm",
+                "status": "ready",
+                "rendered": 24,
+                "expected": 24,
+                "sizeMismatch": 0,
+                "updates": 24,
+                "errors": [],
+                "mountCommitMs": 6.600000001490116,
+                "readyMs": 6.9000000059604645,
+                "paintOpportunityMs": 32.100000001490116,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": 2.399999998509884,
+                "hydrationErrors": [],
+                "serverRendered": 24,
+                "updateCommitMs": 0.9000000059604645,
+                "updatePaintOpportunityMs": 33.400000005960464,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 69
+              }
+            ]
+          }
+        ],
+        "diagnostics": {
+          "heapBefore": 86668712,
+          "heapAfter": 87869530,
+          "longTasks": [],
+          "moduleReadyMs": 77.5
+        }
+      }
+    },
+    {
+      "round": 0,
+      "variant": "original",
+      "scenario": "one",
+      "profile": "better-precompiled",
+      "data": {
+        "profile": "better-precompiled",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "initialResources": [
+          {
+            "name": "/original/better-precompiled/dist/assets/index-KQoH3A9t.js",
+            "transferBytes": 1291278,
+            "encodedBodyBytes": 1290978
+          }
+        ],
+        "environment": {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+          "viewport": {
+            "width": 1200,
+            "height": 720
+          },
+          "devicePixelRatio": 1,
+          "hardwareConcurrency": 4,
+          "visibility": "visible",
+          "timeOrigin": 1797670210183.1
+        },
+        "repetitions": 1,
+        "warmups": 1,
+        "scenarios": [
+          {
+            "scenario": "one",
+            "samples": [
+              {
+                "phase": "first-use",
+                "status": "ready",
+                "rendered": 1,
+                "expected": 1,
+                "sizeMismatch": 0,
+                "updates": 1,
+                "errors": [],
+                "mountCommitMs": 1,
+                "readyMs": 1.2000000029802322,
+                "paintOpportunityMs": 19.700000002980232,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 0.19999999552965164,
+                "updatePaintOpportunityMs": 32.19999999552965,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 2
+              },
+              {
+                "phase": "warm",
+                "status": "ready",
+                "rendered": 1,
+                "expected": 1,
+                "sizeMismatch": 0,
+                "updates": 1,
+                "errors": [],
+                "mountCommitMs": 0.7999999970197678,
+                "readyMs": 1.1000000014901161,
+                "paintOpportunityMs": 32.399999998509884,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 0.5,
+                "updatePaintOpportunityMs": 31.799999997019768,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 2
+              }
+            ]
+          }
+        ],
+        "diagnostics": {
+          "heapBefore": 92877165,
+          "heapAfter": 93121413,
+          "longTasks": [],
+          "moduleReadyMs": 105.20000000298023
+        }
+      }
+    },
+    {
+      "round": 0,
+      "variant": "candidate",
+      "scenario": "one",
+      "profile": "better-precompiled",
+      "data": {
+        "profile": "better-precompiled",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "initialResources": [
+          {
+            "name": "/candidate/better-precompiled/dist/assets/index-CNAdLtOI.js",
+            "transferBytes": 1291938,
+            "encodedBodyBytes": 1291638
+          }
+        ],
+        "environment": {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+          "viewport": {
+            "width": 1200,
+            "height": 720
+          },
+          "devicePixelRatio": 1,
+          "hardwareConcurrency": 4,
+          "visibility": "visible",
+          "timeOrigin": 1797670210491.3
+        },
+        "repetitions": 1,
+        "warmups": 1,
+        "scenarios": [
+          {
+            "scenario": "one",
+            "samples": [
+              {
+                "phase": "first-use",
+                "status": "ready",
+                "rendered": 1,
+                "expected": 1,
+                "sizeMismatch": 0,
+                "updates": 1,
+                "errors": [],
+                "mountCommitMs": 1.7999999970197678,
+                "readyMs": 1.8999999985098839,
+                "paintOpportunityMs": 12.199999995529652,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 0.3999999985098839,
+                "updatePaintOpportunityMs": 30.700000002980232,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 2
+              },
+              {
+                "phase": "warm",
+                "status": "ready",
+                "rendered": 1,
+                "expected": 1,
+                "sizeMismatch": 0,
+                "updates": 1,
+                "errors": [],
+                "mountCommitMs": 0.7000000029802322,
+                "readyMs": 0.8000000044703484,
+                "paintOpportunityMs": 33.100000001490116,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 0.3999999985098839,
+                "updatePaintOpportunityMs": 30.799999997019768,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 2
+              }
+            ]
+          }
+        ],
+        "diagnostics": {
+          "heapBefore": 79192444,
+          "heapAfter": 79435204,
+          "longTasks": [],
+          "moduleReadyMs": 110.89999999850988
+        }
+      }
+    },
+    {
+      "round": 0,
+      "variant": "original",
+      "scenario": "one",
+      "profile": "better-static-content",
+      "data": {
+        "profile": "better-static-content",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "initialResources": [
+          {
+            "name": "/original/better-static-content/dist/assets/index-BlKYU8f_.js",
+            "transferBytes": 806787,
+            "encodedBodyBytes": 806487
+          }
+        ],
+        "environment": {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+          "viewport": {
+            "width": 1200,
+            "height": 720
+          },
+          "devicePixelRatio": 1,
+          "hardwareConcurrency": 4,
+          "visibility": "visible",
+          "timeOrigin": 1797670210803.8
+        },
+        "repetitions": 1,
+        "warmups": 1,
+        "scenarios": [
+          {
+            "scenario": "one",
+            "samples": [
+              {
+                "phase": "first-use",
+                "status": "ready",
+                "rendered": 1,
+                "expected": 1,
+                "sizeMismatch": 0,
+                "updates": 1,
+                "errors": [],
+                "mountCommitMs": 1.1000000014901161,
+                "readyMs": 1.1000000014901161,
+                "paintOpportunityMs": 31.200000002980232,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": 0.3999999985098839,
+                "hydrationErrors": [],
+                "serverRendered": 1,
+                "updateCommitMs": 0.6000000014901161,
+                "updatePaintOpportunityMs": 33.600000001490116,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 2
+              },
+              {
+                "phase": "warm",
+                "status": "ready",
+                "rendered": 1,
+                "expected": 1,
+                "sizeMismatch": 0,
+                "updates": 1,
+                "errors": [],
+                "mountCommitMs": 0.7000000029802322,
+                "readyMs": 0.8999999985098839,
+                "paintOpportunityMs": 32.600000001490116,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": 1,
+                "hydrationErrors": [],
+                "serverRendered": 1,
+                "updateCommitMs": 0.30000000447034836,
+                "updatePaintOpportunityMs": 33.400000005960464,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 2
+              }
+            ]
+          }
+        ],
+        "diagnostics": {
+          "heapBefore": 81542599,
+          "heapAfter": 81786487,
+          "longTasks": [],
+          "moduleReadyMs": 68.60000000149012
+        }
+      }
+    },
+    {
+      "round": 0,
+      "variant": "candidate",
+      "scenario": "one",
+      "profile": "better-static-content",
+      "data": {
+        "profile": "better-static-content",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "initialResources": [
+          {
+            "name": "/candidate/better-static-content/dist/assets/index-CsrmMpZI.js",
+            "transferBytes": 807361,
+            "encodedBodyBytes": 807061
+          }
+        ],
+        "environment": {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+          "viewport": {
+            "width": 1200,
+            "height": 720
+          },
+          "devicePixelRatio": 1,
+          "hardwareConcurrency": 4,
+          "visibility": "visible",
+          "timeOrigin": 1797670211183.3
+        },
+        "repetitions": 1,
+        "warmups": 1,
+        "scenarios": [
+          {
+            "scenario": "one",
+            "samples": [
+              {
+                "phase": "first-use",
+                "status": "ready",
+                "rendered": 1,
+                "expected": 1,
+                "sizeMismatch": 0,
+                "updates": 1,
+                "errors": [],
+                "mountCommitMs": 0.8999999985098839,
+                "readyMs": 1.1000000014901161,
+                "paintOpportunityMs": 13.399999998509884,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": 0.4000000059604645,
+                "hydrationErrors": [],
+                "serverRendered": 1,
+                "updateCommitMs": 0.6000000014901161,
+                "updatePaintOpportunityMs": 33.399999998509884,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 2
+              },
+              {
+                "phase": "warm",
+                "status": "ready",
+                "rendered": 1,
+                "expected": 1,
+                "sizeMismatch": 0,
+                "updates": 1,
+                "errors": [],
+                "mountCommitMs": 0.5999999940395355,
+                "readyMs": 0.6999999955296516,
+                "paintOpportunityMs": 32.600000001490116,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": 0.3999999985098839,
+                "hydrationErrors": [],
+                "serverRendered": 1,
+                "updateCommitMs": 0.5999999940395355,
+                "updatePaintOpportunityMs": 33.19999999552965,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 2
+              }
+            ]
+          }
+        ],
+        "diagnostics": {
+          "heapBefore": 57185379,
+          "heapAfter": 57430850,
+          "longTasks": [],
+          "moduleReadyMs": 124.70000000298023
+        }
+      }
+    },
+    {
+      "round": 0,
+      "variant": "original",
+      "scenario": "one",
+      "profile": "better-static",
+      "data": {
+        "profile": "better-static",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "initialResources": [
+          {
+            "name": "/original/better-static/dist/assets/index-fYnXH_VG.js",
+            "transferBytes": 742056,
+            "encodedBodyBytes": 741756
+          }
+        ],
+        "environment": {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+          "viewport": {
+            "width": 1200,
+            "height": 720
+          },
+          "devicePixelRatio": 1,
+          "hardwareConcurrency": 4,
+          "visibility": "visible",
+          "timeOrigin": 1797670211610.6
+        },
+        "repetitions": 1,
+        "warmups": 1,
+        "scenarios": [
+          {
+            "scenario": "one",
+            "samples": [
+              {
+                "phase": "first-use",
+                "status": "ready",
+                "rendered": 1,
+                "expected": 1,
+                "sizeMismatch": 0,
+                "updates": 1,
+                "errors": [],
+                "mountCommitMs": 1,
+                "readyMs": 1.1000000014901161,
+                "paintOpportunityMs": 20.30000000447035,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": 0.5,
+                "hydrationErrors": [],
+                "serverRendered": 1,
+                "updateCommitMs": 0.6000000014901161,
+                "updatePaintOpportunityMs": 33.80000000447035,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 2
+              },
+              {
+                "phase": "warm",
+                "status": "ready",
+                "rendered": 1,
+                "expected": 1,
+                "sizeMismatch": 0,
+                "updates": 1,
+                "errors": [],
+                "mountCommitMs": 0.8000000044703484,
+                "readyMs": 0.8000000044703484,
+                "paintOpportunityMs": 32.30000000447035,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": 0.30000000447034836,
+                "hydrationErrors": [],
+                "serverRendered": 1,
+                "updateCommitMs": 0.9000000059604645,
+                "updatePaintOpportunityMs": 33.5,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 2
+              }
+            ]
+          }
+        ],
+        "diagnostics": {
+          "heapBefore": 59502741,
+          "heapAfter": 59754566,
+          "longTasks": [],
+          "moduleReadyMs": 91.40000000596046
+        }
+      }
+    },
+    {
+      "round": 0,
+      "variant": "candidate",
+      "scenario": "one",
+      "profile": "better-static",
+      "data": {
+        "profile": "better-static",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "initialResources": [
+          {
+            "name": "/candidate/better-static/dist/assets/index-DP6bigBw.js",
+            "transferBytes": 742630,
+            "encodedBodyBytes": 742330
+          }
+        ],
+        "environment": {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+          "viewport": {
+            "width": 1200,
+            "height": 720
+          },
+          "devicePixelRatio": 1,
+          "hardwareConcurrency": 4,
+          "visibility": "visible",
+          "timeOrigin": 1797670212013.3
+        },
+        "repetitions": 1,
+        "warmups": 1,
+        "scenarios": [
+          {
+            "scenario": "one",
+            "samples": [
+              {
+                "phase": "first-use",
+                "status": "ready",
+                "rendered": 1,
+                "expected": 1,
+                "sizeMismatch": 0,
+                "updates": 1,
+                "errors": [],
+                "mountCommitMs": 1.1000000014901161,
+                "readyMs": 1.2000000029802322,
+                "paintOpportunityMs": 24.200000002980232,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": 0.29999999701976776,
+                "hydrationErrors": [],
+                "serverRendered": 1,
+                "updateCommitMs": 0.5,
+                "updatePaintOpportunityMs": 33.399999998509884,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 2
+              },
+              {
+                "phase": "warm",
+                "status": "ready",
+                "rendered": 1,
+                "expected": 1,
+                "sizeMismatch": 0,
+                "updates": 1,
+                "errors": [],
+                "mountCommitMs": 0.7000000029802322,
+                "readyMs": 0.8000000044703484,
+                "paintOpportunityMs": 32.30000000447035,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": 0.7999999970197678,
+                "hydrationErrors": [],
+                "serverRendered": 1,
+                "updateCommitMs": 0.7999999970197678,
+                "updatePaintOpportunityMs": 33.29999999701977,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 2
+              }
+            ]
+          }
+        ],
+        "diagnostics": {
+          "heapBefore": 61825233,
+          "heapAfter": 62077167,
+          "longTasks": [],
+          "moduleReadyMs": 79.89999999850988
+        }
+      }
+    },
+    {
+      "round": 0,
+      "variant": "original",
+      "scenario": "one",
+      "profile": "better-url",
+      "data": {
+        "profile": "better-url",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "initialResources": [
+          {
+            "name": "/original/better-url/dist/assets/index-DZvVJXoq.js",
+            "transferBytes": 467917,
+            "encodedBodyBytes": 467617
+          }
+        ],
+        "environment": {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+          "viewport": {
+            "width": 1200,
+            "height": 720
+          },
+          "devicePixelRatio": 1,
+          "hardwareConcurrency": 4,
+          "visibility": "visible",
+          "timeOrigin": 1797670212411.5
+        },
+        "repetitions": 1,
+        "warmups": 1,
+        "scenarios": [
+          {
+            "scenario": "one",
+            "samples": [
+              {
+                "phase": "first-use",
+                "status": "ready",
+                "rendered": 1,
+                "expected": 1,
+                "sizeMismatch": 0,
+                "updates": 1,
+                "errors": [],
+                "mountCommitMs": 1,
+                "readyMs": 4.699999995529652,
+                "paintOpportunityMs": 30.19999999552965,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 0.29999999701976776,
+                "updatePaintOpportunityMs": 32,
+                "requests": 1,
+                "transferredResources": 1,
+                "transferBytes": 595,
+                "encodedBodyBytes": 295,
+                "elements": 2
+              },
+              {
+                "phase": "warm",
+                "status": "ready",
+                "rendered": 1,
+                "expected": 1,
+                "sizeMismatch": 0,
+                "updates": 1,
+                "errors": [],
+                "mountCommitMs": 1.5,
+                "readyMs": 1.7000000029802322,
+                "paintOpportunityMs": 32.5,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 0.3999999985098839,
+                "updatePaintOpportunityMs": 31.399999998509884,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 2
+              }
+            ]
+          }
+        ],
+        "diagnostics": {
+          "heapBefore": 62802346,
+          "heapAfter": 63093598,
+          "longTasks": [],
+          "moduleReadyMs": 64.59999999403954
+        }
+      }
+    },
+    {
+      "round": 0,
+      "variant": "candidate",
+      "scenario": "one",
+      "profile": "better-url",
+      "data": {
+        "profile": "better-url",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "initialResources": [
+          {
+            "name": "/candidate/better-url/dist/assets/index-sJ3YsnCQ.js",
+            "transferBytes": 468575,
+            "encodedBodyBytes": 468275
+          }
+        ],
+        "environment": {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+          "viewport": {
+            "width": 1200,
+            "height": 720
+          },
+          "devicePixelRatio": 1,
+          "hardwareConcurrency": 4,
+          "visibility": "visible",
+          "timeOrigin": 1797670212692.1
+        },
+        "repetitions": 1,
+        "warmups": 1,
+        "scenarios": [
+          {
+            "scenario": "one",
+            "samples": [
+              {
+                "phase": "first-use",
+                "status": "ready",
+                "rendered": 1,
+                "expected": 1,
+                "sizeMismatch": 0,
+                "updates": 1,
+                "errors": [],
+                "mountCommitMs": 1,
+                "readyMs": 5,
+                "paintOpportunityMs": 36.600000001490116,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 0.19999999552965164,
+                "updatePaintOpportunityMs": 31.899999998509884,
+                "requests": 1,
+                "transferredResources": 1,
+                "transferBytes": 595,
+                "encodedBodyBytes": 295,
+                "elements": 2
+              },
+              {
+                "phase": "warm",
+                "status": "ready",
+                "rendered": 1,
+                "expected": 1,
+                "sizeMismatch": 0,
+                "updates": 1,
+                "errors": [],
+                "mountCommitMs": 1.4000000059604645,
+                "readyMs": 1.5999999940395355,
+                "paintOpportunityMs": 32.69999999552965,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 0.09999999403953552,
+                "updatePaintOpportunityMs": 31.599999994039536,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 2
+              }
+            ]
+          }
+        ],
+        "diagnostics": {
+          "heapBefore": 63819885,
+          "heapAfter": 64109228,
+          "longTasks": [],
+          "moduleReadyMs": 44.099999994039536
+        }
+      }
+    },
+    {
+      "round": 0,
+      "variant": "original",
+      "scenario": "one",
+      "profile": "better-raw",
+      "data": {
+        "profile": "better-raw",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "initialResources": [
+          {
+            "name": "/original/better-raw/dist/assets/index-B2-bDuNG.js",
+            "transferBytes": 708073,
+            "encodedBodyBytes": 707773
+          }
+        ],
+        "environment": {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+          "viewport": {
+            "width": 1200,
+            "height": 720
+          },
+          "devicePixelRatio": 1,
+          "hardwareConcurrency": 4,
+          "visibility": "visible",
+          "timeOrigin": 1797670212960.6
+        },
+        "repetitions": 1,
+        "warmups": 1,
+        "scenarios": [
+          {
+            "scenario": "one",
+            "samples": [
+              {
+                "phase": "first-use",
+                "status": "ready",
+                "rendered": 1,
+                "expected": 1,
+                "sizeMismatch": 0,
+                "updates": 1,
+                "errors": [],
+                "mountCommitMs": 1.6000000014901161,
+                "readyMs": 1.7000000029802322,
+                "paintOpportunityMs": 22.400000005960464,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 0.3999999985098839,
+                "updatePaintOpportunityMs": 32,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 2
+              },
+              {
+                "phase": "warm",
+                "status": "ready",
+                "rendered": 1,
+                "expected": 1,
+                "sizeMismatch": 0,
+                "updates": 1,
+                "errors": [],
+                "mountCommitMs": 0.3999999985098839,
+                "readyMs": 0.3999999985098839,
+                "paintOpportunityMs": 32.899999998509884,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 0.19999999552965164,
+                "updatePaintOpportunityMs": 32.599999994039536,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 2
+              }
+            ]
+          }
+        ],
+        "diagnostics": {
+          "heapBefore": 64891271,
+          "heapAfter": 65147413,
+          "longTasks": [],
+          "moduleReadyMs": 56.69999999552965
+        }
+      }
+    },
+    {
+      "round": 0,
+      "variant": "candidate",
+      "scenario": "one",
+      "profile": "better-raw",
+      "data": {
+        "profile": "better-raw",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "initialResources": [
+          {
+            "name": "/candidate/better-raw/dist/assets/index-CsFAtgi-.js",
+            "transferBytes": 708733,
+            "encodedBodyBytes": 708433
+          }
+        ],
+        "environment": {
+          "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+          "viewport": {
+            "width": 1200,
+            "height": 720
+          },
+          "devicePixelRatio": 1,
+          "hardwareConcurrency": 4,
+          "visibility": "visible",
+          "timeOrigin": 1797670213223.9
+        },
+        "repetitions": 1,
+        "warmups": 1,
+        "scenarios": [
+          {
+            "scenario": "one",
+            "samples": [
+              {
+                "phase": "first-use",
+                "status": "ready",
+                "rendered": 1,
+                "expected": 1,
+                "sizeMismatch": 0,
+                "updates": 1,
+                "errors": [],
+                "mountCommitMs": 1.3999999985098839,
+                "readyMs": 1.3999999985098839,
+                "paintOpportunityMs": 14.299999997019768,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 0.3999999985098839,
+                "updatePaintOpportunityMs": 31.600000001490116,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 2
+              },
+              {
+                "phase": "warm",
+                "status": "ready",
+                "rendered": 1,
+                "expected": 1,
+                "sizeMismatch": 0,
+                "updates": 1,
+                "errors": [],
+                "mountCommitMs": 0.7999999970197678,
+                "readyMs": 0.8999999985098839,
+                "paintOpportunityMs": 32.79999999701977,
+                "hydrationSource": "browser-renderToString",
+                "hydrationCommitMs": null,
+                "hydrationErrors": [],
+                "serverRendered": 0,
+                "updateCommitMs": 0.5,
+                "updatePaintOpportunityMs": 30.899999998509884,
+                "requests": 0,
+                "transferredResources": 0,
+                "transferBytes": 0,
+                "encodedBodyBytes": 0,
+                "elements": 2
+              }
+            ]
+          }
+        ],
+        "diagnostics": {
+          "heapBefore": 65931004,
+          "heapAfter": 66185607,
+          "longTasks": [],
+          "moduleReadyMs": 48.69999999552965
+        }
+      }
+    }
+  ]
+}

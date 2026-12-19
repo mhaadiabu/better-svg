@@ -1,0 +1,4735 @@
+{
+  "seed": 719,
+  "results": [
+    {
+      "round": 0,
+      "variant": "original",
+      "scenario": "contracts",
+      "profile": "better-url",
+      "data": {
+        "profile": "better-url",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "cases": [
+          {
+            "name": "accessible",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": "img",
+                "title": "Home icon",
+                "desc": "Created with Inkscape",
+                "ids": [
+                  "svg-ahci4cyo8r4-1-0"
+                ],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [
+                  "svg-ahci4cyo8r4-1-0"
+                ],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": "img",
+                "title": "Home icon",
+                "desc": "Created with Inkscape",
+                "ids": [
+                  "svg-ahci4cyo8r4-2-0"
+                ],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [
+                  "svg-ahci4cyo8r4-2-0"
+                ],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "caller-gradient",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-ahci4cyo8r4-3-0"
+                ],
+                "references": [
+                  "svg-ahci4cyo8r4-3-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "url(\"#svg-ahci4cyo8r4-3-0\")",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-ahci4cyo8r4-4-0"
+                ],
+                "references": [
+                  "svg-ahci4cyo8r4-4-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "url(\"#svg-ahci4cyo8r4-4-0\")",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "css-hierarchy",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  },
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 255)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 2
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  },
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 255)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 2
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "css-shape",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "foreign-content",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "mask-paint",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-ahci4cyo8r4-11-0"
+                ],
+                "references": [
+                  "svg-ahci4cyo8r4-11-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(255, 255, 255)",
+                    "stroke": "none",
+                    "insideMask": true
+                  },
+                  {
+                    "tag": "circle",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": true
+                  },
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(0, 0, 255)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-ahci4cyo8r4-12-0"
+                ],
+                "references": [
+                  "svg-ahci4cyo8r4-12-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(255, 255, 255)",
+                    "stroke": "none",
+                    "insideMask": true
+                  },
+                  {
+                    "tag": "circle",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": true
+                  },
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(0, 0, 255)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "paint-none",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "references",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-ahci4cyo8r4-15-0"
+                ],
+                "references": [
+                  "svg-ahci4cyo8r4-15-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "url(\"#svg-ahci4cyo8r4-15-0\")",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-ahci4cyo8r4-16-0"
+                ],
+                "references": [
+                  "svg-ahci4cyo8r4-16-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "url(\"#svg-ahci4cyo8r4-16-0\")",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          }
+        ]
+      }
+    },
+    {
+      "round": 0,
+      "variant": "candidate",
+      "scenario": "contracts",
+      "profile": "better-url",
+      "data": {
+        "profile": "better-url",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "cases": [
+          {
+            "name": "accessible",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": "img",
+                "title": "Home icon",
+                "desc": "Created with Inkscape",
+                "ids": [
+                  "svg-tg4ua6zw3ud-1-0"
+                ],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [
+                  "svg-tg4ua6zw3ud-1-0"
+                ],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": "img",
+                "title": "Home icon",
+                "desc": "Created with Inkscape",
+                "ids": [
+                  "svg-tg4ua6zw3ud-2-0"
+                ],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [
+                  "svg-tg4ua6zw3ud-2-0"
+                ],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "caller-gradient",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-tg4ua6zw3ud-3-0"
+                ],
+                "references": [
+                  "svg-tg4ua6zw3ud-3-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "url(\"#svg-tg4ua6zw3ud-3-0\")",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-tg4ua6zw3ud-4-0"
+                ],
+                "references": [
+                  "svg-tg4ua6zw3ud-4-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "url(\"#svg-tg4ua6zw3ud-4-0\")",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "css-hierarchy",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  },
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 255)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 2
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  },
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 255)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 2
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "css-shape",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "foreign-content",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "mask-paint",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-tg4ua6zw3ud-11-0"
+                ],
+                "references": [
+                  "svg-tg4ua6zw3ud-11-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(255, 255, 255)",
+                    "stroke": "none",
+                    "insideMask": true
+                  },
+                  {
+                    "tag": "circle",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": true
+                  },
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(0, 0, 255)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-tg4ua6zw3ud-12-0"
+                ],
+                "references": [
+                  "svg-tg4ua6zw3ud-12-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(255, 255, 255)",
+                    "stroke": "none",
+                    "insideMask": true
+                  },
+                  {
+                    "tag": "circle",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": true
+                  },
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(0, 0, 255)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "paint-none",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "references",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-tg4ua6zw3ud-15-0"
+                ],
+                "references": [
+                  "svg-tg4ua6zw3ud-15-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "url(\"#svg-tg4ua6zw3ud-15-0\")",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-tg4ua6zw3ud-16-0"
+                ],
+                "references": [
+                  "svg-tg4ua6zw3ud-16-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "url(\"#svg-tg4ua6zw3ud-16-0\")",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          }
+        ]
+      }
+    },
+    {
+      "round": 0,
+      "variant": "original",
+      "scenario": "contracts",
+      "profile": "better-static",
+      "data": {
+        "profile": "better-static",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "cases": [
+          {
+            "name": "accessible",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": "img",
+                "title": "Home icon",
+                "desc": "Created with Inkscape",
+                "ids": [
+                  "svg-_r_0_-0"
+                ],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [
+                  "svg-_r_0_-0"
+                ],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": "img",
+                "title": "Home icon",
+                "desc": "Created with Inkscape",
+                "ids": [
+                  "svg-_r_1_-0"
+                ],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [
+                  "svg-_r_1_-0"
+                ],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "caller-gradient",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-_r_2_-0"
+                ],
+                "references": [
+                  "svg-_r_2_-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "url(\"#svg-_r_2_-0\")",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-_r_3_-0"
+                ],
+                "references": [
+                  "svg-_r_3_-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "url(\"#svg-_r_3_-0\")",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "css-hierarchy",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  },
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 255)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 2
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  },
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 255)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 2
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "css-shape",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "foreign-content",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "mask-paint",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-_r_a_-0"
+                ],
+                "references": [
+                  "svg-_r_a_-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(255, 255, 255)",
+                    "stroke": "none",
+                    "insideMask": true
+                  },
+                  {
+                    "tag": "circle",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": true
+                  },
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(0, 0, 255)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-_r_b_-0"
+                ],
+                "references": [
+                  "svg-_r_b_-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(255, 255, 255)",
+                    "stroke": "none",
+                    "insideMask": true
+                  },
+                  {
+                    "tag": "circle",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": true
+                  },
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(0, 0, 255)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "paint-none",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "references",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-_r_e_-0"
+                ],
+                "references": [
+                  "svg-_r_e_-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "url(\"#svg-_r_e_-0\")",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-_r_f_-0"
+                ],
+                "references": [
+                  "svg-_r_f_-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "url(\"#svg-_r_f_-0\")",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          }
+        ]
+      }
+    },
+    {
+      "round": 0,
+      "variant": "candidate",
+      "scenario": "contracts",
+      "profile": "better-static",
+      "data": {
+        "profile": "better-static",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "cases": [
+          {
+            "name": "accessible",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": "img",
+                "title": "Home icon",
+                "desc": "Created with Inkscape",
+                "ids": [
+                  "svg-_r_0_-0"
+                ],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [
+                  "svg-_r_0_-0"
+                ],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": "img",
+                "title": "Home icon",
+                "desc": "Created with Inkscape",
+                "ids": [
+                  "svg-_r_1_-0"
+                ],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [
+                  "svg-_r_1_-0"
+                ],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "caller-gradient",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-_r_2_-0"
+                ],
+                "references": [
+                  "svg-_r_2_-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "url(\"#svg-_r_2_-0\")",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-_r_3_-0"
+                ],
+                "references": [
+                  "svg-_r_3_-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "url(\"#svg-_r_3_-0\")",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "css-hierarchy",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  },
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 255)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 2
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  },
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 255)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 2
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "css-shape",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "foreign-content",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "mask-paint",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-_r_a_-0"
+                ],
+                "references": [
+                  "svg-_r_a_-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(255, 255, 255)",
+                    "stroke": "none",
+                    "insideMask": true
+                  },
+                  {
+                    "tag": "circle",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": true
+                  },
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(0, 0, 255)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-_r_b_-0"
+                ],
+                "references": [
+                  "svg-_r_b_-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(255, 255, 255)",
+                    "stroke": "none",
+                    "insideMask": true
+                  },
+                  {
+                    "tag": "circle",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": true
+                  },
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(0, 0, 255)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "paint-none",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "references",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-_r_e_-0"
+                ],
+                "references": [
+                  "svg-_r_e_-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "url(\"#svg-_r_e_-0\")",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-_r_f_-0"
+                ],
+                "references": [
+                  "svg-_r_f_-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "url(\"#svg-_r_f_-0\")",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          }
+        ]
+      }
+    },
+    {
+      "round": 0,
+      "variant": "original",
+      "scenario": "contracts",
+      "profile": "better-static-content",
+      "data": {
+        "profile": "better-static-content",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "cases": [
+          {
+            "name": "accessible",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": "img",
+                "title": "Home icon",
+                "desc": "Created with Inkscape",
+                "ids": [
+                  "svg-_r_0_-0"
+                ],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [
+                  "svg-_r_0_-0"
+                ],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": "img",
+                "title": "Home icon",
+                "desc": "Created with Inkscape",
+                "ids": [
+                  "svg-_r_1_-0"
+                ],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [
+                  "svg-_r_1_-0"
+                ],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "caller-gradient",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-_r_2_-0"
+                ],
+                "references": [
+                  "svg-_r_2_-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "url(\"#svg-_r_2_-0\")",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-_r_3_-0"
+                ],
+                "references": [
+                  "svg-_r_3_-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "url(\"#svg-_r_3_-0\")",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "css-hierarchy",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  },
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 255)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 2
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  },
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 255)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 2
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "css-shape",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "foreign-content",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "mask-paint",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-_r_a_-0"
+                ],
+                "references": [
+                  "svg-_r_a_-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(255, 255, 255)",
+                    "stroke": "none",
+                    "insideMask": true
+                  },
+                  {
+                    "tag": "circle",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": true
+                  },
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(0, 0, 255)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-_r_b_-0"
+                ],
+                "references": [
+                  "svg-_r_b_-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(255, 255, 255)",
+                    "stroke": "none",
+                    "insideMask": true
+                  },
+                  {
+                    "tag": "circle",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": true
+                  },
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(0, 0, 255)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "paint-none",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "references",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-_r_e_-0"
+                ],
+                "references": [
+                  "svg-_r_e_-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "url(\"#svg-_r_e_-0\")",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-_r_f_-0"
+                ],
+                "references": [
+                  "svg-_r_f_-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "url(\"#svg-_r_f_-0\")",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          }
+        ]
+      }
+    },
+    {
+      "round": 0,
+      "variant": "candidate",
+      "scenario": "contracts",
+      "profile": "better-static-content",
+      "data": {
+        "profile": "better-static-content",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "cases": [
+          {
+            "name": "accessible",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": "img",
+                "title": "Home icon",
+                "desc": "Created with Inkscape",
+                "ids": [
+                  "svg-_r_0_-0"
+                ],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [
+                  "svg-_r_0_-0"
+                ],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": "img",
+                "title": "Home icon",
+                "desc": "Created with Inkscape",
+                "ids": [
+                  "svg-_r_1_-0"
+                ],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [
+                  "svg-_r_1_-0"
+                ],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "caller-gradient",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-_r_2_-0"
+                ],
+                "references": [
+                  "svg-_r_2_-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "url(\"#svg-_r_2_-0\")",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-_r_3_-0"
+                ],
+                "references": [
+                  "svg-_r_3_-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "url(\"#svg-_r_3_-0\")",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "css-hierarchy",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  },
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 255)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 2
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  },
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 255)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 2
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "css-shape",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "foreign-content",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "mask-paint",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-_r_a_-0"
+                ],
+                "references": [
+                  "svg-_r_a_-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(255, 255, 255)",
+                    "stroke": "none",
+                    "insideMask": true
+                  },
+                  {
+                    "tag": "circle",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": true
+                  },
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(0, 0, 255)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-_r_b_-0"
+                ],
+                "references": [
+                  "svg-_r_b_-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(255, 255, 255)",
+                    "stroke": "none",
+                    "insideMask": true
+                  },
+                  {
+                    "tag": "circle",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": true
+                  },
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(0, 0, 255)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "paint-none",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "references",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-_r_e_-0"
+                ],
+                "references": [
+                  "svg-_r_e_-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "url(\"#svg-_r_e_-0\")",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-_r_f_-0"
+                ],
+                "references": [
+                  "svg-_r_f_-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "url(\"#svg-_r_f_-0\")",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          }
+        ]
+      }
+    },
+    {
+      "round": 0,
+      "variant": "original",
+      "scenario": "contracts",
+      "profile": "better-raw",
+      "data": {
+        "profile": "better-raw",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "cases": [
+          {
+            "name": "accessible",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": "img",
+                "title": "Home icon",
+                "desc": "Created with Inkscape",
+                "ids": [
+                  "svg-tlh77l3gv7e-1-0"
+                ],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [
+                  "svg-tlh77l3gv7e-1-0"
+                ],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": "img",
+                "title": "Home icon",
+                "desc": "Created with Inkscape",
+                "ids": [
+                  "svg-tlh77l3gv7e-2-0"
+                ],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [
+                  "svg-tlh77l3gv7e-2-0"
+                ],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "caller-gradient",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-tlh77l3gv7e-3-0"
+                ],
+                "references": [
+                  "svg-tlh77l3gv7e-3-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "url(\"#svg-tlh77l3gv7e-3-0\")",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-tlh77l3gv7e-4-0"
+                ],
+                "references": [
+                  "svg-tlh77l3gv7e-4-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "url(\"#svg-tlh77l3gv7e-4-0\")",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "css-hierarchy",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  },
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 255)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 2
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  },
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 255)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 2
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "css-shape",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "foreign-content",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "mask-paint",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-tlh77l3gv7e-11-0"
+                ],
+                "references": [
+                  "svg-tlh77l3gv7e-11-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(255, 255, 255)",
+                    "stroke": "none",
+                    "insideMask": true
+                  },
+                  {
+                    "tag": "circle",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": true
+                  },
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(0, 0, 255)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-tlh77l3gv7e-12-0"
+                ],
+                "references": [
+                  "svg-tlh77l3gv7e-12-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(255, 255, 255)",
+                    "stroke": "none",
+                    "insideMask": true
+                  },
+                  {
+                    "tag": "circle",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": true
+                  },
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(0, 0, 255)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "paint-none",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "references",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-tlh77l3gv7e-15-0"
+                ],
+                "references": [
+                  "svg-tlh77l3gv7e-15-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "url(\"#svg-tlh77l3gv7e-15-0\")",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-tlh77l3gv7e-16-0"
+                ],
+                "references": [
+                  "svg-tlh77l3gv7e-16-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "url(\"#svg-tlh77l3gv7e-16-0\")",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          }
+        ]
+      }
+    },
+    {
+      "round": 0,
+      "variant": "candidate",
+      "scenario": "contracts",
+      "profile": "better-raw",
+      "data": {
+        "profile": "better-raw",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "cases": [
+          {
+            "name": "accessible",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": "img",
+                "title": "Home icon",
+                "desc": "Created with Inkscape",
+                "ids": [
+                  "svg-tr3rxv0813o-1-0"
+                ],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [
+                  "svg-tr3rxv0813o-1-0"
+                ],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": "img",
+                "title": "Home icon",
+                "desc": "Created with Inkscape",
+                "ids": [
+                  "svg-tr3rxv0813o-2-0"
+                ],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [
+                  "svg-tr3rxv0813o-2-0"
+                ],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "caller-gradient",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-tr3rxv0813o-3-0"
+                ],
+                "references": [
+                  "svg-tr3rxv0813o-3-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "url(\"#svg-tr3rxv0813o-3-0\")",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-tr3rxv0813o-4-0"
+                ],
+                "references": [
+                  "svg-tr3rxv0813o-4-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "url(\"#svg-tr3rxv0813o-4-0\")",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "css-hierarchy",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  },
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 255)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 2
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  },
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 255)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 2
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "css-shape",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "foreign-content",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "mask-paint",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-tr3rxv0813o-11-0"
+                ],
+                "references": [
+                  "svg-tr3rxv0813o-11-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(255, 255, 255)",
+                    "stroke": "none",
+                    "insideMask": true
+                  },
+                  {
+                    "tag": "circle",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": true
+                  },
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(0, 0, 255)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-tr3rxv0813o-12-0"
+                ],
+                "references": [
+                  "svg-tr3rxv0813o-12-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(255, 255, 255)",
+                    "stroke": "none",
+                    "insideMask": true
+                  },
+                  {
+                    "tag": "circle",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": true
+                  },
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(0, 0, 255)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "paint-none",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "references",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-tr3rxv0813o-15-0"
+                ],
+                "references": [
+                  "svg-tr3rxv0813o-15-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "url(\"#svg-tr3rxv0813o-15-0\")",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-tr3rxv0813o-16-0"
+                ],
+                "references": [
+                  "svg-tr3rxv0813o-16-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "url(\"#svg-tr3rxv0813o-16-0\")",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          }
+        ]
+      }
+    },
+    {
+      "round": 0,
+      "variant": "original",
+      "scenario": "contracts",
+      "profile": "better-precompiled",
+      "data": {
+        "profile": "better-precompiled",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "cases": [
+          {
+            "name": "accessible",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": "img",
+                "title": "Home icon",
+                "desc": "Created with Inkscape",
+                "ids": [
+                  "svg-v4t6kw025d-1-0"
+                ],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [
+                  "svg-v4t6kw025d-1-0"
+                ],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": "img",
+                "title": "Home icon",
+                "desc": "Created with Inkscape",
+                "ids": [
+                  "svg-v4t6kw025d-2-0"
+                ],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [
+                  "svg-v4t6kw025d-2-0"
+                ],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "caller-gradient",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-v4t6kw025d-3-0"
+                ],
+                "references": [
+                  "svg-v4t6kw025d-3-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "url(\"#svg-v4t6kw025d-3-0\")",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-v4t6kw025d-4-0"
+                ],
+                "references": [
+                  "svg-v4t6kw025d-4-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "url(\"#svg-v4t6kw025d-4-0\")",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "css-hierarchy",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  },
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 255)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 2
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  },
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 255)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 2
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "css-shape",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "foreign-content",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "mask-paint",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-v4t6kw025d-11-0"
+                ],
+                "references": [
+                  "svg-v4t6kw025d-11-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(255, 255, 255)",
+                    "stroke": "none",
+                    "insideMask": true
+                  },
+                  {
+                    "tag": "circle",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": true
+                  },
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(0, 0, 255)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-v4t6kw025d-12-0"
+                ],
+                "references": [
+                  "svg-v4t6kw025d-12-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(255, 255, 255)",
+                    "stroke": "none",
+                    "insideMask": true
+                  },
+                  {
+                    "tag": "circle",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": true
+                  },
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(0, 0, 255)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "paint-none",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "references",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-v4t6kw025d-15-0"
+                ],
+                "references": [
+                  "svg-v4t6kw025d-15-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "url(\"#svg-v4t6kw025d-15-0\")",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-v4t6kw025d-16-0"
+                ],
+                "references": [
+                  "svg-v4t6kw025d-16-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "url(\"#svg-v4t6kw025d-16-0\")",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          }
+        ]
+      }
+    },
+    {
+      "round": 0,
+      "variant": "candidate",
+      "scenario": "contracts",
+      "profile": "better-precompiled",
+      "data": {
+        "profile": "better-precompiled",
+        "fixtureHash": "23e11aeab544366a17e6a97436d27bd77462868275a0935bd928c360235ed862",
+        "experimentHash": "99e9e99929278cb308d7d4fb4923b3a2d499da47bf8ec9222844ea5291656470",
+        "cases": [
+          {
+            "name": "accessible",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": "img",
+                "title": "Home icon",
+                "desc": "Created with Inkscape",
+                "ids": [
+                  "svg-zpqa6vrhck8-1-0"
+                ],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [
+                  "svg-zpqa6vrhck8-1-0"
+                ],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": "img",
+                "title": "Home icon",
+                "desc": "Created with Inkscape",
+                "ids": [
+                  "svg-zpqa6vrhck8-2-0"
+                ],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [
+                  "svg-zpqa6vrhck8-2-0"
+                ],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "caller-gradient",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-zpqa6vrhck8-3-0"
+                ],
+                "references": [
+                  "svg-zpqa6vrhck8-3-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "url(\"#svg-zpqa6vrhck8-3-0\")",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-zpqa6vrhck8-4-0"
+                ],
+                "references": [
+                  "svg-zpqa6vrhck8-4-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "url(\"#svg-zpqa6vrhck8-4-0\")",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "css-hierarchy",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  },
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 255)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 2
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  },
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 255)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 2
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "css-shape",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "foreign-content",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "mask-paint",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-zpqa6vrhck8-11-0"
+                ],
+                "references": [
+                  "svg-zpqa6vrhck8-11-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(255, 255, 255)",
+                    "stroke": "none",
+                    "insideMask": true
+                  },
+                  {
+                    "tag": "circle",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": true
+                  },
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(0, 0, 255)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-zpqa6vrhck8-12-0"
+                ],
+                "references": [
+                  "svg-zpqa6vrhck8-12-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(255, 255, 255)",
+                    "stroke": "none",
+                    "insideMask": true
+                  },
+                  {
+                    "tag": "circle",
+                    "fill": "rgb(0, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": true
+                  },
+                  {
+                    "tag": "rect",
+                    "fill": "rgb(0, 0, 255)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "paint-none",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [],
+                "references": [],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "rgb(255, 0, 0)",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          },
+          {
+            "name": "references",
+            "status": "ready",
+            "rendered": 2,
+            "observations": [
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-zpqa6vrhck8-15-0"
+                ],
+                "references": [
+                  "svg-zpqa6vrhck8-15-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "url(\"#svg-zpqa6vrhck8-15-0\")",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              },
+              {
+                "role": null,
+                "title": null,
+                "desc": null,
+                "ids": [
+                  "svg-zpqa6vrhck8-16-0"
+                ],
+                "references": [
+                  "svg-zpqa6vrhck8-16-0"
+                ],
+                "dangling": [],
+                "labelledBy": [],
+                "danglingLabels": [],
+                "paints": [
+                  {
+                    "tag": "path",
+                    "fill": "url(\"#svg-zpqa6vrhck8-16-0\")",
+                    "stroke": "none",
+                    "insideMask": false
+                  }
+                ],
+                "foreignObjects": 0,
+                "pathsInPair": 0
+              }
+            ],
+            "duplicateIds": [],
+            "errors": []
+          }
+        ]
+      }
+    }
+  ]
+}

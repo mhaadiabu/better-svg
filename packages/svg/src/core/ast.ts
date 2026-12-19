@@ -206,11 +206,14 @@ const serializeUncachedNode = (node: SvgNode, html: boolean, cache?: RenderCache
 
   const htmlChildren = tag === "foreignobject" || (html && tag !== "svg");
   markup += ">";
-  for (const child of node.children) markup += serializeNode(child, htmlChildren, cache);
+  for (const child of node.children)
+    markup += cache
+      ? serializeNode(child, htmlChildren, cache)
+      : serializeUncachedNode(child, htmlChildren);
   return `${markup}</${node.tag}>`;
 };
 
-export const renderNode = (node: SvgNode): string => serializeNode(node, false);
+export const renderNode = (node: SvgNode): string => serializeUncachedNode(node, false);
 
 export const createSvgRenderer = () => {
   const cache: RenderCache = { svg: new WeakMap(), html: new WeakMap() };

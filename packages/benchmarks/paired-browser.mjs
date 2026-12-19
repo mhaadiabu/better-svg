@@ -95,7 +95,7 @@ for (let round = 0; round < Number(process.env.ROUNDS || 5); round++)
         for (let i = 0; i < 400; i++) {
           try {
             loaded = await evaluate(
-              `location.href === ${JSON.stringify(expectedURL)} && performance.timeOrigin !== ${previousTimeOrigin} && window.svgBenchmark?.profile === ${JSON.stringify(expectedProfile)}`,
+              `location.href === ${JSON.stringify(expectedURL)} && performance.timeOrigin !== ${previousTimeOrigin} && window.svgBenchmark?.profile === ${JSON.stringify(profile)}`,
             );
           } catch (error) {
             if (

@@ -1,0 +1,6 @@
+{
+  "fixtures": 116,
+  "passesPerFixture": 2,
+  "sharedSvgAndHtmlNode": true,
+  "equal": true
+}

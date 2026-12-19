@@ -11,6 +11,9 @@
 
 ### Changed
 
+- Reuse unchanged artwork when scoping sparse references, with less temporary serialization cache work.
+- Avoid allocating presentation caches for artwork without title or description overrides.
+- Skip asynchronous load notification work for immediately available React artwork when no matching callback is supplied.
 - Ship less JavaScript for static React imports and large precompiled icon registries.
 - Reduce memory use during Vite scans and reuse catalog results, optimized artwork, and precompiled SVGs across rebuilds.
 - Speed up serialization and repeated ID scoping by reusing unchanged artwork and cached reference locations. Changing paint alone no longer requires rescoping IDs.

@@ -61,12 +61,12 @@ export const svgViewBox = (
 type SvgContent<Style> = ParsedInlineSvg<Style>;
 
 export const createSvgPresentation = <Style = Record<string, string>>(prefix?: string) => {
-  const rendered = new WeakMap<SvgNode, string>();
+  let rendered: WeakMap<SvgNode, string> | undefined;
   const renderChild = (node: SvgNode) => {
-    let markup = rendered.get(node);
+    let markup = rendered?.get(node);
     if (markup === undefined) {
       markup = renderNode(node);
-      rendered.set(node, markup);
+      (rendered ??= new WeakMap()).set(node, markup);
     }
     return markup;
   };

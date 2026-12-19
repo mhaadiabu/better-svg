@@ -106,6 +106,8 @@ export const SVG: SvgComponent = React.forwardRef<SVGSVGElement, SvgProps>(
 
     React.useEffect(() => {
       if (!client) return;
+      if (immediate && !("error" in immediate) && !onLoadRef.current) return;
+      if (immediate && "error" in immediate && !onErrorRef.current) return;
       let active = true;
       const controller = immediate ? undefined : new AbortController();
       const resolution = controller

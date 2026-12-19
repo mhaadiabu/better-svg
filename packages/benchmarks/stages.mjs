@@ -10,6 +10,9 @@ import { summarize } from "./config.mjs";
 const server = await createServer({ configFile: false, server: { middlewareMode: true } });
 try {
   const { parseXmlSvg } = await server.ssrLoadModule("../svg/src/core/xml.ts");
+  const { renderNode } = await server.ssrLoadModule(
+    process.env.SVG_AST_MODULE ?? "../svg/src/core/ast.ts",
+  );
   const { scopeParsedSvgIds } = await server.ssrLoadModule(
     process.env.SVG_IDS_MODULE ?? "../svg/src/core/ids.ts",
   );
@@ -95,6 +98,7 @@ try {
         parseSanitize: measure(() => parseXmlSvg(markup, true)),
         scope: measure((i) => scopeParsedSvgIds(parsed, `instance-${i}`)),
         scopeSerialize: measure((i) => scopeParsedSvgIds(parsed, `instance-${i}`).innerHTML),
+        serializeUncached: measure(() => renderNode(parsed.node)),
       });
     }
   }

@@ -1,0 +1,87 @@
+{
+  "originalSource": "05aa4d3 (identical packages/svg source at 3ce299c)",
+  "candidateSource": "f19a8d6606b742c10517b144233393075253cc08",
+  "platform": "Linux-7.3.8-arch1-1-x86_64-with-glibc2.44",
+  "chromium": "Chromium 159.0.8154.58 Arch Linux",
+  "bundleSha256": {
+    "original": {
+      "better-url/dist/assets/index-DZvVJXoq.js": "1253ee3cd39fcc51e9d74673035708db7f3a12d51d4ad423f72b621a54897a68",
+      "better-static-content/dist/assets/index-BlKYU8f_.js": "9115ba3de3fcc7a775aba13bfe58c66adc68ff3cb65d17c4a619b315c4b5da3c",
+      "released-raw/dist/assets/index-CRY-a9Ge.js": "6ec7086d0b08a4528595c8d86262e4fd1f5c4109813f714df07f951aed82bed1",
+      "contracts-better-static/dist/assets/index-utV9qS42.js": "0c0d3049242859174176ea34bcc589d6d0a761b767887035386d1803de9c6843",
+      "contracts-better-raw/dist/assets/index-ClwfZ-L3.js": "dee8da3c5ab062f02186e460019fcab087a57e0d0cd01eb092a60dad25fb432c",
+      "contracts-better-static-content/dist/assets/index-F_ETv09t.js": "ae94c15630be3b335bd9c79768fafec092d09ea05f655adf8aa35b245881d96f",
+      "released-precompiled/dist/assets/index-4QIqXGk7.js": "16e91ce3852183a5ad49d64fffe847556fb5a0ad4fe7a425350db218df3a4f55",
+      "contracts-released-url/dist/assets/index-7BBy79vK.js": "fc4ed9d9f5d45936b53adf7e479f2855e2f313f53e7253d1cd46d3b65edf895d",
+      "contracts-better-precompiled/dist/assets/index-DoMbIQA2.js": "672068d4f034ed7fd4f09e42dc693d786c819f03e38a952cff8e49b3a4559b22",
+      "contracts-released-raw/dist/assets/index-DeckZPpb.js": "8e9898fd0e2fb1689bde178c1f3cbae06f7974c6eb09743f06712ddf01fe0caf",
+      "contracts-released-precompiled/dist/assets/index-DP33xs_l.js": "cc0651e9e5a514399e8851f648a9aab42bb019382201a44148cb9faaefe1df2a",
+      "better-static/dist/assets/index-fYnXH_VG.js": "2fc2dc128cf0167ae01afbf3c4e7666be032e44c2e7319a785d07cd9e49f9494",
+      "contracts-better-url/dist/assets/index-hKfZppVC.js": "eed5ff92a5180d3c7dc3c7fd14bf17974bd219a29b6daa196cae6920a178b503",
+      "released-url/dist/assets/index-BZ-QoDok.js": "6fcb6d01aaa56beb52061cd19a4cf256c79c8acd3043e66cdff6ec4e34b70818",
+      "better-raw/dist/assets/index-B2-bDuNG.js": "8c278ede81927f685331d885d2d2e974aade6a89c50ca5db5925208660a50c9b",
+      "better-precompiled/dist/assets/index-KQoH3A9t.js": "b5b62813116c00d221bf25988d272639ca60f4a377fd3d5dff5e98a6ca7ae9f7"
+    },
+    "candidate": {
+      "better-url/dist/assets/index-sJ3YsnCQ.js": "7b1f0be6a26758d231fd6758b51f61bbe00c6a72f6ff6f3385abbc6ee5ac408d",
+      "better-static-content/dist/assets/index-CsrmMpZI.js": "52e876b6b97ab4dde600aea45deab0207423eec742c51122e3bb901c0fb06cee",
+      "released-raw/dist/assets/index-CRY-a9Ge.js": "6ec7086d0b08a4528595c8d86262e4fd1f5c4109813f714df07f951aed82bed1",
+      "contracts-better-static/dist/assets/index-BKz62Hpc.js": "77a67db962dbfe41600dcc1a7f3fa171f40bff6ed9cb5706cce7067b861ec54b",
+      "contracts-better-raw/dist/assets/index-TKpJClc0.js": "ce21c1bbfa834a87813c42c46ac7abe2d46a268205835b8a86495effbc750f5e",
+      "contracts-better-static-content/dist/assets/index-CVby7KaB.js": "bf673f577a46425847659340995e95c3b1f893a65f653fb2b1c3bc59ec54bc23",
+      "released-precompiled/dist/assets/index-4QIqXGk7.js": "16e91ce3852183a5ad49d64fffe847556fb5a0ad4fe7a425350db218df3a4f55",
+      "contracts-released-url/dist/assets/index-7BBy79vK.js": "fc4ed9d9f5d45936b53adf7e479f2855e2f313f53e7253d1cd46d3b65edf895d",
+      "contracts-better-precompiled/dist/assets/index-Dp_uvwuB.js": "a2501a6f35f7c2b3ae3c96a3cd92ce544b8df98731fa5ef1d56ad020cd0ae8b6",
+      "contracts-released-raw/dist/assets/index-DeckZPpb.js": "8e9898fd0e2fb1689bde178c1f3cbae06f7974c6eb09743f06712ddf01fe0caf",
+      "contracts-released-precompiled/dist/assets/index-DP33xs_l.js": "cc0651e9e5a514399e8851f648a9aab42bb019382201a44148cb9faaefe1df2a",
+      "better-static/dist/assets/index-DP6bigBw.js": "6240a29d8fea372e808086230c4ad3a47fce0b86092688bbc5133ef39ea6f236",
+      "contracts-better-url/dist/assets/index-Cjz98yf2.js": "6dbcde0bfd6966dea8c50f6c61cdc612bde06e36e0351aa5cdf8dd246170fcd2",
+      "released-url/dist/assets/index-BZ-QoDok.js": "6fcb6d01aaa56beb52061cd19a4cf256c79c8acd3043e66cdff6ec4e34b70818",
+      "better-raw/dist/assets/index-CsFAtgi-.js": "cf078c14e9477490458bed418bda1f004a5c805ae71ec77b9a6018e8c9055d48",
+      "better-precompiled/dist/assets/index-CNAdLtOI.js": "c016793d000790b6b92c634f2b06319a9544d0da1e027539666149b549bcea07"
+    }
+  },
+  "entryScripts": {
+    "original/better-raw": {
+      "entry": "assets/index-B2-bDuNG.js",
+      "sha256": "8c278ede81927f685331d885d2d2e974aade6a89c50ca5db5925208660a50c9b"
+    },
+    "candidate/better-raw": {
+      "entry": "assets/index-CsFAtgi-.js",
+      "sha256": "cf078c14e9477490458bed418bda1f004a5c805ae71ec77b9a6018e8c9055d48"
+    },
+    "original/better-precompiled": {
+      "entry": "assets/index-KQoH3A9t.js",
+      "sha256": "b5b62813116c00d221bf25988d272639ca60f4a377fd3d5dff5e98a6ca7ae9f7"
+    },
+    "candidate/better-precompiled": {
+      "entry": "assets/index-CNAdLtOI.js",
+      "sha256": "c016793d000790b6b92c634f2b06319a9544d0da1e027539666149b549bcea07"
+    },
+    "original/better-static": {
+      "entry": "assets/index-fYnXH_VG.js",
+      "sha256": "2fc2dc128cf0167ae01afbf3c4e7666be032e44c2e7319a785d07cd9e49f9494"
+    },
+    "candidate/better-static": {
+      "entry": "assets/index-DP6bigBw.js",
+      "sha256": "6240a29d8fea372e808086230c4ad3a47fce0b86092688bbc5133ef39ea6f236"
+    },
+    "original/better-static-content": {
+      "entry": "assets/index-BlKYU8f_.js",
+      "sha256": "9115ba3de3fcc7a775aba13bfe58c66adc68ff3cb65d17c4a619b315c4b5da3c"
+    },
+    "candidate/better-static-content": {
+      "entry": "assets/index-CsrmMpZI.js",
+      "sha256": "52e876b6b97ab4dde600aea45deab0207423eec742c51122e3bb901c0fb06cee"
+    },
+    "original/better-url": {
+      "entry": "assets/index-DZvVJXoq.js",
+      "sha256": "1253ee3cd39fcc51e9d74673035708db7f3a12d51d4ad423f72b621a54897a68"
+    },
+    "candidate/better-url": {
+      "entry": "assets/index-sJ3YsnCQ.js",
+      "sha256": "7b1f0be6a26758d231fd6758b51f61bbe00c6a72f6ff6f3385abbc6ee5ac408d"
+    }
+  },
+  "unusedSnapshotAssetsExcluded": true
+}

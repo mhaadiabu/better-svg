@@ -1,0 +1,1826 @@
+[
+  {
+    "profile": "better-precompiled",
+    "scenario": "unique-100",
+    "variant": "original",
+    "durationMs": 2376.224,
+    "top": [
+      {
+        "function": "(program)",
+        "ms": 1224.311,
+        "percent": 51.52338331739769,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "ep",
+        "ms": 210.58,
+        "percent": 8.86195914189908,
+        "url": "http://127.0.0.1:4190/original/better-precompiled/dist/assets/index-KQoH3A9t.js",
+        "line": 71,
+        "column": 71,
+        "snippet": "(e,t,n,r,a,o){switch(n){case`children`:if(typeof r==`string`)t===`body`||t===`textarea`&&r===``||Zt(e,r);else if(typeof r==`number`||typeof r==`bigint`)t!==`body`&&Zt(e,``+r);else "
+      },
+      {
+        "function": "ep",
+        "ms": 196.137,
+        "percent": 8.254146073770823,
+        "url": "http://127.0.0.1:4190/original/better-precompiled/dist/assets/index-KQoH3A9t.js",
+        "line": 71,
+        "column": 71,
+        "snippet": "(e,t,n,r,a,o){switch(n){case`children`:if(typeof r==`string`)t===`body`||t===`textarea`&&r===``||Zt(e,r);else if(typeof r==`number`||typeof r==`bigint`)t!==`body`&&Zt(e,``+r);else "
+      },
+      {
+        "function": "(idle)",
+        "ms": 166.203,
+        "percent": 6.994416351320414,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "removeChild",
+        "ms": 79.689,
+        "percent": 3.3535979772950695,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "removeChild",
+        "ms": 76.142,
+        "percent": 3.2043275381445517,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "(garbage collector)",
+        "ms": 59.085,
+        "percent": 2.486508005979234,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "ep",
+        "ms": 20.255,
+        "percent": 0.852402803776075,
+        "url": "http://127.0.0.1:4190/original/better-precompiled/dist/assets/index-KQoH3A9t.js",
+        "line": 71,
+        "column": 71,
+        "snippet": "(e,t,n,r,a,o){switch(n){case`children`:if(typeof r==`string`)t===`body`||t===`textarea`&&r===``||Zt(e,r);else if(typeof r==`number`||typeof r==`bigint`)t!==`body`&&Zt(e,``+r);else "
+      },
+      {
+        "function": "appendChild",
+        "ms": 14.407,
+        "percent": 0.6062980594422075,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "appendChild",
+        "ms": 14.1,
+        "percent": 0.5933784020361716,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "Gt",
+        "ms": 10.784,
+        "percent": 0.45382926862114015,
+        "url": "http://127.0.0.1:4190/original/better-precompiled/dist/assets/index-KQoH3A9t.js",
+        "line": 89,
+        "column": 519517,
+        "snippet": "(e,t)=>{let n=e.attrs;for(let[r,i]of e.attrs.entries()){let{name:a,value:o}=i,s=a.toLowerCase()===`id`?t.get(o)??o:Bt(a,o,t);s!==o&&(n===e.attrs&&(n=n.slice()),n[r]={name:a,value:s"
+      },
+      {
+        "function": "He",
+        "ms": 10.563,
+        "percent": 0.4445287986317788,
+        "url": "http://127.0.0.1:4190/original/better-precompiled/dist/assets/index-KQoH3A9t.js",
+        "line": 71,
+        "column": 70801,
+        "snippet": "e=>e.replace(/[&<>\"]/g,Ve),Ue=e=>e.replace(/[&<>]/g,Ve),We=()=>typeof window<`u`&&typeof document<`u`&&typeof DOMParser<`u`,K=e=>{let t=[],n=`http://www.w3.org/1999/xlink`,r=!1;for"
+      },
+      {
+        "function": "createElementNS",
+        "ms": 8.716,
+        "percent": 0.3668004363225016,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "",
+        "ms": 8.57,
+        "percent": 0.3606562344290774,
+        "url": "http://127.0.0.1:4190/original/better-precompiled/dist/assets/index-KQoH3A9t.js",
+        "line": 89,
+        "column": 520688,
+        "snippet": "()=>a.children.map((t,n)=>{if(t!==e.node.children[n])return Je(t);let r=Ft.get(t);return r===void 0&&(r=Je(t),Ft.set(t,r)),r}).join(``));return o.ids=i,o},Xt=(e,t)=>{if(!t?.size)re"
+      },
+      {
+        "function": "setAttribute",
+        "ms": 8.415,
+        "percent": 0.35413328036414077,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "Gt",
+        "ms": 8.041,
+        "percent": 0.3383940234590678,
+        "url": "http://127.0.0.1:4190/original/better-precompiled/dist/assets/index-KQoH3A9t.js",
+        "line": 89,
+        "column": 519517,
+        "snippet": "(e,t)=>{let n=e.attrs;for(let[r,i]of e.attrs.entries()){let{name:a,value:o}=i,s=a.toLowerCase()===`id`?t.get(o)??o:Bt(a,o,t);s!==o&&(n===e.attrs&&(n=n.slice()),n[r]={name:a,value:s"
+      }
+    ]
+  },
+  {
+    "profile": "better-precompiled",
+    "scenario": "unique-100",
+    "variant": "previous",
+    "durationMs": 1834.765,
+    "top": [
+      {
+        "function": "(program)",
+        "ms": 1005.303,
+        "percent": 54.79192158123792,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "ep",
+        "ms": 182.289,
+        "percent": 9.935277814870023,
+        "url": "http://127.0.0.1:4190/previous/better-precompiled/dist/assets/index-CNAdLtOI.js",
+        "line": 71,
+        "column": 71,
+        "snippet": "(e,t,n,r,a,o){switch(n){case`children`:if(typeof r==`string`)t===`body`||t===`textarea`&&r===``||Zt(e,r);else if(typeof r==`number`||typeof r==`bigint`)t!==`body`&&Zt(e,``+r);else "
+      },
+      {
+        "function": "ep",
+        "ms": 149.805,
+        "percent": 8.164805847070333,
+        "url": "http://127.0.0.1:4190/previous/better-precompiled/dist/assets/index-CNAdLtOI.js",
+        "line": 71,
+        "column": 71,
+        "snippet": "(e,t,n,r,a,o){switch(n){case`children`:if(typeof r==`string`)t===`body`||t===`textarea`&&r===``||Zt(e,r);else if(typeof r==`number`||typeof r==`bigint`)t!==`body`&&Zt(e,``+r);else "
+      },
+      {
+        "function": "removeChild",
+        "ms": 68.799,
+        "percent": 3.7497445176902766,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "removeChild",
+        "ms": 50.41,
+        "percent": 2.747490823075435,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "(garbage collector)",
+        "ms": 39.44,
+        "percent": 2.1495940897063113,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "ep",
+        "ms": 19.235,
+        "percent": 1.048363141873755,
+        "url": "http://127.0.0.1:4190/previous/better-precompiled/dist/assets/index-CNAdLtOI.js",
+        "line": 71,
+        "column": 71,
+        "snippet": "(e,t,n,r,a,o){switch(n){case`children`:if(typeof r==`string`)t===`body`||t===`textarea`&&r===``||Zt(e,r);else if(typeof r==`number`||typeof r==`bigint`)t!==`body`&&Zt(e,``+r);else "
+      },
+      {
+        "function": "He",
+        "ms": 15.091,
+        "percent": 0.8225031543549174,
+        "url": "http://127.0.0.1:4190/previous/better-precompiled/dist/assets/index-CNAdLtOI.js",
+        "line": 71,
+        "column": 70801,
+        "snippet": "e=>e.replace(/[&<>\"]/g,Ve),Ue=e=>e.replace(/[&<>]/g,Ve),We=()=>typeof window<`u`&&typeof document<`u`&&typeof DOMParser<`u`,K=e=>{let t=[],n=`http://www.w3.org/1999/xlink`,r=!1;for"
+      },
+      {
+        "function": "appendChild",
+        "ms": 14.176,
+        "percent": 0.7726330074968729,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "appendChild",
+        "ms": 10.711,
+        "percent": 0.5837804841491963,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "q",
+        "ms": 8.645,
+        "percent": 0.4711775077462236,
+        "url": "http://127.0.0.1:4190/previous/better-precompiled/dist/assets/index-CNAdLtOI.js",
+        "line": 71,
+        "column": 72068,
+        "snippet": "(e,t)=>{if(e.tag===`#comment`)return`<!--${e.text??``}-->`;if(e.tag===`#text`)return Ue(e.text??``);let n=`<${e.tag}`;for(let{name:t,value:r}of e.attrs)n+=` ${t}=\"${He(r)}\"`;if(!t&"
+      },
+      {
+        "function": "",
+        "ms": 6.476,
+        "percent": 0.3529607333909247,
+        "url": "http://127.0.0.1:4190/previous/better-precompiled/dist/assets/index-CNAdLtOI.js",
+        "line": 89,
+        "column": 525598,
+        "snippet": "({src:e,name:t,fetchOptions:n,cache:r=!0,sanitize:i=!0,uniqueIds:a=!0,loading:o,fallback:s,onSvgLoad:c,onSvgError:l,...u},d)=>{let[f]=bn.useState(Ht),p=bn.useSyncExternalStore(Sn,C"
+      },
+      {
+        "function": "He",
+        "ms": 6.471,
+        "percent": 0.3526882189272195,
+        "url": "http://127.0.0.1:4190/previous/better-precompiled/dist/assets/index-CNAdLtOI.js",
+        "line": 71,
+        "column": 70801,
+        "snippet": "e=>e.replace(/[&<>\"]/g,Ve),Ue=e=>e.replace(/[&<>]/g,Ve),We=()=>typeof window<`u`&&typeof document<`u`&&typeof DOMParser<`u`,K=e=>{let t=[],n=`http://www.w3.org/1999/xlink`,r=!1;for"
+      },
+      {
+        "function": "He",
+        "ms": 6.469,
+        "percent": 0.3525792131417375,
+        "url": "http://127.0.0.1:4190/previous/better-precompiled/dist/assets/index-CNAdLtOI.js",
+        "line": 71,
+        "column": 70801,
+        "snippet": "e=>e.replace(/[&<>\"]/g,Ve),Ue=e=>e.replace(/[&<>]/g,Ve),We=()=>typeof window<`u`&&typeof document<`u`&&typeof DOMParser<`u`,K=e=>{let t=[],n=`http://www.w3.org/1999/xlink`,r=!1;for"
+      },
+      {
+        "function": "Yt",
+        "ms": 6.464,
+        "percent": 0.3523066986780323,
+        "url": "http://127.0.0.1:4190/previous/better-precompiled/dist/assets/index-CNAdLtOI.js",
+        "line": 89,
+        "column": 519528,
+        "snippet": "(e,t)=>{let n=e.attrs;for(let[r,i]of e.attrs.entries()){let{name:a,value:o}=i,s=a.toLowerCase()===`id`?t.get(o)??o:Wt(a,o,t);s!==o&&(n===e.attrs&&(n=n.slice()),n[r]={name:a,value:s"
+      },
+      {
+        "function": "createElementNS",
+        "ms": 5.521,
+        "percent": 0.3009104708232389,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      }
+    ]
+  },
+  {
+    "profile": "better-precompiled",
+    "scenario": "unique-100",
+    "variant": "candidate",
+    "durationMs": 1820.7,
+    "top": [
+      {
+        "function": "(program)",
+        "ms": 866.931,
+        "percent": 47.615257867853025,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "ep",
+        "ms": 185.332,
+        "percent": 10.179161860822761,
+        "url": "http://127.0.0.1:4190/candidate/better-precompiled/dist/assets/index-CU8Fjht-.js",
+        "line": 71,
+        "column": 71,
+        "snippet": "(e,t,n,r,a,o){switch(n){case`children`:if(typeof r==`string`)t===`body`||t===`textarea`&&r===``||Zt(e,r);else if(typeof r==`number`||typeof r==`bigint`)t!==`body`&&Zt(e,``+r);else "
+      },
+      {
+        "function": "ep",
+        "ms": 153.731,
+        "percent": 8.443510737628385,
+        "url": "http://127.0.0.1:4190/candidate/better-precompiled/dist/assets/index-CU8Fjht-.js",
+        "line": 71,
+        "column": 71,
+        "snippet": "(e,t,n,r,a,o){switch(n){case`children`:if(typeof r==`string`)t===`body`||t===`textarea`&&r===``||Zt(e,r);else if(typeof r==`number`||typeof r==`bigint`)t!==`body`&&Zt(e,``+r);else "
+      },
+      {
+        "function": "(idle)",
+        "ms": 123.863,
+        "percent": 6.803042785741748,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "removeChild",
+        "ms": 77.507,
+        "percent": 4.256989070137859,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "removeChild",
+        "ms": 65.374,
+        "percent": 3.5905970231229745,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "(garbage collector)",
+        "ms": 42.544,
+        "percent": 2.336683693085077,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "ep",
+        "ms": 16.138,
+        "percent": 0.8863623880924919,
+        "url": "http://127.0.0.1:4190/candidate/better-precompiled/dist/assets/index-CU8Fjht-.js",
+        "line": 71,
+        "column": 71,
+        "snippet": "(e,t,n,r,a,o){switch(n){case`children`:if(typeof r==`string`)t===`body`||t===`textarea`&&r===``||Zt(e,r);else if(typeof r==`number`||typeof r==`bigint`)t!==`body`&&Zt(e,``+r);else "
+      },
+      {
+        "function": "appendChild",
+        "ms": 15.061,
+        "percent": 0.8272093150985884,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "appendChild",
+        "ms": 11.803,
+        "percent": 0.6482671499972538,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "He",
+        "ms": 10.757,
+        "percent": 0.5908167188444005,
+        "url": "http://127.0.0.1:4190/candidate/better-precompiled/dist/assets/index-CU8Fjht-.js",
+        "line": 71,
+        "column": 70801,
+        "snippet": "e=>e.replace(/[&<>\"]/g,Ve),Ue=e=>e.replace(/[&<>]/g,Ve),We=()=>typeof window<`u`&&typeof document<`u`&&typeof DOMParser<`u`,K=e=>{let t=[],n=`http://www.w3.org/1999/xlink`,r=!1;for"
+      },
+      {
+        "function": "Jt",
+        "ms": 10.674,
+        "percent": 0.5862580326248147,
+        "url": "http://127.0.0.1:4190/candidate/better-precompiled/dist/assets/index-CU8Fjht-.js",
+        "line": 89,
+        "column": 519528,
+        "snippet": "(e,t)=>{let n=e.attrs;for(let[r,i]of e.attrs.entries()){let{name:a,value:o}=i,s=a.toLowerCase()===`id`?t.get(o)??o:Ut(a,o,t);s!==o&&(n===e.attrs&&(n=n.slice()),n[r]={name:a,value:s"
+      },
+      {
+        "function": "Jt",
+        "ms": 9.631,
+        "percent": 0.5289723732630307,
+        "url": "http://127.0.0.1:4190/candidate/better-precompiled/dist/assets/index-CU8Fjht-.js",
+        "line": 89,
+        "column": 519528,
+        "snippet": "(e,t)=>{let n=e.attrs;for(let[r,i]of e.attrs.entries()){let{name:a,value:o}=i,s=a.toLowerCase()===`id`?t.get(o)??o:Ut(a,o,t);s!==o&&(n===e.attrs&&(n=n.slice()),n[r]={name:a,value:s"
+      },
+      {
+        "function": "",
+        "ms": 8.612,
+        "percent": 0.47300488822980175,
+        "url": "http://127.0.0.1:4190/candidate/better-precompiled/dist/assets/index-CU8Fjht-.js",
+        "line": 89,
+        "column": 520781,
+        "snippet": "()=>a.children.map((t,n)=>{if(t!==e.node.children[n])return J(t);let r=Rt.get(t);return r===void 0&&(r=J(t),Rt.set(t,r)),r}).join(``));return o.ids=i,o},$t=(e,t)=>{if(!t?.size)retu"
+      },
+      {
+        "function": "He",
+        "ms": 8.587,
+        "percent": 0.47163178997089034,
+        "url": "http://127.0.0.1:4190/candidate/better-precompiled/dist/assets/index-CU8Fjht-.js",
+        "line": 71,
+        "column": 70801,
+        "snippet": "e=>e.replace(/[&<>\"]/g,Ve),Ue=e=>e.replace(/[&<>]/g,Ve),We=()=>typeof window<`u`&&typeof document<`u`&&typeof DOMParser<`u`,K=e=>{let t=[],n=`http://www.w3.org/1999/xlink`,r=!1;for"
+      },
+      {
+        "function": "removeChild",
+        "ms": 6.486,
+        "percent": 0.3562366122919756,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      }
+    ]
+  },
+  {
+    "profile": "better-precompiled",
+    "scenario": "repeated-1000",
+    "variant": "original",
+    "durationMs": 2156.646,
+    "top": [
+      {
+        "function": "(program)",
+        "ms": 823.958,
+        "percent": 38.20552839919023,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "ep",
+        "ms": 143.301,
+        "percent": 6.644623178769256,
+        "url": "http://127.0.0.1:4190/original/better-precompiled/dist/assets/index-KQoH3A9t.js",
+        "line": 71,
+        "column": 71,
+        "snippet": "(e,t,n,r,a,o){switch(n){case`children`:if(typeof r==`string`)t===`body`||t===`textarea`&&r===``||Zt(e,r);else if(typeof r==`number`||typeof r==`bigint`)t!==`body`&&Zt(e,``+r);else "
+      },
+      {
+        "function": "ep",
+        "ms": 138.254,
+        "percent": 6.410602389080081,
+        "url": "http://127.0.0.1:4190/original/better-precompiled/dist/assets/index-KQoH3A9t.js",
+        "line": 71,
+        "column": 71,
+        "snippet": "(e,t,n,r,a,o){switch(n){case`children`:if(typeof r==`string`)t===`body`||t===`textarea`&&r===``||Zt(e,r);else if(typeof r==`number`||typeof r==`bigint`)t!==`body`&&Zt(e,``+r);else "
+      },
+      {
+        "function": "(garbage collector)",
+        "ms": 57.913,
+        "percent": 2.6853271236911387,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "removeChild",
+        "ms": 37.864,
+        "percent": 1.755689158072303,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "_n",
+        "ms": 36.372,
+        "percent": 1.686507660506175,
+        "url": "http://127.0.0.1:4190/original/better-precompiled/dist/assets/index-KQoH3A9t.js",
+        "line": 89,
+        "column": 524477,
+        "snippet": "(e,{size:t,width:n,height:r,title:i,desc:a,className:o,style:s,fill:c,stroke:l,...u},d,f)=>{let[p]=gn.useState(()=>mn(f)),m=gn.useMemo(()=>e?p(Jt(un(e,{fill:c,stroke:l}),u.id),{tit"
+      },
+      {
+        "function": "",
+        "ms": 30.19,
+        "percent": 1.3998588549071105,
+        "url": "http://127.0.0.1:4190/original/better-precompiled/dist/assets/index-KQoH3A9t.js",
+        "line": 89,
+        "column": 525556,
+        "snippet": "({src:e,name:t,fetchOptions:n,cache:r=!0,sanitize:i=!0,uniqueIds:a=!0,loading:o,fallback:s,onSvgLoad:c,onSvgError:l,...u},d)=>{let[f]=gn.useState(Rt),p=gn.useSyncExternalStore(vn,y"
+      },
+      {
+        "function": "_n",
+        "ms": 28.833,
+        "percent": 1.336937077295022,
+        "url": "http://127.0.0.1:4190/original/better-precompiled/dist/assets/index-KQoH3A9t.js",
+        "line": 89,
+        "column": 524477,
+        "snippet": "(e,{size:t,width:n,height:r,title:i,desc:a,className:o,style:s,fill:c,stroke:l,...u},d,f)=>{let[p]=gn.useState(()=>mn(f)),m=gn.useMemo(()=>e?p(Jt(un(e,{fill:c,stroke:l}),u.id),{tit"
+      },
+      {
+        "function": "setAttribute",
+        "ms": 25.442,
+        "percent": 1.1797021857087346,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "removeChild",
+        "ms": 23.82,
+        "percent": 1.104492809668346,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "",
+        "ms": 23.689,
+        "percent": 1.0984185628981298,
+        "url": "http://127.0.0.1:4190/original/better-precompiled/dist/assets/index-KQoH3A9t.js",
+        "line": 89,
+        "column": 525556,
+        "snippet": "({src:e,name:t,fetchOptions:n,cache:r=!0,sanitize:i=!0,uniqueIds:a=!0,loading:o,fallback:s,onSvgLoad:c,onSvgError:l,...u},d)=>{let[f]=gn.useState(Rt),p=gn.useSyncExternalStore(vn,y"
+      },
+      {
+        "function": "setAttribute",
+        "ms": 23.523,
+        "percent": 1.0907214257694586,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "setAttribute",
+        "ms": 23.496,
+        "percent": 1.0894694817786508,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "getBoundingClientRect",
+        "ms": 22.634,
+        "percent": 1.049500010664708,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "El",
+        "ms": 19.37,
+        "percent": 0.8981538926648137,
+        "url": "http://127.0.0.1:4190/original/better-precompiled/dist/assets/index-KQoH3A9t.js",
+        "line": 70,
+        "column": 97275,
+        "snippet": "(e){a:for(;;){for(;e.sibling===null;){if(e.return===null||Tl(e.return))return null;e=e.return}for(e.sibling.return=e.return,e=e.sibling;e.tag!==5&&e.tag!==6&&e.tag!==18;){if(e.tag="
+      },
+      {
+        "function": "_n",
+        "ms": 18.432,
+        "percent": 0.8546604310582265,
+        "url": "http://127.0.0.1:4190/original/better-precompiled/dist/assets/index-KQoH3A9t.js",
+        "line": 89,
+        "column": 524477,
+        "snippet": "(e,{size:t,width:n,height:r,title:i,desc:a,className:o,style:s,fill:c,stroke:l,...u},d,f)=>{let[p]=gn.useState(()=>mn(f)),m=gn.useMemo(()=>e?p(Jt(un(e,{fill:c,stroke:l}),u.id),{tit"
+      }
+    ]
+  },
+  {
+    "profile": "better-precompiled",
+    "scenario": "repeated-1000",
+    "variant": "previous",
+    "durationMs": 2461.205,
+    "top": [
+      {
+        "function": "(program)",
+        "ms": 760.776,
+        "percent": 30.910712435575256,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "ep",
+        "ms": 190.021,
+        "percent": 7.72064903167351,
+        "url": "http://127.0.0.1:4190/previous/better-precompiled/dist/assets/index-CNAdLtOI.js",
+        "line": 71,
+        "column": 71,
+        "snippet": "(e,t,n,r,a,o){switch(n){case`children`:if(typeof r==`string`)t===`body`||t===`textarea`&&r===``||Zt(e,r);else if(typeof r==`number`||typeof r==`bigint`)t!==`body`&&Zt(e,``+r);else "
+      },
+      {
+        "function": "ep",
+        "ms": 156.315,
+        "percent": 6.35115725833484,
+        "url": "http://127.0.0.1:4190/previous/better-precompiled/dist/assets/index-CNAdLtOI.js",
+        "line": 71,
+        "column": 71,
+        "snippet": "(e,t,n,r,a,o){switch(n){case`children`:if(typeof r==`string`)t===`body`||t===`textarea`&&r===``||Zt(e,r);else if(typeof r==`number`||typeof r==`bigint`)t!==`body`&&Zt(e,``+r);else "
+      },
+      {
+        "function": "(idle)",
+        "ms": 132.069,
+        "percent": 5.3660300543839305,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "(garbage collector)",
+        "ms": 92.742,
+        "percent": 3.7681542171416034,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "removeChild",
+        "ms": 43.215,
+        "percent": 1.7558472374304457,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "",
+        "ms": 36.958,
+        "percent": 1.5016221728787322,
+        "url": "http://127.0.0.1:4190/previous/better-precompiled/dist/assets/index-CNAdLtOI.js",
+        "line": 89,
+        "column": 525598,
+        "snippet": "({src:e,name:t,fetchOptions:n,cache:r=!0,sanitize:i=!0,uniqueIds:a=!0,loading:o,fallback:s,onSvgLoad:c,onSvgError:l,...u},d)=>{let[f]=bn.useState(Ht),p=bn.useSyncExternalStore(Sn,C"
+      },
+      {
+        "function": "xn",
+        "ms": 36.502,
+        "percent": 1.4830946629801256,
+        "url": "http://127.0.0.1:4190/previous/better-precompiled/dist/assets/index-CNAdLtOI.js",
+        "line": 89,
+        "column": 524519,
+        "snippet": "(e,{size:t,width:n,height:r,title:i,desc:a,className:o,style:s,fill:c,stroke:l,...u},d,f)=>{let[p]=bn.useState(()=>vn(f)),m=bn.useMemo(()=>e?p(Qt(mn(e,{fill:c,stroke:l}),u.id),{tit"
+      },
+      {
+        "function": "setAttribute",
+        "ms": 36.482,
+        "percent": 1.4822820528968534,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "removeChild",
+        "ms": 36.175,
+        "percent": 1.4698084881186246,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "getBoundingClientRect",
+        "ms": 35.124,
+        "percent": 1.4271058282426698,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "xn",
+        "ms": 34.34,
+        "percent": 1.3952515129783989,
+        "url": "http://127.0.0.1:4190/previous/better-precompiled/dist/assets/index-CNAdLtOI.js",
+        "line": 89,
+        "column": 524519,
+        "snippet": "(e,{size:t,width:n,height:r,title:i,desc:a,className:o,style:s,fill:c,stroke:l,...u},d,f)=>{let[p]=bn.useState(()=>vn(f)),m=bn.useMemo(()=>e?p(Qt(mn(e,{fill:c,stroke:l}),u.id),{tit"
+      },
+      {
+        "function": "createElementNS",
+        "ms": 31.235,
+        "percent": 1.2690937975503869,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "",
+        "ms": 30.946,
+        "percent": 1.2573515818471033,
+        "url": "http://127.0.0.1:4190/previous/better-precompiled/dist/assets/index-CNAdLtOI.js",
+        "line": 89,
+        "column": 525598,
+        "snippet": "({src:e,name:t,fetchOptions:n,cache:r=!0,sanitize:i=!0,uniqueIds:a=!0,loading:o,fallback:s,onSvgLoad:c,onSvgError:l,...u},d)=>{let[f]=bn.useState(Ht),p=bn.useSyncExternalStore(Sn,C"
+      },
+      {
+        "function": "xn",
+        "ms": 28.904,
+        "percent": 1.1743840923450097,
+        "url": "http://127.0.0.1:4190/previous/better-precompiled/dist/assets/index-CNAdLtOI.js",
+        "line": 89,
+        "column": 524519,
+        "snippet": "(e,{size:t,width:n,height:r,title:i,desc:a,className:o,style:s,fill:c,stroke:l,...u},d,f)=>{let[p]=bn.useState(()=>vn(f)),m=bn.useMemo(()=>e?p(Qt(mn(e,{fill:c,stroke:l}),u.id),{tit"
+      },
+      {
+        "function": "createElementNS",
+        "ms": 25.992,
+        "percent": 1.0560680642205749,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      }
+    ]
+  },
+  {
+    "profile": "better-precompiled",
+    "scenario": "repeated-1000",
+    "variant": "candidate",
+    "durationMs": 2386.17,
+    "top": [
+      {
+        "function": "(program)",
+        "ms": 845.836,
+        "percent": 35.447432496427325,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "ep",
+        "ms": 177.81,
+        "percent": 7.451690365732534,
+        "url": "http://127.0.0.1:4190/candidate/better-precompiled/dist/assets/index-CU8Fjht-.js",
+        "line": 71,
+        "column": 71,
+        "snippet": "(e,t,n,r,a,o){switch(n){case`children`:if(typeof r==`string`)t===`body`||t===`textarea`&&r===``||Zt(e,r);else if(typeof r==`number`||typeof r==`bigint`)t!==`body`&&Zt(e,``+r);else "
+      },
+      {
+        "function": "ep",
+        "ms": 134.072,
+        "percent": 5.618711156371926,
+        "url": "http://127.0.0.1:4190/candidate/better-precompiled/dist/assets/index-CU8Fjht-.js",
+        "line": 71,
+        "column": 71,
+        "snippet": "(e,t,n,r,a,o){switch(n){case`children`:if(typeof r==`string`)t===`body`||t===`textarea`&&r===``||Zt(e,r);else if(typeof r==`number`||typeof r==`bigint`)t!==`body`&&Zt(e,``+r);else "
+      },
+      {
+        "function": "(garbage collector)",
+        "ms": 68.236,
+        "percent": 2.8596453731293248,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "(idle)",
+        "ms": 48.924,
+        "percent": 2.050314939840833,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "bn",
+        "ms": 45.336,
+        "percent": 1.899948452960183,
+        "url": "http://127.0.0.1:4190/candidate/better-precompiled/dist/assets/index-CU8Fjht-.js",
+        "line": 89,
+        "column": 524572,
+        "snippet": "(e,{size:t,width:n,height:r,title:i,desc:a,className:o,style:s,fill:c,stroke:l,...u},d,f)=>{let[p]=yn.useState(()=>_n(f)),m=yn.useMemo(()=>e?p(Zt(pn(e,{fill:c,stroke:l}),u.id),{tit"
+      },
+      {
+        "function": "removeChild",
+        "ms": 37.303,
+        "percent": 1.5633001839768332,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "setAttribute",
+        "ms": 34.515,
+        "percent": 1.4464602270584241,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "bn",
+        "ms": 32.697,
+        "percent": 1.3702711877192322,
+        "url": "http://127.0.0.1:4190/candidate/better-precompiled/dist/assets/index-CU8Fjht-.js",
+        "line": 89,
+        "column": 524572,
+        "snippet": "(e,{size:t,width:n,height:r,title:i,desc:a,className:o,style:s,fill:c,stroke:l,...u},d,f)=>{let[p]=yn.useState(()=>_n(f)),m=yn.useMemo(()=>e?p(Zt(pn(e,{fill:c,stroke:l}),u.id),{tit"
+      },
+      {
+        "function": "",
+        "ms": 30.963,
+        "percent": 1.2976024340260752,
+        "url": "http://127.0.0.1:4190/candidate/better-precompiled/dist/assets/index-CU8Fjht-.js",
+        "line": 89,
+        "column": 525651,
+        "snippet": "({src:e,name:t,fetchOptions:n,cache:r=!0,sanitize:i=!0,uniqueIds:a=!0,loading:o,fallback:s,onSvgLoad:c,onSvgError:l,...u},d)=>{let[f]=yn.useState(Vt),p=yn.useSyncExternalStore(xn,S"
+      },
+      {
+        "function": "bn",
+        "ms": 30.833,
+        "percent": 1.2921543729072111,
+        "url": "http://127.0.0.1:4190/candidate/better-precompiled/dist/assets/index-CU8Fjht-.js",
+        "line": 89,
+        "column": 524572,
+        "snippet": "(e,{size:t,width:n,height:r,title:i,desc:a,className:o,style:s,fill:c,stroke:l,...u},d,f)=>{let[p]=yn.useState(()=>_n(f)),m=yn.useMemo(()=>e?p(Zt(pn(e,{fill:c,stroke:l}),u.id),{tit"
+      },
+      {
+        "function": "removeChild",
+        "ms": 30.654,
+        "percent": 1.2846528118281597,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "ep",
+        "ms": 28.156,
+        "percent": 1.179966222021063,
+        "url": "http://127.0.0.1:4190/candidate/better-precompiled/dist/assets/index-CU8Fjht-.js",
+        "line": 71,
+        "column": 71,
+        "snippet": "(e,t,n,r,a,o){switch(n){case`children`:if(typeof r==`string`)t===`body`||t===`textarea`&&r===``||Zt(e,r);else if(typeof r==`number`||typeof r==`bigint`)t!==`body`&&Zt(e,``+r);else "
+      },
+      {
+        "function": "",
+        "ms": 27.48,
+        "percent": 1.1516363042029696,
+        "url": "http://127.0.0.1:4190/candidate/better-precompiled/dist/assets/index-CU8Fjht-.js",
+        "line": 89,
+        "column": 525651,
+        "snippet": "({src:e,name:t,fetchOptions:n,cache:r=!0,sanitize:i=!0,uniqueIds:a=!0,loading:o,fallback:s,onSvgLoad:c,onSvgError:l,...u},d)=>{let[f]=yn.useState(Vt),p=yn.useSyncExternalStore(xn,S"
+      },
+      {
+        "function": "setAttribute",
+        "ms": 26.943,
+        "percent": 1.1291316209658155,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "getBoundingClientRect",
+        "ms": 25.969,
+        "percent": 1.0883130707367874,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      }
+    ]
+  },
+  {
+    "profile": "better-raw",
+    "scenario": "unique-100",
+    "variant": "original",
+    "durationMs": 2184.612,
+    "top": [
+      {
+        "function": "(program)",
+        "ms": 998.676,
+        "percent": 45.71411307820336,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "ep",
+        "ms": 206.232,
+        "percent": 9.440211808778859,
+        "url": "http://127.0.0.1:4190/original/better-raw/dist/assets/index-B2-bDuNG.js",
+        "line": 71,
+        "column": 71,
+        "snippet": "(e,t,n,r,a,o){switch(n){case`children`:if(typeof r==`string`)t===`body`||t===`textarea`&&r===``||Zt(e,r);else if(typeof r==`number`||typeof r==`bigint`)t!==`body`&&Zt(e,``+r);else "
+      },
+      {
+        "function": "(idle)",
+        "ms": 186.666,
+        "percent": 8.544583660622573,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "ep",
+        "ms": 176.151,
+        "percent": 8.06326249237851,
+        "url": "http://127.0.0.1:4190/original/better-raw/dist/assets/index-B2-bDuNG.js",
+        "line": 71,
+        "column": 71,
+        "snippet": "(e,t,n,r,a,o){switch(n){case`children`:if(typeof r==`string`)t===`body`||t===`textarea`&&r===``||Zt(e,r);else if(typeof r==`number`||typeof r==`bigint`)t!==`body`&&Zt(e,``+r);else "
+      },
+      {
+        "function": "removeChild",
+        "ms": 67.875,
+        "percent": 3.106959038950624,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "removeChild",
+        "ms": 66.032,
+        "percent": 3.0225962321913458,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "(garbage collector)",
+        "ms": 65.552,
+        "percent": 3.0006243671645123,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "parseFromString",
+        "ms": 28.327,
+        "percent": 1.2966604596147966,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "appendChild",
+        "ms": 17.28,
+        "percent": 0.790987140965993,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "appendChild",
+        "ms": 15.064,
+        "percent": 0.6895503640921133,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "ep",
+        "ms": 14.717,
+        "percent": 0.6736665366664653,
+        "url": "http://127.0.0.1:4190/original/better-raw/dist/assets/index-B2-bDuNG.js",
+        "line": 71,
+        "column": 71,
+        "snippet": "(e,t,n,r,a,o){switch(n){case`children`:if(typeof r==`string`)t===`body`||t===`textarea`&&r===``||Zt(e,r);else if(typeof r==`number`||typeof r==`bigint`)t!==`body`&&Zt(e,``+r);else "
+      },
+      {
+        "function": "Gt",
+        "ms": 10.996,
+        "percent": 0.5033388079897025,
+        "url": "http://127.0.0.1:4190/original/better-raw/dist/assets/index-B2-bDuNG.js",
+        "line": 81,
+        "column": 204238,
+        "snippet": "(e,t)=>{let n=e.attrs;for(let[r,i]of e.attrs.entries()){let{name:a,value:o}=i,s=a.toLowerCase()===`id`?t.get(o)??o:Bt(a,o,t);s!==o&&(n===e.attrs&&(n=n.slice()),n[r]={name:a,value:s"
+      },
+      {
+        "function": "q",
+        "ms": 8.592,
+        "percent": 0.3932963839803132,
+        "url": "http://127.0.0.1:4190/original/better-raw/dist/assets/index-B2-bDuNG.js",
+        "line": 71,
+        "column": 72068,
+        "snippet": "(e,t)=>{if(e.tag===`#comment`)return`<!--${e.text??``}-->`;if(e.tag===`#text`)return Ue(e.text??``);let n=`<${e.tag}`;for(let{name:t,value:r}of e.attrs)n+=` ${t}=\"${He(r)}\"`;if(!t&"
+      },
+      {
+        "function": "",
+        "ms": 7.512,
+        "percent": 0.3438596876699387,
+        "url": "http://127.0.0.1:4190/original/better-raw/dist/assets/index-B2-bDuNG.js",
+        "line": 81,
+        "column": 205409,
+        "snippet": "()=>a.children.map((t,n)=>{if(t!==e.node.children[n])return Je(t);let r=Ft.get(t);return r===void 0&&(r=Je(t),Ft.set(t,r)),r}).join(``));return o.ids=i,o},Xt=(e,t)=>{if(!t?.size)re"
+      },
+      {
+        "function": "",
+        "ms": 7.496,
+        "percent": 0.34312729216904425,
+        "url": "http://127.0.0.1:4190/original/better-raw/dist/assets/index-B2-bDuNG.js",
+        "line": 81,
+        "column": 205409,
+        "snippet": "()=>a.children.map((t,n)=>{if(t!==e.node.children[n])return Je(t);let r=Ft.get(t);return r===void 0&&(r=Je(t),Ft.set(t,r)),r}).join(``));return o.ids=i,o},Xt=(e,t)=>{if(!t?.size)re"
+      },
+      {
+        "function": "He",
+        "ms": 6.471,
+        "percent": 0.29620820539299425,
+        "url": "http://127.0.0.1:4190/original/better-raw/dist/assets/index-B2-bDuNG.js",
+        "line": 71,
+        "column": 70801,
+        "snippet": "e=>e.replace(/[&<>\"]/g,Ve),Ue=e=>e.replace(/[&<>]/g,Ve),We=()=>typeof window<`u`&&typeof document<`u`&&typeof DOMParser<`u`,K=e=>{let t=[],n=`http://www.w3.org/1999/xlink`,r=!1;for"
+      }
+    ]
+  },
+  {
+    "profile": "better-raw",
+    "scenario": "unique-100",
+    "variant": "previous",
+    "durationMs": 2008.383,
+    "top": [
+      {
+        "function": "(program)",
+        "ms": 1094.963,
+        "percent": 54.519630966802644,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "ep",
+        "ms": 181.996,
+        "percent": 9.061817392399757,
+        "url": "http://127.0.0.1:4190/previous/better-raw/dist/assets/index-CsFAtgi-.js",
+        "line": 71,
+        "column": 71,
+        "snippet": "(e,t,n,r,a,o){switch(n){case`children`:if(typeof r==`string`)t===`body`||t===`textarea`&&r===``||Zt(e,r);else if(typeof r==`number`||typeof r==`bigint`)t!==`body`&&Zt(e,``+r);else "
+      },
+      {
+        "function": "ep",
+        "ms": 158.808,
+        "percent": 7.907256733401946,
+        "url": "http://127.0.0.1:4190/previous/better-raw/dist/assets/index-CsFAtgi-.js",
+        "line": 71,
+        "column": 71,
+        "snippet": "(e,t,n,r,a,o){switch(n){case`children`:if(typeof r==`string`)t===`body`||t===`textarea`&&r===``||Zt(e,r);else if(typeof r==`number`||typeof r==`bigint`)t!==`body`&&Zt(e,``+r);else "
+      },
+      {
+        "function": "removeChild",
+        "ms": 59.966,
+        "percent": 2.985785081829512,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "removeChild",
+        "ms": 52.513,
+        "percent": 2.6146905246658627,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "(garbage collector)",
+        "ms": 32.014,
+        "percent": 1.5940186707415867,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "parseFromString",
+        "ms": 31.616,
+        "percent": 1.5742017334343101,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "ep",
+        "ms": 17.312,
+        "percent": 0.8619869815667629,
+        "url": "http://127.0.0.1:4190/previous/better-raw/dist/assets/index-CsFAtgi-.js",
+        "line": 71,
+        "column": 71,
+        "snippet": "(e,t,n,r,a,o){switch(n){case`children`:if(typeof r==`string`)t===`body`||t===`textarea`&&r===``||Zt(e,r);else if(typeof r==`number`||typeof r==`bigint`)t!==`body`&&Zt(e,``+r);else "
+      },
+      {
+        "function": "appendChild",
+        "ms": 13.976,
+        "percent": 0.6958832055439625,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "appendChild",
+        "ms": 12.943,
+        "percent": 0.6444487928846241,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "Yt",
+        "ms": 11.812,
+        "percent": 0.5881348328481171,
+        "url": "http://127.0.0.1:4190/previous/better-raw/dist/assets/index-CsFAtgi-.js",
+        "line": 81,
+        "column": 204249,
+        "snippet": "(e,t)=>{let n=e.attrs;for(let[r,i]of e.attrs.entries()){let{name:a,value:o}=i,s=a.toLowerCase()===`id`?t.get(o)??o:Wt(a,o,t);s!==o&&(n===e.attrs&&(n=n.slice()),n[r]={name:a,value:s"
+      },
+      {
+        "function": "Yt",
+        "ms": 8.604,
+        "percent": 0.4284043431954961,
+        "url": "http://127.0.0.1:4190/previous/better-raw/dist/assets/index-CsFAtgi-.js",
+        "line": 81,
+        "column": 204249,
+        "snippet": "(e,t)=>{let n=e.attrs;for(let[r,i]of e.attrs.entries()){let{name:a,value:o}=i,s=a.toLowerCase()===`id`?t.get(o)??o:Wt(a,o,t);s!==o&&(n===e.attrs&&(n=n.slice()),n[r]={name:a,value:s"
+      },
+      {
+        "function": "He",
+        "ms": 8.536,
+        "percent": 0.4250185348113383,
+        "url": "http://127.0.0.1:4190/previous/better-raw/dist/assets/index-CsFAtgi-.js",
+        "line": 71,
+        "column": 70801,
+        "snippet": "e=>e.replace(/[&<>\"]/g,Ve),Ue=e=>e.replace(/[&<>]/g,Ve),We=()=>typeof window<`u`&&typeof document<`u`&&typeof DOMParser<`u`,K=e=>{let t=[],n=`http://www.w3.org/1999/xlink`,r=!1;for"
+      },
+      {
+        "function": "q",
+        "ms": 7.546,
+        "percent": 0.37572514804198204,
+        "url": "http://127.0.0.1:4190/previous/better-raw/dist/assets/index-CsFAtgi-.js",
+        "line": 71,
+        "column": 72068,
+        "snippet": "(e,t)=>{if(e.tag===`#comment`)return`<!--${e.text??``}-->`;if(e.tag===`#text`)return Ue(e.text??``);let n=`<${e.tag}`;for(let{name:t,value:r}of e.attrs)n+=` ${t}=\"${He(r)}\"`;if(!t&"
+      },
+      {
+        "function": "Yt",
+        "ms": 7.527,
+        "percent": 0.3747791133464085,
+        "url": "http://127.0.0.1:4190/previous/better-raw/dist/assets/index-CsFAtgi-.js",
+        "line": 81,
+        "column": 204249,
+        "snippet": "(e,t)=>{let n=e.attrs;for(let[r,i]of e.attrs.entries()){let{name:a,value:o}=i,s=a.toLowerCase()===`id`?t.get(o)??o:Wt(a,o,t);s!==o&&(n===e.attrs&&(n=n.slice()),n[r]={name:a,value:s"
+      },
+      {
+        "function": "xn",
+        "ms": 7.52,
+        "percent": 0.3744305742480393,
+        "url": "http://127.0.0.1:4190/previous/better-raw/dist/assets/index-CsFAtgi-.js",
+        "line": 81,
+        "column": 209240,
+        "snippet": "(e,{size:t,width:n,height:r,title:i,desc:a,className:o,style:s,fill:c,stroke:l,...u},d,f)=>{let[p]=bn.useState(()=>vn(f)),m=bn.useMemo(()=>e?p(Qt(mn(e,{fill:c,stroke:l}),u.id),{tit"
+      }
+    ]
+  },
+  {
+    "profile": "better-raw",
+    "scenario": "unique-100",
+    "variant": "candidate",
+    "durationMs": 2152.385,
+    "top": [
+      {
+        "function": "(program)",
+        "ms": 1067.165,
+        "percent": 49.58058154094179,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "ep",
+        "ms": 206.859,
+        "percent": 9.610687679016532,
+        "url": "http://127.0.0.1:4190/candidate/better-raw/dist/assets/index-BNvt0maE.js",
+        "line": 71,
+        "column": 71,
+        "snippet": "(e,t,n,r,a,o){switch(n){case`children`:if(typeof r==`string`)t===`body`||t===`textarea`&&r===``||Zt(e,r);else if(typeof r==`number`||typeof r==`bigint`)t!==`body`&&Zt(e,``+r);else "
+      },
+      {
+        "function": "ep",
+        "ms": 158.75,
+        "percent": 7.375539227415169,
+        "url": "http://127.0.0.1:4190/candidate/better-raw/dist/assets/index-BNvt0maE.js",
+        "line": 71,
+        "column": 71,
+        "snippet": "(e,t,n,r,a,o){switch(n){case`children`:if(typeof r==`string`)t===`body`||t===`textarea`&&r===``||Zt(e,r);else if(typeof r==`number`||typeof r==`bigint`)t!==`body`&&Zt(e,``+r);else "
+      },
+      {
+        "function": "(idle)",
+        "ms": 103.425,
+        "percent": 4.80513476910497,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "removeChild",
+        "ms": 82.578,
+        "percent": 3.836581280765291,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "removeChild",
+        "ms": 61.11,
+        "percent": 2.839176076770652,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "(garbage collector)",
+        "ms": 59.726,
+        "percent": 2.774875312734478,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "parseFromString",
+        "ms": 26.701,
+        "percent": 1.2405308529840156,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "appendChild",
+        "ms": 16.413,
+        "percent": 0.7625494509578908,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "appendChild",
+        "ms": 14.99,
+        "percent": 0.696436743426478,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "removeChild",
+        "ms": 13.921,
+        "percent": 0.6467709076210808,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "ep",
+        "ms": 13.548,
+        "percent": 0.6294412941922565,
+        "url": "http://127.0.0.1:4190/candidate/better-raw/dist/assets/index-BNvt0maE.js",
+        "line": 71,
+        "column": 71,
+        "snippet": "(e,t,n,r,a,o){switch(n){case`children`:if(typeof r==`string`)t===`body`||t===`textarea`&&r===``||Zt(e,r);else if(typeof r==`number`||typeof r==`bigint`)t!==`body`&&Zt(e,``+r);else "
+      },
+      {
+        "function": "Jt",
+        "ms": 12.865,
+        "percent": 0.5977090529807632,
+        "url": "http://127.0.0.1:4190/candidate/better-raw/dist/assets/index-BNvt0maE.js",
+        "line": 81,
+        "column": 204249,
+        "snippet": "(e,t)=>{let n=e.attrs;for(let[r,i]of e.attrs.entries()){let{name:a,value:o}=i,s=a.toLowerCase()===`id`?t.get(o)??o:Ut(a,o,t);s!==o&&(n===e.attrs&&(n=n.slice()),n[r]={name:a,value:s"
+      },
+      {
+        "function": "He",
+        "ms": 10.712,
+        "percent": 0.49768048002564597,
+        "url": "http://127.0.0.1:4190/candidate/better-raw/dist/assets/index-BNvt0maE.js",
+        "line": 71,
+        "column": 70801,
+        "snippet": "e=>e.replace(/[&<>\"]/g,Ve),Ue=e=>e.replace(/[&<>]/g,Ve),We=()=>typeof window<`u`&&typeof document<`u`&&typeof DOMParser<`u`,K=e=>{let t=[],n=`http://www.w3.org/1999/xlink`,r=!1;for"
+      },
+      {
+        "function": "K",
+        "ms": 9.655,
+        "percent": 0.44857216529570687,
+        "url": "http://127.0.0.1:4190/candidate/better-raw/dist/assets/index-BNvt0maE.js",
+        "line": 71,
+        "column": 70927,
+        "snippet": "e=>{let t=[],n=`http://www.w3.org/1999/xlink`,r=!1;for(let i=0;i<e.attributes.length;i++){let a=e.attributes.item(i);if(a){let e=a.namespaceURI===n?`xlink:${a.localName}`:a.name;e!"
+      },
+      {
+        "function": "He",
+        "ms": 8.587,
+        "percent": 0.39895278957993113,
+        "url": "http://127.0.0.1:4190/candidate/better-raw/dist/assets/index-BNvt0maE.js",
+        "line": 71,
+        "column": 70801,
+        "snippet": "e=>e.replace(/[&<>\"]/g,Ve),Ue=e=>e.replace(/[&<>]/g,Ve),We=()=>typeof window<`u`&&typeof document<`u`&&typeof DOMParser<`u`,K=e=>{let t=[],n=`http://www.w3.org/1999/xlink`,r=!1;for"
+      }
+    ]
+  },
+  {
+    "profile": "better-raw",
+    "scenario": "repeated-1000",
+    "variant": "original",
+    "durationMs": 2245.94,
+    "top": [
+      {
+        "function": "(program)",
+        "ms": 698.05,
+        "percent": 31.080527529675773,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "ep",
+        "ms": 185.747,
+        "percent": 8.270345601396297,
+        "url": "http://127.0.0.1:4190/original/better-raw/dist/assets/index-B2-bDuNG.js",
+        "line": 71,
+        "column": 71,
+        "snippet": "(e,t,n,r,a,o){switch(n){case`children`:if(typeof r==`string`)t===`body`||t===`textarea`&&r===``||Zt(e,r);else if(typeof r==`number`||typeof r==`bigint`)t!==`body`&&Zt(e,``+r);else "
+      },
+      {
+        "function": "ep",
+        "ms": 164.614,
+        "percent": 7.3294032788053105,
+        "url": "http://127.0.0.1:4190/original/better-raw/dist/assets/index-B2-bDuNG.js",
+        "line": 71,
+        "column": 71,
+        "snippet": "(e,t,n,r,a,o){switch(n){case`children`:if(typeof r==`string`)t===`body`||t===`textarea`&&r===``||Zt(e,r);else if(typeof r==`number`||typeof r==`bigint`)t!==`body`&&Zt(e,``+r);else "
+      },
+      {
+        "function": "(idle)",
+        "ms": 145.24,
+        "percent": 6.46678005645743,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "(garbage collector)",
+        "ms": 44.996,
+        "percent": 2.0034373135524546,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "_n",
+        "ms": 36.425,
+        "percent": 1.6218153646134805,
+        "url": "http://127.0.0.1:4190/original/better-raw/dist/assets/index-B2-bDuNG.js",
+        "line": 81,
+        "column": 209198,
+        "snippet": "(e,{size:t,width:n,height:r,title:i,desc:a,className:o,style:s,fill:c,stroke:l,...u},d,f)=>{let[p]=gn.useState(()=>mn(f)),m=gn.useMemo(()=>e?p(Jt(un(e,{fill:c,stroke:l}),u.id),{tit"
+      },
+      {
+        "function": "",
+        "ms": 35.015,
+        "percent": 1.5590354150155392,
+        "url": "http://127.0.0.1:4190/original/better-raw/dist/assets/index-B2-bDuNG.js",
+        "line": 81,
+        "column": 210277,
+        "snippet": "({src:e,name:t,fetchOptions:n,cache:r=!0,sanitize:i=!0,uniqueIds:a=!0,loading:o,fallback:s,onSvgLoad:c,onSvgError:l,...u},d)=>{let[f]=gn.useState(Rt),p=gn.useSyncExternalStore(vn,y"
+      },
+      {
+        "function": "removeChild",
+        "ms": 32.402,
+        "percent": 1.442692146718078,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "createElementNS",
+        "ms": 31.125,
+        "percent": 1.3858339937843398,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "setAttribute",
+        "ms": 28.348,
+        "percent": 1.2621886604272599,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "setAttribute",
+        "ms": 26.43,
+        "percent": 1.1767901190592802,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "createElementNS",
+        "ms": 25.868,
+        "percent": 1.1517671887940018,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "setAttribute",
+        "ms": 25.747,
+        "percent": 1.1463796895731853,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "removeChild",
+        "ms": 24.538,
+        "percent": 1.092549222151972,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "",
+        "ms": 22.526,
+        "percent": 1.0029653508107963,
+        "url": "http://127.0.0.1:4190/original/better-raw/dist/assets/index-B2-bDuNG.js",
+        "line": 81,
+        "column": 210277,
+        "snippet": "({src:e,name:t,fetchOptions:n,cache:r=!0,sanitize:i=!0,uniqueIds:a=!0,loading:o,fallback:s,onSvgLoad:c,onSvgError:l,...u},d)=>{let[f]=gn.useState(Rt),p=gn.useSyncExternalStore(vn,y"
+      },
+      {
+        "function": "_n",
+        "ms": 22.503,
+        "percent": 1.0019412807109718,
+        "url": "http://127.0.0.1:4190/original/better-raw/dist/assets/index-B2-bDuNG.js",
+        "line": 81,
+        "column": 209198,
+        "snippet": "(e,{size:t,width:n,height:r,title:i,desc:a,className:o,style:s,fill:c,stroke:l,...u},d,f)=>{let[p]=gn.useState(()=>mn(f)),m=gn.useMemo(()=>e?p(Jt(un(e,{fill:c,stroke:l}),u.id),{tit"
+      }
+    ]
+  },
+  {
+    "profile": "better-raw",
+    "scenario": "repeated-1000",
+    "variant": "previous",
+    "durationMs": 2390.03,
+    "top": [
+      {
+        "function": "(program)",
+        "ms": 1049.242,
+        "percent": 43.900787856219374,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "ep",
+        "ms": 173.994,
+        "percent": 7.279992301351866,
+        "url": "http://127.0.0.1:4190/previous/better-raw/dist/assets/index-CsFAtgi-.js",
+        "line": 71,
+        "column": 71,
+        "snippet": "(e,t,n,r,a,o){switch(n){case`children`:if(typeof r==`string`)t===`body`||t===`textarea`&&r===``||Zt(e,r);else if(typeof r==`number`||typeof r==`bigint`)t!==`body`&&Zt(e,``+r);else "
+      },
+      {
+        "function": "ep",
+        "ms": 143.754,
+        "percent": 6.014736216700209,
+        "url": "http://127.0.0.1:4190/previous/better-raw/dist/assets/index-CsFAtgi-.js",
+        "line": 71,
+        "column": 71,
+        "snippet": "(e,t,n,r,a,o){switch(n){case`children`:if(typeof r==`string`)t===`body`||t===`textarea`&&r===``||Zt(e,r);else if(typeof r==`number`||typeof r==`bigint`)t!==`body`&&Zt(e,``+r);else "
+      },
+      {
+        "function": "setAttribute",
+        "ms": 35.318,
+        "percent": 1.477722036961879,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "removeChild",
+        "ms": 34.443,
+        "percent": 1.441111617845801,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "removeChild",
+        "ms": 33.559,
+        "percent": 1.404124634418815,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "xn",
+        "ms": 33.213,
+        "percent": 1.389647828688343,
+        "url": "http://127.0.0.1:4190/previous/better-raw/dist/assets/index-CsFAtgi-.js",
+        "line": 81,
+        "column": 209240,
+        "snippet": "(e,{size:t,width:n,height:r,title:i,desc:a,className:o,style:s,fill:c,stroke:l,...u},d,f)=>{let[p]=bn.useState(()=>vn(f)),m=bn.useMemo(()=>e?p(Qt(mn(e,{fill:c,stroke:l}),u.id),{tit"
+      },
+      {
+        "function": "xn",
+        "ms": 32.246,
+        "percent": 1.349188085505203,
+        "url": "http://127.0.0.1:4190/previous/better-raw/dist/assets/index-CsFAtgi-.js",
+        "line": 81,
+        "column": 209240,
+        "snippet": "(e,{size:t,width:n,height:r,title:i,desc:a,className:o,style:s,fill:c,stroke:l,...u},d,f)=>{let[p]=bn.useState(()=>vn(f)),m=bn.useMemo(()=>e?p(Qt(mn(e,{fill:c,stroke:l}),u.id),{tit"
+      },
+      {
+        "function": "(garbage collector)",
+        "ms": 31.367,
+        "percent": 1.3124103044731656,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "",
+        "ms": 30.029,
+        "percent": 1.2564277435848086,
+        "url": "http://127.0.0.1:4190/previous/better-raw/dist/assets/index-CsFAtgi-.js",
+        "line": 81,
+        "column": 210319,
+        "snippet": "({src:e,name:t,fetchOptions:n,cache:r=!0,sanitize:i=!0,uniqueIds:a=!0,loading:o,fallback:s,onSvgLoad:c,onSvgError:l,...u},d)=>{let[f]=bn.useState(Ht),p=bn.useSyncExternalStore(Sn,C"
+      },
+      {
+        "function": "setAttribute",
+        "ms": 28.137,
+        "percent": 1.1772655573361004,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "setAttribute",
+        "ms": 27.718,
+        "percent": 1.1597343966393727,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "",
+        "ms": 25.728,
+        "percent": 1.0764718434496638,
+        "url": "http://127.0.0.1:4190/previous/better-raw/dist/assets/index-CsFAtgi-.js",
+        "line": 81,
+        "column": 210319,
+        "snippet": "({src:e,name:t,fetchOptions:n,cache:r=!0,sanitize:i=!0,uniqueIds:a=!0,loading:o,fallback:s,onSvgLoad:c,onSvgError:l,...u},d)=>{let[f]=bn.useState(Ht),p=bn.useSyncExternalStore(Sn,C"
+      },
+      {
+        "function": "createElementNS",
+        "ms": 25.704,
+        "percent": 1.0754676719539087,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "",
+        "ms": 21.669,
+        "percent": 0.9066413392300515,
+        "url": "http://127.0.0.1:4190/previous/better-raw/dist/assets/index-CsFAtgi-.js",
+        "line": 81,
+        "column": 210319,
+        "snippet": "({src:e,name:t,fetchOptions:n,cache:r=!0,sanitize:i=!0,uniqueIds:a=!0,loading:o,fallback:s,onSvgLoad:c,onSvgError:l,...u},d)=>{let[f]=bn.useState(Ht),p=bn.useSyncExternalStore(Sn,C"
+      },
+      {
+        "function": "",
+        "ms": 20.245,
+        "percent": 0.8470604971485715,
+        "url": "http://127.0.0.1:4190/previous/better-raw/dist/assets/index-CsFAtgi-.js",
+        "line": 81,
+        "column": 210319,
+        "snippet": "({src:e,name:t,fetchOptions:n,cache:r=!0,sanitize:i=!0,uniqueIds:a=!0,loading:o,fallback:s,onSvgLoad:c,onSvgError:l,...u},d)=>{let[f]=bn.useState(Ht),p=bn.useSyncExternalStore(Sn,C"
+      }
+    ]
+  },
+  {
+    "profile": "better-raw",
+    "scenario": "repeated-1000",
+    "variant": "candidate",
+    "durationMs": 2198.131,
+    "top": [
+      {
+        "function": "(program)",
+        "ms": 866.19,
+        "percent": 39.40574970281571,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "ep",
+        "ms": 155.98,
+        "percent": 7.096028398671416,
+        "url": "http://127.0.0.1:4190/candidate/better-raw/dist/assets/index-BNvt0maE.js",
+        "line": 71,
+        "column": 71,
+        "snippet": "(e,t,n,r,a,o){switch(n){case`children`:if(typeof r==`string`)t===`body`||t===`textarea`&&r===``||Zt(e,r);else if(typeof r==`number`||typeof r==`bigint`)t!==`body`&&Zt(e,``+r);else "
+      },
+      {
+        "function": "ep",
+        "ms": 138.238,
+        "percent": 6.288888150888186,
+        "url": "http://127.0.0.1:4190/candidate/better-raw/dist/assets/index-BNvt0maE.js",
+        "line": 71,
+        "column": 71,
+        "snippet": "(e,t,n,r,a,o){switch(n){case`children`:if(typeof r==`string`)t===`body`||t===`textarea`&&r===``||Zt(e,r);else if(typeof r==`number`||typeof r==`bigint`)t!==`body`&&Zt(e,``+r);else "
+      },
+      {
+        "function": "(garbage collector)",
+        "ms": 36.338,
+        "percent": 1.6531316832345297,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "",
+        "ms": 35.458,
+        "percent": 1.6130976725227022,
+        "url": "http://127.0.0.1:4190/candidate/better-raw/dist/assets/index-BNvt0maE.js",
+        "line": 81,
+        "column": 210372,
+        "snippet": "({src:e,name:t,fetchOptions:n,cache:r=!0,sanitize:i=!0,uniqueIds:a=!0,loading:o,fallback:s,onSvgLoad:c,onSvgError:l,...u},d)=>{let[f]=yn.useState(Vt),p=yn.useSyncExternalStore(xn,S"
+      },
+      {
+        "function": "bn",
+        "ms": 30.089,
+        "percent": 1.368844713986564,
+        "url": "http://127.0.0.1:4190/candidate/better-raw/dist/assets/index-BNvt0maE.js",
+        "line": 81,
+        "column": 209293,
+        "snippet": "(e,{size:t,width:n,height:r,title:i,desc:a,className:o,style:s,fill:c,stroke:l,...u},d,f)=>{let[p]=yn.useState(()=>_n(f)),m=yn.useMemo(()=>e?p(Zt(pn(e,{fill:c,stroke:l}),u.id),{tit"
+      },
+      {
+        "function": "removeChild",
+        "ms": 28.818,
+        "percent": 1.3110228644243678,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "bn",
+        "ms": 27.01,
+        "percent": 1.2287711696891586,
+        "url": "http://127.0.0.1:4190/candidate/better-raw/dist/assets/index-BNvt0maE.js",
+        "line": 81,
+        "column": 209293,
+        "snippet": "(e,{size:t,width:n,height:r,title:i,desc:a,className:o,style:s,fill:c,stroke:l,...u},d,f)=>{let[p]=yn.useState(()=>_n(f)),m=yn.useMemo(()=>e?p(Zt(pn(e,{fill:c,stroke:l}),u.id),{tit"
+      },
+      {
+        "function": "",
+        "ms": 25.741,
+        "percent": 1.171040306514944,
+        "url": "http://127.0.0.1:4190/candidate/better-raw/dist/assets/index-BNvt0maE.js",
+        "line": 81,
+        "column": 210372,
+        "snippet": "({src:e,name:t,fetchOptions:n,cache:r=!0,sanitize:i=!0,uniqueIds:a=!0,loading:o,fallback:s,onSvgLoad:c,onSvgError:l,...u},d)=>{let[f]=yn.useState(Vt),p=yn.useSyncExternalStore(xn,S"
+      },
+      {
+        "function": "",
+        "ms": 25.734,
+        "percent": 1.170721854157009,
+        "url": "http://127.0.0.1:4190/candidate/better-raw/dist/assets/index-BNvt0maE.js",
+        "line": 81,
+        "column": 210372,
+        "snippet": "({src:e,name:t,fetchOptions:n,cache:r=!0,sanitize:i=!0,uniqueIds:a=!0,loading:o,fallback:s,onSvgLoad:c,onSvgError:l,...u},d)=>{let[f]=yn.useState(Vt),p=yn.useSyncExternalStore(xn,S"
+      },
+      {
+        "function": "bn",
+        "ms": 25.718,
+        "percent": 1.1699939630531575,
+        "url": "http://127.0.0.1:4190/candidate/better-raw/dist/assets/index-BNvt0maE.js",
+        "line": 81,
+        "column": 209293,
+        "snippet": "(e,{size:t,width:n,height:r,title:i,desc:a,className:o,style:s,fill:c,stroke:l,...u},d,f)=>{let[p]=yn.useState(()=>_n(f)),m=yn.useMemo(()=>e?p(Zt(pn(e,{fill:c,stroke:l}),u.id),{tit"
+      },
+      {
+        "function": "removeChild",
+        "ms": 24.651,
+        "percent": 1.1214527250650668,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "setAttribute",
+        "ms": 24.534,
+        "percent": 1.116130021368153,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "",
+        "ms": 23.13,
+        "percent": 1.052257577005192,
+        "url": "http://127.0.0.1:4190/candidate/better-raw/dist/assets/index-BNvt0maE.js",
+        "line": 81,
+        "column": 210372,
+        "snippet": "({src:e,name:t,fetchOptions:n,cache:r=!0,sanitize:i=!0,uniqueIds:a=!0,loading:o,fallback:s,onSvgLoad:c,onSvgError:l,...u},d)=>{let[f]=yn.useState(Vt),p=yn.useSyncExternalStore(xn,S"
+      },
+      {
+        "function": "getBoundingClientRect",
+        "ms": 21.536,
+        "percent": 0.9797414257839955,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      },
+      {
+        "function": "createElementNS",
+        "ms": 21.381,
+        "percent": 0.9726899807154351,
+        "url": "",
+        "line": -1,
+        "column": -1,
+        "snippet": ""
+      }
+    ]
+  }
+]
